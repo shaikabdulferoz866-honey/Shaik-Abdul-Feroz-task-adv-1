@@ -1,0 +1,1913 @@
+Row ID,Order ID,Order Date,Region,Category,Product Name,Sales,Quantity,Discount,Profit
+1668,DEMO-001668,2022-01-17,Central,Furniture,Tables,320.39,2,0.1,72.49
+1669,DEMO-001669,2022-01-05,West,Furniture,Tables,205.62,3,0.2,-16.04
+1670,DEMO-001670,2022-01-16,Central,Office Supplies,Paper,59.62,1,0.0,16.72
+1671,DEMO-001671,2022-01-09,South,Office Supplies,Paper,113.88,5,0.1,9.96
+1672,DEMO-001672,2022-01-15,South,Office Supplies,Storage,88.39,3,0.0,30.02
+1673,DEMO-001673,2022-01-06,East,Office Supplies,Paper,83.31,5,0.3,-11.46
+1674,DEMO-001674,2022-01-06,South,Furniture,Tables,258.41,5,0.3,-12.18
+1675,DEMO-001675,2022-01-08,West,Technology,Accessories,603.85,5,0.1,117.86
+1676,DEMO-001676,2022-01-19,South,Technology,Monitors,470.96,3,0.0,164.51
+1677,DEMO-001677,2022-01-12,East,Technology,Phones,254.32,2,0.0,69.34
+1678,DEMO-001678,2022-01-31,West,Furniture,Bookcases,267.86,3,0.0,112.29
+1679,DEMO-001679,2022-01-04,Central,Technology,Accessories,60.14,1,0.2,-1.92
+1680,DEMO-001680,2022-01-25,East,Office Supplies,Storage,30.13,1,0.0,6.46
+1681,DEMO-001681,2022-01-20,Central,Furniture,Tables,218.58,5,0.1,34.15
+1682,DEMO-001682,2022-01-09,South,Office Supplies,Binders,59.63,4,0.3,-4.5
+1683,DEMO-001683,2022-01-25,East,Furniture,Bookcases,454.03,4,0.0,113.88
+1684,DEMO-001684,2022-01-01,West,Office Supplies,Storage,90.85,3,0.2,11.79
+1685,DEMO-001685,2022-01-13,East,Furniture,Tables,263.67,5,0.1,49.99
+1686,DEMO-001686,2022-01-27,East,Technology,Accessories,357.41,3,0.3,-83.0
+1687,DEMO-001687,2022-01-22,West,Technology,Accessories,621.68,5,0.2,-39.16
+1688,DEMO-001688,2022-01-28,West,Technology,Phones,171.97,2,0.0,37.48
+1689,DEMO-001689,2022-01-04,West,Furniture,Tables,383.86,5,0.0,96.57
+1690,DEMO-001690,2022-01-11,West,Furniture,Chairs,81.35,1,0.2,0.54
+1691,DEMO-001691,2022-01-14,East,Office Supplies,Binders,17.28,1,0.2,-0.41
+1692,DEMO-001692,2022-01-08,West,Technology,Phones,121.9,1,0.2,8.68
+1693,DEMO-001693,2022-01-16,West,Office Supplies,Paper,33.91,2,0.3,-3.69
+1694,DEMO-001694,2022-01-08,East,Technology,Monitors,448.28,5,0.1,92.97
+1695,DEMO-001695,2022-01-28,West,Office Supplies,Binders,50.04,1,0.0,11.54
+1696,DEMO-001696,2022-01-06,Central,Office Supplies,Storage,74.57,2,0.2,7.64
+1697,DEMO-001697,2022-01-05,East,Technology,Monitors,455.56,3,0.0,130.8
+1698,DEMO-001698,2022-01-14,West,Technology,Accessories,112.44,1,0.1,13.38
+1699,DEMO-001699,2022-01-06,Central,Furniture,Chairs,170.74,5,0.0,54.66
+1700,DEMO-001700,2022-01-09,Central,Furniture,Chairs,97.62,2,0.0,25.23
+1701,DEMO-001701,2022-01-04,South,Office Supplies,Binders,113.52,5,0.1,28.76
+1702,DEMO-001702,2022-01-05,Central,Furniture,Chairs,184.99,4,0.1,22.08
+1703,DEMO-001703,2022-01-26,West,Office Supplies,Binders,64.66,1,0.0,18.14
+1704,DEMO-001704,2022-01-28,West,Office Supplies,Paper,55.41,2,0.0,18.47
+1705,DEMO-001705,2022-01-02,Central,Furniture,Bookcases,548.75,5,0.2,24.35
+1706,DEMO-001706,2022-01-03,Central,Office Supplies,Storage,130.65,4,0.1,29.73
+1707,DEMO-001707,2022-01-07,East,Technology,Monitors,450.43,3,0.1,91.89
+1708,DEMO-001708,2022-01-27,West,Technology,Phones,268.13,2,0.0,68.43
+1709,DEMO-001709,2022-01-10,East,Furniture,Tables,241.8,2,0.0,56.35
+1710,DEMO-001710,2022-01-01,Central,Technology,Accessories,141.35,1,0.0,56.39
+1711,DEMO-001711,2022-01-01,Central,Furniture,Bookcases,227.94,4,0.0,77.46
+1712,DEMO-001712,2022-01-04,Central,Office Supplies,Binders,123.25,5,0.1,28.4
+1713,DEMO-001713,2022-01-26,West,Furniture,Bookcases,76.11,1,0.2,3.5
+1714,DEMO-001714,2022-01-03,East,Office Supplies,Storage,233.23,5,0.1,49.24
+1715,DEMO-001715,2022-01-18,West,Office Supplies,Paper,84.06,4,0.1,1.57
+1716,DEMO-001716,2022-01-19,Central,Office Supplies,Paper,30.31,1,0.0,4.71
+1717,DEMO-001717,2022-01-05,West,Office Supplies,Storage,25.13,1,0.1,2.57
+1718,DEMO-001718,2022-01-08,West,Technology,Accessories,227.94,3,0.1,45.26
+1719,DEMO-001719,2022-01-01,West,Furniture,Bookcases,337.39,3,0.0,127.73
+1720,DEMO-001720,2022-01-28,West,Technology,Accessories,470.99,4,0.1,94.33
+1721,DEMO-001721,2022-01-25,West,Technology,Accessories,354.45,4,0.0,105.91
+1722,DEMO-001722,2022-01-02,South,Furniture,Chairs,176.54,2,0.0,49.75
+1723,DEMO-001723,2022-01-22,East,Technology,Monitors,108.1,1,0.1,11.64
+1724,DEMO-001724,2022-01-29,West,Office Supplies,Storage,194.97,4,0.0,71.88
+1725,DEMO-001725,2022-01-22,East,Furniture,Tables,194.69,3,0.1,47.88
+1726,DEMO-001726,2022-01-16,Central,Office Supplies,Storage,46.46,2,0.3,-1.05
+1727,DEMO-001727,2022-01-31,Central,Technology,Accessories,205.45,2,0.2,21.9
+1728,DEMO-001728,2022-01-06,East,Technology,Accessories,562.27,3,0.0,217.31
+1729,DEMO-001729,2022-01-16,West,Office Supplies,Storage,40.84,2,0.0,11.28
+1730,DEMO-001730,2022-01-22,West,Technology,Monitors,85.02,1,0.0,34.53
+1731,DEMO-001731,2022-01-04,Central,Office Supplies,Binders,153.13,3,0.0,45.69
+1732,DEMO-001732,2022-01-07,East,Technology,Phones,630.23,5,0.1,129.08
+1733,DEMO-001733,2022-01-10,West,Office Supplies,Storage,64.03,3,0.1,7.45
+1734,DEMO-001734,2022-01-02,West,Technology,Monitors,343.02,5,0.0,84.95
+1735,DEMO-001735,2022-01-20,East,Office Supplies,Paper,101.02,2,0.0,33.83
+1736,DEMO-001736,2022-01-29,West,Technology,Monitors,591.99,4,0.0,161.45
+1737,DEMO-001737,2022-01-26,Central,Furniture,Bookcases,209.5,3,0.0,47.88
+1738,DEMO-001738,2022-01-19,South,Technology,Phones,129.58,1,0.0,29.29
+1739,DEMO-001739,2022-01-22,East,Technology,Phones,273.03,2,0.0,62.55
+1740,DEMO-001740,2022-01-15,West,Technology,Phones,277.57,3,0.1,22.45
+1741,DEMO-001741,2022-01-31,Central,Office Supplies,Paper,250.99,4,0.0,76.42
+1742,DEMO-001742,2022-01-20,West,Furniture,Tables,358.61,5,0.0,70.74
+1743,DEMO-001743,2022-01-04,East,Furniture,Chairs,136.17,1,0.0,33.97
+1744,DEMO-001744,2022-01-16,Central,Office Supplies,Storage,82.02,4,0.2,14.16
+1745,DEMO-001745,2022-01-29,West,Office Supplies,Storage,44.73,1,0.0,8.41
+1746,DEMO-001746,2022-01-05,West,Office Supplies,Paper,174.4,4,0.0,42.9
+1747,DEMO-001747,2022-01-11,East,Technology,Accessories,242.53,2,0.0,77.08
+1748,DEMO-001748,2022-01-02,West,Furniture,Chairs,337.06,4,0.0,88.83
+1749,DEMO-001749,2022-01-11,West,Office Supplies,Binders,83.05,3,0.2,-11.76
+1750,DEMO-001750,2022-01-07,Central,Furniture,Chairs,384.19,5,0.0,106.45
+1751,DEMO-001751,2022-01-06,East,Technology,Monitors,409.6,4,0.0,89.86
+1752,DEMO-001752,2022-01-11,Central,Technology,Monitors,621.93,4,0.0,210.51
+1753,DEMO-001753,2022-01-15,West,Furniture,Bookcases,259.37,5,0.2,-13.5
+1754,DEMO-001754,2022-01-09,West,Office Supplies,Binders,164.39,4,0.1,13.61
+1755,DEMO-001755,2022-01-13,West,Office Supplies,Storage,27.69,1,0.0,8.53
+1756,DEMO-001756,2022-01-31,East,Furniture,Bookcases,222.24,3,0.1,31.52
+1757,DEMO-001757,2022-01-16,East,Technology,Monitors,342.83,4,0.2,-14.58
+1758,DEMO-001758,2022-01-09,South,Technology,Phones,528.93,5,0.3,-81.45
+1759,DEMO-001759,2022-01-03,West,Technology,Accessories,716.68,5,0.0,249.26
+1760,DEMO-001760,2022-01-01,West,Office Supplies,Binders,146.1,4,0.2,1.41
+1761,DEMO-001761,2022-01-25,Central,Office Supplies,Binders,125.13,4,0.1,26.24
+1762,DEMO-001762,2022-01-16,West,Furniture,Bookcases,355.08,3,0.0,118.53
+1763,DEMO-001763,2022-01-25,South,Furniture,Tables,405.97,3,0.2,35.57
+1764,DEMO-001764,2022-01-21,East,Furniture,Tables,132.76,2,0.0,35.78
+1765,DEMO-001765,2022-01-29,West,Office Supplies,Binders,50.46,3,0.0,19.89
+1766,DEMO-001766,2022-01-14,South,Technology,Accessories,109.27,1,0.0,25.4
+1767,DEMO-001767,2022-01-22,East,Office Supplies,Paper,92.29,3,0.1,0.14
+1768,DEMO-001768,2022-01-03,South,Office Supplies,Paper,207.25,5,0.0,63.7
+1769,DEMO-001769,2022-01-06,East,Technology,Monitors,454.85,4,0.0,58.37
+1770,DEMO-001770,2022-01-04,Central,Furniture,Bookcases,504.35,5,0.0,194.76
+1771,DEMO-001771,2022-01-24,South,Office Supplies,Binders,91.85,3,0.0,22.09
+1772,DEMO-001772,2022-01-04,West,Office Supplies,Storage,83.7,5,0.0,18.52
+1773,DEMO-001773,2022-01-09,West,Office Supplies,Paper,58.9,2,0.0,11.64
+1774,DEMO-001774,2022-01-27,West,Office Supplies,Binders,35.9,1,0.0,9.6
+1775,DEMO-001775,2022-01-01,West,Furniture,Bookcases,249.66,4,0.0,79.71
+1776,DEMO-001776,2022-01-31,West,Furniture,Bookcases,562.04,5,0.0,121.03
+1777,DEMO-001777,2022-01-12,East,Furniture,Bookcases,81.88,1,0.1,10.64
+1778,DEMO-001778,2022-01-23,South,Office Supplies,Storage,52.45,2,0.0,7.76
+1779,DEMO-001779,2022-01-18,East,Furniture,Tables,207.83,3,0.0,64.47
+1780,DEMO-001780,2022-01-18,East,Technology,Accessories,179.59,2,0.0,60.8
+1781,DEMO-001781,2022-01-27,Central,Furniture,Tables,275.31,5,0.2,14.74
+1782,DEMO-001782,2022-01-22,Central,Office Supplies,Binders,82.99,5,0.2,8.69
+1783,DEMO-001783,2022-01-12,East,Office Supplies,Paper,69.52,3,0.2,-4.14
+1784,DEMO-001784,2022-01-12,South,Technology,Phones,489.22,5,0.0,111.31
+1785,DEMO-001785,2022-01-13,South,Office Supplies,Binders,155.14,5,0.0,58.13
+1786,DEMO-001786,2022-01-07,West,Office Supplies,Binders,35.29,1,0.0,8.02
+1787,DEMO-001787,2022-01-25,Central,Technology,Accessories,535.21,5,0.2,8.17
+1788,DEMO-001788,2022-01-14,East,Furniture,Chairs,443.45,4,0.1,92.08
+1789,DEMO-001789,2022-01-27,Central,Technology,Monitors,76.67,1,0.0,25.53
+1790,DEMO-001790,2022-01-18,West,Office Supplies,Storage,15.39,1,0.3,-1.96
+1791,DEMO-001791,2022-01-15,East,Technology,Accessories,195.16,1,0.0,61.43
+1792,DEMO-001792,2022-01-12,West,Office Supplies,Storage,55.78,5,0.3,-8.2
+1793,DEMO-001793,2022-01-13,Central,Technology,Phones,364.35,4,0.1,95.3
+1794,DEMO-001794,2022-01-09,East,Office Supplies,Paper,164.1,5,0.0,47.16
+1795,DEMO-001795,2022-01-12,South,Furniture,Bookcases,255.13,4,0.1,47.65
+1796,DEMO-001796,2022-01-19,East,Furniture,Bookcases,252.16,2,0.0,76.26
+1797,DEMO-001797,2022-01-20,West,Office Supplies,Binders,26.19,1,0.1,4.01
+1798,DEMO-001798,2022-01-11,East,Technology,Phones,241.11,3,0.1,44.05
+1799,DEMO-001799,2022-01-30,West,Technology,Monitors,245.75,2,0.2,14.37
+1800,DEMO-001800,2022-01-01,Central,Office Supplies,Binders,39.28,2,0.1,7.64
+1801,DEMO-001801,2022-01-31,West,Office Supplies,Storage,141.18,4,0.1,15.86
+1802,DEMO-001802,2022-01-06,East,Technology,Monitors,494.54,4,0.0,149.75
+1803,DEMO-001803,2022-01-23,Central,Office Supplies,Binders,207.01,4,0.1,34.33
+1804,DEMO-001804,2022-01-15,South,Office Supplies,Paper,188.84,5,0.2,21.34
+1805,DEMO-001805,2022-01-02,Central,Office Supplies,Paper,45.9,2,0.0,14.87
+1806,DEMO-001806,2022-01-22,Central,Office Supplies,Paper,18.76,1,0.0,6.54
+1807,DEMO-001807,2022-01-15,West,Furniture,Chairs,146.18,1,0.0,48.41
+1808,DEMO-001808,2022-01-29,South,Technology,Phones,556.34,5,0.1,96.08
+1809,DEMO-001809,2022-01-11,South,Office Supplies,Binders,196.36,3,0.1,28.07
+1810,DEMO-001810,2022-01-04,West,Furniture,Tables,339.5,5,0.0,103.99
+1811,DEMO-001811,2022-01-15,West,Technology,Monitors,116.64,2,0.1,13.12
+1812,DEMO-001812,2022-01-25,South,Office Supplies,Storage,213.83,5,0.0,66.61
+1813,DEMO-001813,2022-01-13,Central,Furniture,Bookcases,119.75,2,0.0,40.54
+1814,DEMO-001814,2022-01-25,East,Technology,Phones,478.86,5,0.0,93.71
+1815,DEMO-001815,2022-01-24,East,Office Supplies,Binders,45.4,3,0.2,1.01
+1816,DEMO-001816,2022-01-01,West,Office Supplies,Storage,29.69,1,0.1,3.98
+1817,DEMO-001817,2022-01-22,West,Technology,Monitors,149.99,2,0.0,53.18
+1818,DEMO-001818,2022-02-08,East,Furniture,Tables,200.88,5,0.1,24.06
+1819,DEMO-001819,2022-02-10,East,Technology,Phones,586.53,5,0.2,19.0
+1820,DEMO-001820,2022-02-19,Central,Office Supplies,Storage,57.27,4,0.3,-14.46
+1821,DEMO-001821,2022-02-13,Central,Office Supplies,Storage,66.44,4,0.0,17.19
+1822,DEMO-001822,2022-02-23,Central,Office Supplies,Storage,80.82,3,0.1,13.14
+1823,DEMO-001823,2022-02-06,South,Office Supplies,Paper,60.37,5,0.3,-8.57
+1824,DEMO-001824,2022-02-07,East,Furniture,Tables,266.41,3,0.0,69.75
+1825,DEMO-001825,2022-02-13,East,Technology,Accessories,493.93,3,0.2,61.47
+1826,DEMO-001826,2022-02-22,South,Office Supplies,Storage,86.22,3,0.0,19.76
+1827,DEMO-001827,2022-02-27,East,Furniture,Chairs,350.76,4,0.0,58.37
+1828,DEMO-001828,2022-02-10,West,Technology,Monitors,145.04,1,0.2,11.42
+1829,DEMO-001829,2022-02-18,East,Furniture,Bookcases,216.86,2,0.0,60.67
+1830,DEMO-001830,2022-02-13,East,Furniture,Bookcases,327.3,3,0.0,101.94
+1831,DEMO-001831,2022-02-15,West,Furniture,Tables,339.55,5,0.1,52.58
+1832,DEMO-001832,2022-02-23,East,Furniture,Bookcases,136.56,2,0.0,53.91
+1833,DEMO-001833,2022-02-12,Central,Technology,Accessories,174.69,2,0.0,38.58
+1834,DEMO-001834,2022-02-22,West,Office Supplies,Paper,41.73,1,0.1,5.19
+1835,DEMO-001835,2022-02-15,South,Furniture,Tables,407.78,2,0.0,132.42
+1836,DEMO-001836,2022-02-13,West,Furniture,Tables,180.47,2,0.0,54.33
+1837,DEMO-001837,2022-02-12,Central,Office Supplies,Paper,87.62,3,0.0,18.68
+1838,DEMO-001838,2022-02-09,Central,Furniture,Tables,133.06,2,0.2,8.84
+1839,DEMO-001839,2022-02-18,Central,Technology,Accessories,66.09,1,0.2,0.48
+1840,DEMO-001840,2022-02-11,Central,Technology,Phones,298.67,4,0.1,46.16
+1841,DEMO-001841,2022-02-22,West,Furniture,Chairs,153.14,3,0.2,-4.33
+1842,DEMO-001842,2022-02-04,East,Technology,Monitors,55.24,1,0.1,10.99
+1843,DEMO-001843,2022-02-26,East,Technology,Accessories,127.54,1,0.3,-6.26
+1844,DEMO-001844,2022-02-02,West,Technology,Monitors,309.04,5,0.1,63.85
+1845,DEMO-001845,2022-02-01,South,Furniture,Tables,136.34,2,0.2,-3.4
+1846,DEMO-001846,2022-02-18,South,Office Supplies,Storage,16.01,1,0.0,5.12
+1847,DEMO-001847,2022-02-18,East,Furniture,Tables,461.92,2,0.0,134.72
+1848,DEMO-001848,2022-02-18,West,Office Supplies,Binders,69.39,3,0.0,18.64
+1849,DEMO-001849,2022-02-01,Central,Technology,Monitors,609.45,4,0.1,79.08
+1850,DEMO-001850,2022-02-21,East,Technology,Phones,421.69,4,0.0,109.75
+1851,DEMO-001851,2022-02-20,East,Office Supplies,Storage,24.7,1,0.0,7.15
+1852,DEMO-001852,2022-02-09,South,Office Supplies,Storage,83.34,5,0.1,6.11
+1853,DEMO-001853,2022-02-21,East,Furniture,Tables,100.16,2,0.2,5.41
+1854,DEMO-001854,2022-02-22,Central,Office Supplies,Binders,117.33,4,0.0,20.93
+1855,DEMO-001855,2022-02-06,West,Technology,Accessories,101.75,1,0.0,34.79
+1856,DEMO-001856,2022-02-23,West,Office Supplies,Binders,43.74,1,0.1,12.29
+1857,DEMO-001857,2022-02-26,South,Office Supplies,Binders,17.08,1,0.3,-1.32
+1858,DEMO-001858,2022-02-03,Central,Furniture,Chairs,338.73,3,0.1,58.79
+1859,DEMO-001859,2022-02-26,Central,Technology,Monitors,465.63,5,0.0,161.31
+1860,DEMO-001860,2022-02-10,East,Office Supplies,Paper,160.69,4,0.0,37.24
+1861,DEMO-001861,2022-02-04,South,Office Supplies,Binders,105.56,4,0.0,33.2
+1862,DEMO-001862,2022-02-04,West,Office Supplies,Paper,53.22,2,0.0,8.3
+1863,DEMO-001863,2022-02-08,West,Furniture,Bookcases,149.89,2,0.1,16.93
+1864,DEMO-001864,2022-02-15,Central,Office Supplies,Storage,46.36,2,0.1,14.15
+1865,DEMO-001865,2022-02-12,East,Furniture,Bookcases,244.32,4,0.0,78.46
+1866,DEMO-001866,2022-02-10,West,Technology,Accessories,195.02,3,0.3,-5.38
+1867,DEMO-001867,2022-02-21,East,Office Supplies,Paper,211.05,4,0.0,57.86
+1868,DEMO-001868,2022-02-15,South,Technology,Accessories,107.31,1,0.2,-0.96
+1869,DEMO-001869,2022-02-13,South,Office Supplies,Binders,64.87,4,0.0,18.8
+1870,DEMO-001870,2022-02-24,West,Technology,Monitors,689.78,5,0.2,13.1
+1871,DEMO-001871,2022-02-27,Central,Technology,Accessories,329.87,3,0.0,95.51
+1872,DEMO-001872,2022-02-20,West,Office Supplies,Paper,82.05,4,0.0,22.26
+1873,DEMO-001873,2022-02-06,East,Technology,Accessories,557.71,3,0.0,113.82
+1874,DEMO-001874,2022-02-05,West,Furniture,Tables,46.59,1,0.2,1.02
+1875,DEMO-001875,2022-02-25,West,Office Supplies,Binders,56.53,3,0.2,3.22
+1876,DEMO-001876,2022-02-27,West,Office Supplies,Binders,111.53,4,0.0,22.93
+1877,DEMO-001877,2022-02-16,East,Office Supplies,Paper,191.37,5,0.0,46.33
+1878,DEMO-001878,2022-02-22,Central,Office Supplies,Paper,65.08,3,0.3,-9.65
+1879,DEMO-001879,2022-02-04,West,Furniture,Tables,139.03,3,0.2,7.52
+1880,DEMO-001880,2022-02-19,West,Office Supplies,Binders,120.75,5,0.0,54.26
+1881,DEMO-001881,2022-02-18,East,Office Supplies,Storage,51.8,2,0.2,4.17
+1882,DEMO-001882,2022-02-03,East,Technology,Monitors,119.46,1,0.0,29.41
+1883,DEMO-001883,2022-02-10,East,Furniture,Tables,151.39,2,0.1,22.59
+1884,DEMO-001884,2022-02-14,West,Furniture,Bookcases,178.18,2,0.0,77.8
+1885,DEMO-001885,2022-02-15,Central,Technology,Monitors,558.24,5,0.0,187.53
+1886,DEMO-001886,2022-02-26,West,Furniture,Tables,520.27,4,0.0,143.93
+1887,DEMO-001887,2022-02-26,East,Technology,Accessories,178.8,2,0.0,73.06
+1888,DEMO-001888,2022-02-15,South,Furniture,Bookcases,380.68,2,0.0,138.73
+1889,DEMO-001889,2022-02-22,South,Office Supplies,Storage,39.03,2,0.1,5.27
+1890,DEMO-001890,2022-02-06,West,Furniture,Chairs,220.24,4,0.0,40.47
+1891,DEMO-001891,2022-02-09,Central,Furniture,Chairs,393.19,4,0.0,142.9
+1892,DEMO-001892,2022-02-17,East,Furniture,Tables,135.47,2,0.2,-5.24
+1893,DEMO-001893,2022-02-16,East,Office Supplies,Paper,27.4,1,0.0,9.94
+1894,DEMO-001894,2022-02-19,West,Technology,Accessories,295.08,4,0.2,16.83
+1895,DEMO-001895,2022-02-23,South,Office Supplies,Binders,90.59,3,0.0,27.56
+1896,DEMO-001896,2022-02-27,Central,Office Supplies,Storage,226.13,5,0.1,38.11
+1897,DEMO-001897,2022-02-04,West,Office Supplies,Binders,29.37,1,0.0,7.33
+1898,DEMO-001898,2022-02-19,West,Furniture,Chairs,169.93,5,0.2,12.82
+1899,DEMO-001899,2022-02-27,West,Office Supplies,Paper,27.55,1,0.3,-2.3
+1900,DEMO-001900,2022-02-12,West,Technology,Phones,417.78,5,0.2,4.55
+1901,DEMO-001901,2022-02-25,West,Technology,Monitors,66.21,1,0.1,13.66
+1902,DEMO-001902,2022-02-20,West,Office Supplies,Binders,59.32,3,0.1,9.52
+1903,DEMO-001903,2022-02-25,West,Technology,Phones,596.12,4,0.0,107.45
+1904,DEMO-001904,2022-02-22,West,Office Supplies,Paper,71.33,4,0.0,25.64
+1905,DEMO-001905,2022-02-11,West,Office Supplies,Binders,49.42,2,0.0,18.29
+1906,DEMO-001906,2022-02-28,Central,Technology,Monitors,620.76,4,0.1,115.04
+1907,DEMO-001907,2022-02-25,West,Office Supplies,Storage,89.37,3,0.1,11.98
+1908,DEMO-001908,2022-02-08,West,Furniture,Bookcases,205.99,5,0.1,29.49
+1909,DEMO-001909,2022-02-12,South,Technology,Accessories,157.58,2,0.0,26.86
+1910,DEMO-001910,2022-02-17,West,Office Supplies,Paper,23.3,1,0.0,6.46
+1911,DEMO-001911,2022-02-14,South,Office Supplies,Storage,28.56,1,0.0,6.95
+1912,DEMO-001912,2022-02-10,Central,Technology,Accessories,83.93,1,0.0,21.43
+1913,DEMO-001913,2022-02-13,East,Office Supplies,Storage,41.36,2,0.1,8.63
+1914,DEMO-001914,2022-02-06,Central,Furniture,Chairs,385.86,5,0.1,41.92
+1915,DEMO-001915,2022-02-06,West,Office Supplies,Paper,39.48,2,0.1,4.5
+1916,DEMO-001916,2022-02-16,East,Furniture,Chairs,251.04,3,0.0,62.03
+1917,DEMO-001917,2022-02-17,West,Furniture,Bookcases,155.77,2,0.1,25.15
+1918,DEMO-001918,2022-02-03,South,Technology,Accessories,778.66,5,0.0,222.65
+1919,DEMO-001919,2022-02-02,West,Technology,Monitors,256.79,4,0.2,13.53
+1920,DEMO-001920,2022-02-13,East,Office Supplies,Binders,138.16,5,0.1,22.58
+1921,DEMO-001921,2022-02-02,West,Technology,Accessories,143.63,3,0.0,37.11
+1922,DEMO-001922,2022-02-17,West,Furniture,Tables,71.6,1,0.2,-4.51
+1923,DEMO-001923,2022-02-10,West,Technology,Accessories,274.58,3,0.2,47.1
+1924,DEMO-001924,2022-02-21,East,Office Supplies,Storage,81.54,4,0.3,-8.45
+1925,DEMO-001925,2022-02-27,East,Office Supplies,Storage,86.37,5,0.2,-0.81
+1926,DEMO-001926,2022-02-09,Central,Office Supplies,Storage,19.24,1,0.2,2.42
+1927,DEMO-001927,2022-02-11,West,Office Supplies,Storage,24.84,1,0.2,3.87
+1928,DEMO-001928,2022-02-22,South,Office Supplies,Paper,105.81,4,0.2,9.08
+1929,DEMO-001929,2022-02-19,East,Technology,Monitors,343.75,2,0.0,81.13
+1930,DEMO-001930,2022-02-03,South,Technology,Monitors,207.79,2,0.1,39.14
+1931,DEMO-001931,2022-02-14,East,Technology,Accessories,188.88,3,0.1,33.7
+1932,DEMO-001932,2022-02-10,South,Furniture,Tables,304.28,4,0.0,88.56
+1933,DEMO-001933,2022-02-04,Central,Furniture,Tables,418.1,4,0.0,84.79
+1934,DEMO-001934,2022-02-27,South,Furniture,Bookcases,206.89,2,0.0,50.12
+1935,DEMO-001935,2022-02-23,West,Technology,Phones,132.27,1,0.1,19.33
+1936,DEMO-001936,2022-02-17,South,Furniture,Chairs,211.69,2,0.0,74.32
+1937,DEMO-001937,2022-02-27,Central,Furniture,Tables,231.38,3,0.3,-29.23
+1938,DEMO-001938,2022-02-21,West,Technology,Phones,380.46,4,0.0,108.58
+1939,DEMO-001939,2022-02-10,West,Technology,Phones,567.78,5,0.0,155.65
+1940,DEMO-001940,2022-02-16,Central,Technology,Monitors,76.82,1,0.1,7.54
+1941,DEMO-001941,2022-02-06,East,Office Supplies,Paper,90.65,2,0.0,25.17
+1942,DEMO-001942,2022-02-15,West,Office Supplies,Binders,87.23,3,0.0,25.31
+1943,DEMO-001943,2022-02-23,Central,Technology,Accessories,161.2,2,0.0,43.42
+1944,DEMO-001944,2022-02-25,West,Furniture,Bookcases,182.72,3,0.1,31.89
+1945,DEMO-001945,2022-02-19,South,Furniture,Tables,162.7,2,0.2,23.41
+1946,DEMO-001946,2022-02-21,South,Technology,Phones,378.2,4,0.2,-13.73
+1947,DEMO-001947,2022-02-05,East,Office Supplies,Storage,15.75,1,0.2,-0.29
+1948,DEMO-001948,2022-02-17,South,Furniture,Tables,195.12,3,0.0,58.1
+1949,DEMO-001949,2022-02-23,West,Furniture,Tables,107.23,2,0.0,34.74
+1950,DEMO-001950,2022-02-04,Central,Technology,Accessories,363.38,3,0.0,97.88
+1951,DEMO-001951,2022-02-25,East,Furniture,Chairs,400.3,4,0.0,86.08
+1952,DEMO-001952,2022-02-22,West,Technology,Phones,281.13,4,0.0,60.65
+1953,DEMO-001953,2022-02-01,East,Technology,Accessories,215.3,2,0.1,26.83
+1954,DEMO-001954,2022-02-14,Central,Furniture,Chairs,117.53,1,0.0,33.31
+1955,DEMO-001955,2022-02-15,South,Furniture,Tables,185.95,3,0.1,24.33
+1956,DEMO-001956,2022-02-07,West,Office Supplies,Paper,16.14,1,0.2,-0.75
+1957,DEMO-001957,2022-02-16,West,Office Supplies,Paper,102.49,4,0.0,33.11
+1958,DEMO-001958,2022-02-09,South,Office Supplies,Binders,94.38,4,0.1,13.74
+1959,DEMO-001959,2022-02-15,Central,Office Supplies,Storage,122.65,5,0.2,17.52
+1960,DEMO-001960,2022-02-02,East,Technology,Phones,130.23,1,0.0,36.21
+1961,DEMO-001961,2022-02-15,South,Furniture,Bookcases,324.2,3,0.3,-31.72
+1962,DEMO-001962,2022-02-15,West,Furniture,Bookcases,202.73,3,0.0,63.21
+1963,DEMO-001963,2022-02-07,Central,Office Supplies,Paper,141.59,5,0.0,43.27
+1964,DEMO-001964,2022-02-16,Central,Technology,Phones,114.99,2,0.2,2.56
+1965,DEMO-001965,2022-02-15,Central,Office Supplies,Paper,53.48,2,0.1,9.89
+1966,DEMO-001966,2022-02-22,West,Furniture,Bookcases,390.05,5,0.0,122.11
+1967,DEMO-001967,2022-02-13,West,Office Supplies,Storage,88.51,2,0.0,27.22
+1968,DEMO-001968,2022-02-10,South,Office Supplies,Storage,24.41,1,0.0,8.07
+1969,DEMO-001969,2022-02-04,Central,Office Supplies,Paper,51.3,2,0.0,11.85
+1970,DEMO-001970,2022-03-23,East,Furniture,Bookcases,107.08,1,0.2,2.11
+1971,DEMO-001971,2022-03-07,South,Office Supplies,Binders,136.81,4,0.0,39.12
+1972,DEMO-001972,2022-03-05,West,Office Supplies,Paper,100.32,4,0.2,13.78
+1973,DEMO-001973,2022-03-23,West,Office Supplies,Storage,58.78,3,0.2,9.15
+1974,DEMO-001974,2022-03-02,West,Office Supplies,Storage,130.42,3,0.0,30.8
+1975,DEMO-001975,2022-03-11,East,Technology,Monitors,412.76,4,0.3,-43.75
+1976,DEMO-001976,2022-03-21,Central,Technology,Phones,176.86,2,0.0,57.46
+1977,DEMO-001977,2022-03-30,East,Technology,Accessories,237.86,2,0.1,28.05
+1978,DEMO-001978,2022-03-17,West,Furniture,Tables,494.55,5,0.2,12.96
+1979,DEMO-001979,2022-03-06,East,Office Supplies,Storage,271.93,5,0.0,78.8
+1980,DEMO-001980,2022-03-19,East,Office Supplies,Storage,134.62,5,0.0,29.52
+1981,DEMO-001981,2022-03-28,West,Technology,Phones,575.98,5,0.2,39.08
+1982,DEMO-001982,2022-03-25,East,Furniture,Bookcases,56.29,1,0.0,11.9
+1983,DEMO-001983,2022-03-24,East,Office Supplies,Paper,162.57,5,0.0,58.16
+1984,DEMO-001984,2022-03-06,East,Technology,Accessories,103.92,1,0.2,3.52
+1985,DEMO-001985,2022-03-10,East,Office Supplies,Storage,74.12,3,0.0,19.29
+1986,DEMO-001986,2022-03-19,East,Technology,Accessories,394.32,3,0.0,116.17
+1987,DEMO-001987,2022-03-27,East,Technology,Monitors,1594.7,5,0.0,381.43
+1988,DEMO-001988,2022-03-07,East,Technology,Monitors,152.53,2,0.2,-2.12
+1989,DEMO-001989,2022-03-28,West,Furniture,Bookcases,68.18,1,0.0,26.13
+1990,DEMO-001990,2022-03-04,West,Technology,Accessories,512.04,4,0.0,125.49
+1991,DEMO-001991,2022-03-10,South,Technology,Monitors,131.78,1,0.3,-22.89
+1992,DEMO-001992,2022-03-25,Central,Office Supplies,Paper,45.42,1,0.1,11.09
+1993,DEMO-001993,2022-03-16,West,Furniture,Chairs,525.46,5,0.0,136.05
+1994,DEMO-001994,2022-03-13,West,Technology,Phones,418.45,5,0.1,51.64
+1995,DEMO-001995,2022-03-05,East,Office Supplies,Storage,70.16,2,0.0,16.56
+1996,DEMO-001996,2022-03-05,Central,Office Supplies,Paper,309.97,5,0.1,54.77
+1997,DEMO-001997,2022-03-13,South,Technology,Monitors,775.9,4,0.1,100.62
+1998,DEMO-001998,2022-03-16,West,Technology,Accessories,158.57,1,0.1,26.08
+1999,DEMO-001999,2022-03-17,South,Office Supplies,Binders,97.09,2,0.1,15.09
+2000,DEMO-002000,2022-03-06,East,Furniture,Tables,312.99,4,0.2,20.69
+2001,DEMO-002001,2022-03-15,West,Technology,Phones,1486.06,4,0.0,547.9
+2002,DEMO-002002,2022-03-13,Central,Furniture,Tables,329.42,4,0.0,118.45
+2003,DEMO-002003,2022-03-23,West,Office Supplies,Binders,63.28,3,0.2,2.83
+2004,DEMO-002004,2022-03-29,East,Technology,Phones,346.46,5,0.2,-18.6
+2005,DEMO-002005,2022-03-30,Central,Technology,Monitors,152.55,1,0.1,7.6
+2006,DEMO-002006,2022-03-04,West,Office Supplies,Binders,24.79,1,0.0,7.97
+2007,DEMO-002007,2022-03-14,Central,Furniture,Bookcases,66.38,1,0.2,1.76
+2008,DEMO-002008,2022-03-08,West,Technology,Monitors,326.95,3,0.1,55.49
+2009,DEMO-002009,2022-03-22,Central,Office Supplies,Binders,231.24,5,0.0,66.45
+2010,DEMO-002010,2022-03-26,West,Furniture,Chairs,161.71,2,0.0,44.8
+2011,DEMO-002011,2022-03-09,West,Technology,Phones,774.15,3,0.0,186.27
+2012,DEMO-002012,2022-03-04,East,Furniture,Bookcases,176.62,1,0.1,44.77
+2013,DEMO-002013,2022-03-01,South,Technology,Phones,1007.32,5,0.0,380.67
+2014,DEMO-002014,2022-03-03,West,Furniture,Chairs,380.81,4,0.2,-4.48
+2015,DEMO-002015,2022-03-14,West,Technology,Accessories,380.66,2,0.1,104.63
+2016,DEMO-002016,2022-03-01,East,Office Supplies,Paper,28.01,1,0.1,5.18
+2017,DEMO-002017,2022-03-25,East,Technology,Accessories,496.62,5,0.1,102.17
+2018,DEMO-002018,2022-03-26,East,Technology,Accessories,100.53,1,0.0,22.63
+2019,DEMO-002019,2022-03-26,Central,Technology,Accessories,430.22,3,0.1,7.71
+2020,DEMO-002020,2022-03-17,East,Office Supplies,Binders,55.79,5,0.0,12.23
+2021,DEMO-002021,2022-03-12,East,Office Supplies,Binders,65.5,4,0.1,15.16
+2022,DEMO-002022,2022-03-05,West,Furniture,Bookcases,200.73,4,0.0,54.29
+2023,DEMO-002023,2022-03-08,West,Office Supplies,Paper,164.3,5,0.0,43.36
+2024,DEMO-002024,2022-03-08,West,Technology,Monitors,130.11,1,0.1,9.23
+2025,DEMO-002025,2022-03-17,Central,Furniture,Bookcases,610.61,5,0.0,141.67
+2026,DEMO-002026,2022-03-20,West,Technology,Accessories,509.81,5,0.0,128.43
+2027,DEMO-002027,2022-03-19,West,Technology,Accessories,868.8,5,0.0,271.76
+2028,DEMO-002028,2022-03-18,South,Technology,Accessories,254.3,2,0.0,35.88
+2029,DEMO-002029,2022-03-27,West,Office Supplies,Binders,74.97,4,0.2,-1.88
+2030,DEMO-002030,2022-03-21,Central,Technology,Monitors,241.47,2,0.0,68.46
+2031,DEMO-002031,2022-03-28,East,Furniture,Bookcases,230.53,3,0.1,41.41
+2032,DEMO-002032,2022-03-07,South,Technology,Monitors,332.96,4,0.2,9.18
+2033,DEMO-002033,2022-03-01,West,Technology,Accessories,700.23,4,0.0,172.4
+2034,DEMO-002034,2022-03-24,East,Technology,Phones,282.58,3,0.0,82.49
+2035,DEMO-002035,2022-03-31,Central,Office Supplies,Paper,99.8,4,0.1,16.21
+2036,DEMO-002036,2022-03-14,East,Furniture,Chairs,348.53,5,0.1,103.61
+2037,DEMO-002037,2022-03-10,East,Furniture,Bookcases,322.68,5,0.1,73.85
+2038,DEMO-002038,2022-03-05,West,Furniture,Chairs,449.3,4,0.2,25.37
+2039,DEMO-002039,2022-03-05,Central,Office Supplies,Paper,227.36,4,0.2,33.62
+2040,DEMO-002040,2022-03-03,East,Furniture,Bookcases,341.28,2,0.0,90.57
+2041,DEMO-002041,2022-03-10,West,Technology,Accessories,438.69,5,0.0,115.08
+2042,DEMO-002042,2022-03-01,Central,Office Supplies,Paper,131.98,4,0.1,14.24
+2043,DEMO-002043,2022-03-06,South,Office Supplies,Storage,53.26,2,0.1,14.5
+2044,DEMO-002044,2022-03-01,East,Furniture,Chairs,294.73,4,0.1,69.81
+2045,DEMO-002045,2022-03-26,South,Technology,Accessories,840.97,5,0.2,42.12
+2046,DEMO-002046,2022-03-05,West,Office Supplies,Paper,62.73,1,0.0,11.87
+2047,DEMO-002047,2022-03-19,West,Technology,Phones,308.19,2,0.1,19.54
+2048,DEMO-002048,2022-03-07,Central,Furniture,Chairs,260.55,2,0.2,18.85
+2049,DEMO-002049,2022-03-09,West,Furniture,Bookcases,172.15,2,0.2,-15.17
+2050,DEMO-002050,2022-03-31,East,Office Supplies,Binders,21.08,1,0.1,1.07
+2051,DEMO-002051,2022-03-28,South,Technology,Phones,52.52,1,0.3,-2.46
+2052,DEMO-002052,2022-03-16,Central,Office Supplies,Binders,38.67,1,0.0,11.79
+2053,DEMO-002053,2022-03-02,West,Office Supplies,Paper,33.89,1,0.0,8.75
+2054,DEMO-002054,2022-03-02,West,Office Supplies,Storage,99.55,3,0.0,34.41
+2055,DEMO-002055,2022-03-02,East,Furniture,Bookcases,361.27,3,0.0,73.75
+2056,DEMO-002056,2022-03-18,West,Technology,Accessories,278.51,3,0.0,95.98
+2057,DEMO-002057,2022-03-22,West,Office Supplies,Binders,30.19,1,0.0,11.32
+2058,DEMO-002058,2022-03-19,West,Technology,Phones,195.47,2,0.1,32.27
+2059,DEMO-002059,2022-03-19,South,Technology,Accessories,138.42,1,0.0,39.46
+2060,DEMO-002060,2022-03-17,East,Furniture,Bookcases,100.88,1,0.3,-6.32
+2061,DEMO-002061,2022-03-15,Central,Technology,Phones,536.15,4,0.0,161.73
+2062,DEMO-002062,2022-03-10,Central,Office Supplies,Paper,184.49,4,0.1,29.42
+2063,DEMO-002063,2022-03-24,Central,Furniture,Tables,555.07,4,0.0,113.09
+2064,DEMO-002064,2022-03-07,Central,Technology,Accessories,230.0,4,0.2,-1.33
+2065,DEMO-002065,2022-03-31,East,Technology,Accessories,360.22,4,0.2,6.94
+2066,DEMO-002066,2022-03-04,West,Office Supplies,Paper,64.44,3,0.1,13.01
+2067,DEMO-002067,2022-03-03,West,Furniture,Bookcases,655.98,5,0.1,146.72
+2068,DEMO-002068,2022-03-04,West,Office Supplies,Storage,29.26,1,0.3,-2.95
+2069,DEMO-002069,2022-03-29,West,Office Supplies,Paper,102.92,5,0.0,27.61
+2070,DEMO-002070,2022-03-31,Central,Furniture,Chairs,122.77,2,0.2,7.08
+2071,DEMO-002071,2022-03-16,South,Office Supplies,Paper,81.18,4,0.0,19.17
+2072,DEMO-002072,2022-03-14,Central,Office Supplies,Binders,61.46,2,0.0,21.71
+2073,DEMO-002073,2022-03-26,East,Furniture,Tables,515.35,5,0.1,49.98
+2074,DEMO-002074,2022-03-09,South,Office Supplies,Binders,80.27,3,0.0,19.84
+2075,DEMO-002075,2022-03-07,Central,Technology,Monitors,702.4,5,0.1,124.45
+2076,DEMO-002076,2022-03-20,West,Office Supplies,Binders,88.14,3,0.0,38.1
+2077,DEMO-002077,2022-03-30,East,Office Supplies,Binders,84.25,2,0.1,17.46
+2078,DEMO-002078,2022-03-21,West,Furniture,Tables,515.66,4,0.0,147.06
+2079,DEMO-002079,2022-03-26,West,Office Supplies,Paper,56.44,3,0.1,7.8
+2080,DEMO-002080,2022-03-22,South,Furniture,Chairs,616.11,5,0.1,78.24
+2081,DEMO-002081,2022-03-17,South,Furniture,Chairs,254.2,4,0.1,44.21
+2082,DEMO-002082,2022-03-30,West,Office Supplies,Binders,64.03,2,0.0,13.41
+2083,DEMO-002083,2022-03-02,West,Furniture,Chairs,489.14,5,0.0,98.91
+2084,DEMO-002084,2022-03-25,West,Furniture,Tables,87.4,1,0.1,4.16
+2085,DEMO-002085,2022-03-19,East,Office Supplies,Binders,66.06,2,0.0,22.72
+2086,DEMO-002086,2022-03-19,South,Technology,Phones,342.01,5,0.0,108.73
+2087,DEMO-002087,2022-03-12,South,Technology,Monitors,306.34,4,0.0,62.64
+2088,DEMO-002088,2022-03-29,Central,Office Supplies,Binders,89.89,2,0.0,21.2
+2089,DEMO-002089,2022-03-07,South,Technology,Accessories,213.25,2,0.1,18.65
+2090,DEMO-002090,2022-03-11,West,Office Supplies,Paper,34.22,1,0.0,7.47
+2091,DEMO-002091,2022-03-31,East,Technology,Monitors,54.09,1,0.1,5.92
+2092,DEMO-002092,2022-03-11,East,Furniture,Chairs,534.78,4,0.0,183.89
+2093,DEMO-002093,2022-03-18,West,Furniture,Tables,346.94,3,0.0,82.16
+2094,DEMO-002094,2022-03-07,South,Furniture,Tables,272.67,4,0.1,41.14
+2095,DEMO-002095,2022-03-20,Central,Furniture,Chairs,278.76,4,0.0,40.71
+2096,DEMO-002096,2022-03-24,West,Office Supplies,Binders,55.43,4,0.2,-3.27
+2097,DEMO-002097,2022-03-20,Central,Furniture,Chairs,361.99,5,0.1,66.09
+2098,DEMO-002098,2022-03-16,South,Office Supplies,Storage,98.83,4,0.0,27.09
+2099,DEMO-002099,2022-03-07,East,Technology,Accessories,390.85,4,0.1,62.47
+2100,DEMO-002100,2022-03-18,East,Furniture,Bookcases,313.71,4,0.1,44.5
+2101,DEMO-002101,2022-03-02,West,Furniture,Chairs,330.23,5,0.2,31.01
+2102,DEMO-002102,2022-03-09,East,Technology,Accessories,787.71,5,0.0,291.26
+2103,DEMO-002103,2022-03-10,Central,Technology,Monitors,354.85,2,0.0,103.75
+2104,DEMO-002104,2022-03-12,East,Office Supplies,Binders,192.96,4,0.0,52.57
+2105,DEMO-002105,2022-03-16,East,Technology,Phones,598.42,5,0.1,59.05
+2106,DEMO-002106,2022-03-05,East,Furniture,Bookcases,233.02,2,0.1,29.21
+2107,DEMO-002107,2022-03-20,West,Office Supplies,Paper,49.67,2,0.1,7.22
+2108,DEMO-002108,2022-03-24,Central,Technology,Phones,385.29,4,0.0,94.14
+2109,DEMO-002109,2022-03-22,West,Furniture,Tables,286.53,2,0.1,62.08
+2110,DEMO-002110,2022-03-17,Central,Office Supplies,Storage,89.35,4,0.3,-4.23
+2111,DEMO-002111,2022-03-04,West,Office Supplies,Paper,113.01,5,0.2,9.8
+2112,DEMO-002112,2022-03-21,Central,Technology,Phones,490.89,4,0.0,187.04
+2113,DEMO-002113,2022-03-23,West,Technology,Monitors,472.76,5,0.1,62.31
+2114,DEMO-002114,2022-03-04,East,Technology,Accessories,680.3,5,0.1,22.58
+2115,DEMO-002115,2022-03-26,Central,Furniture,Tables,401.38,4,0.0,150.9
+2116,DEMO-002116,2022-03-12,East,Furniture,Tables,337.99,4,0.0,101.31
+2117,DEMO-002117,2022-03-26,West,Technology,Phones,823.21,5,0.1,169.35
+2118,DEMO-002118,2022-03-19,West,Furniture,Tables,170.34,2,0.2,10.27
+2119,DEMO-002119,2022-03-19,East,Technology,Accessories,584.56,5,0.2,9.03
+2120,DEMO-002120,2022-03-11,West,Office Supplies,Paper,20.65,1,0.1,5.83
+2121,DEMO-002121,2022-03-28,East,Technology,Phones,248.95,3,0.3,-28.48
+2122,DEMO-002122,2022-03-28,South,Office Supplies,Paper,96.62,3,0.1,15.7
+2123,DEMO-002123,2022-04-17,East,Technology,Monitors,121.44,2,0.1,8.98
+2124,DEMO-002124,2022-04-29,East,Furniture,Tables,75.08,1,0.0,23.78
+2125,DEMO-002125,2022-04-09,East,Office Supplies,Binders,15.71,1,0.2,0.07
+2126,DEMO-002126,2022-04-23,East,Office Supplies,Binders,89.98,4,0.1,25.12
+2127,DEMO-002127,2022-04-18,Central,Technology,Monitors,405.51,2,0.0,154.02
+2128,DEMO-002128,2022-04-15,East,Technology,Monitors,493.04,5,0.2,47.4
+2129,DEMO-002129,2022-04-16,East,Office Supplies,Storage,55.64,5,0.2,-3.15
+2130,DEMO-002130,2022-04-25,West,Office Supplies,Paper,111.95,4,0.0,39.44
+2131,DEMO-002131,2022-04-25,South,Office Supplies,Storage,177.21,5,0.2,6.73
+2132,DEMO-002132,2022-04-05,East,Office Supplies,Paper,196.19,5,0.2,8.01
+2133,DEMO-002133,2022-04-08,East,Office Supplies,Binders,237.43,5,0.0,51.64
+2134,DEMO-002134,2022-04-01,Central,Furniture,Bookcases,182.06,2,0.0,42.3
+2135,DEMO-002135,2022-04-04,West,Office Supplies,Storage,213.32,5,0.2,6.19
+2136,DEMO-002136,2022-04-12,Central,Office Supplies,Storage,68.39,4,0.0,18.53
+2137,DEMO-002137,2022-04-19,Central,Furniture,Chairs,320.52,3,0.0,109.35
+2138,DEMO-002138,2022-04-14,East,Furniture,Chairs,301.98,2,0.1,58.04
+2139,DEMO-002139,2022-04-12,West,Furniture,Bookcases,345.66,5,0.2,-0.94
+2140,DEMO-002140,2022-04-24,South,Technology,Accessories,324.49,3,0.3,-29.45
+2141,DEMO-002141,2022-04-10,East,Furniture,Tables,127.26,2,0.2,4.64
+2142,DEMO-002142,2022-04-22,East,Technology,Accessories,587.23,5,0.1,91.98
+2143,DEMO-002143,2022-04-24,Central,Furniture,Bookcases,444.83,3,0.1,44.95
+2144,DEMO-002144,2022-04-17,South,Technology,Phones,150.22,1,0.2,-5.99
+2145,DEMO-002145,2022-04-24,Central,Furniture,Chairs,347.98,5,0.2,22.68
+2146,DEMO-002146,2022-04-25,South,Office Supplies,Paper,153.53,3,0.0,40.79
+2147,DEMO-002147,2022-04-18,East,Furniture,Bookcases,150.78,1,0.0,42.49
+2148,DEMO-002148,2022-04-29,East,Technology,Accessories,226.34,2,0.2,-7.91
+2149,DEMO-002149,2022-04-30,Central,Office Supplies,Storage,112.36,3,0.1,19.26
+2150,DEMO-002150,2022-04-18,East,Technology,Phones,171.63,2,0.1,31.39
+2151,DEMO-002151,2022-04-09,East,Office Supplies,Binders,106.64,2,0.0,37.85
+2152,DEMO-002152,2022-04-29,East,Technology,Phones,255.14,2,0.1,40.29
+2153,DEMO-002153,2022-04-15,Central,Furniture,Bookcases,786.07,5,0.1,162.51
+2154,DEMO-002154,2022-04-10,South,Office Supplies,Storage,37.22,1,0.2,1.88
+2155,DEMO-002155,2022-04-03,Central,Office Supplies,Paper,42.56,3,0.1,8.44
+2156,DEMO-002156,2022-04-21,South,Furniture,Chairs,402.69,5,0.0,105.37
+2157,DEMO-002157,2022-04-11,East,Technology,Phones,297.14,4,0.2,-17.68
+2158,DEMO-002158,2022-04-29,West,Office Supplies,Storage,37.31,1,0.2,7.49
+2159,DEMO-002159,2022-04-01,East,Technology,Accessories,785.0,5,0.0,216.23
+2160,DEMO-002160,2022-04-18,Central,Office Supplies,Paper,106.08,3,0.2,1.15
+2161,DEMO-002161,2022-04-29,Central,Office Supplies,Binders,47.69,2,0.0,10.1
+2162,DEMO-002162,2022-04-26,Central,Office Supplies,Binders,95.07,4,0.1,23.7
+2163,DEMO-002163,2022-04-19,Central,Office Supplies,Binders,185.19,4,0.0,41.17
+2164,DEMO-002164,2022-04-26,East,Office Supplies,Storage,137.72,2,0.0,35.37
+2165,DEMO-002165,2022-04-03,West,Technology,Monitors,541.01,3,0.2,27.65
+2166,DEMO-002166,2022-04-10,South,Technology,Accessories,473.86,5,0.2,3.36
+2167,DEMO-002167,2022-04-14,East,Office Supplies,Storage,193.08,5,0.0,58.38
+2168,DEMO-002168,2022-04-06,South,Office Supplies,Storage,122.38,3,0.0,41.8
+2169,DEMO-002169,2022-04-25,East,Office Supplies,Storage,142.46,5,0.1,30.41
+2170,DEMO-002170,2022-04-07,South,Furniture,Bookcases,361.56,5,0.2,4.74
+2171,DEMO-002171,2022-04-30,West,Technology,Phones,169.65,2,0.2,20.41
+2172,DEMO-002172,2022-04-26,East,Technology,Phones,165.72,2,0.3,-27.47
+2173,DEMO-002173,2022-04-12,West,Technology,Monitors,713.79,4,0.0,239.75
+2174,DEMO-002174,2022-04-14,West,Furniture,Bookcases,159.25,3,0.2,5.82
+2175,DEMO-002175,2022-04-10,West,Furniture,Chairs,128.02,1,0.2,10.68
+2176,DEMO-002176,2022-04-01,East,Technology,Accessories,512.74,2,0.0,146.82
+2177,DEMO-002177,2022-04-30,South,Office Supplies,Storage,21.31,1,0.1,2.63
+2178,DEMO-002178,2022-04-03,Central,Furniture,Tables,604.41,4,0.1,109.82
+2179,DEMO-002179,2022-04-04,South,Office Supplies,Paper,63.47,3,0.2,1.99
+2180,DEMO-002180,2022-04-21,East,Office Supplies,Storage,157.28,5,0.0,58.68
+2181,DEMO-002181,2022-04-13,East,Furniture,Bookcases,421.24,4,0.1,77.2
+2182,DEMO-002182,2022-04-12,West,Technology,Accessories,187.37,2,0.2,-8.65
+2183,DEMO-002183,2022-04-04,South,Technology,Phones,995.25,5,0.0,398.88
+2184,DEMO-002184,2022-04-19,South,Office Supplies,Binders,48.67,2,0.0,12.27
+2185,DEMO-002185,2022-04-08,West,Office Supplies,Storage,124.97,3,0.0,38.17
+2186,DEMO-002186,2022-04-03,East,Office Supplies,Storage,62.41,3,0.1,15.99
+2187,DEMO-002187,2022-04-23,East,Technology,Monitors,464.82,4,0.2,54.22
+2188,DEMO-002188,2022-04-29,West,Furniture,Tables,251.76,4,0.0,106.26
+2189,DEMO-002189,2022-04-30,West,Furniture,Bookcases,88.27,1,0.0,28.08
+2190,DEMO-002190,2022-04-10,East,Technology,Accessories,572.6,4,0.0,169.8
+2191,DEMO-002191,2022-04-03,East,Furniture,Chairs,789.44,5,0.3,-54.65
+2192,DEMO-002192,2022-04-28,East,Furniture,Bookcases,71.4,1,0.2,6.72
+2193,DEMO-002193,2022-04-14,West,Technology,Accessories,184.18,1,0.0,60.76
+2194,DEMO-002194,2022-04-28,Central,Office Supplies,Paper,29.25,1,0.2,1.01
+2195,DEMO-002195,2022-04-05,East,Office Supplies,Binders,22.17,1,0.0,6.45
+2196,DEMO-002196,2022-04-17,South,Technology,Accessories,356.06,5,0.0,68.73
+2197,DEMO-002197,2022-04-20,West,Office Supplies,Storage,58.99,3,0.0,18.23
+2198,DEMO-002198,2022-04-27,East,Technology,Monitors,177.1,3,0.1,32.24
+2199,DEMO-002199,2022-04-11,West,Furniture,Tables,489.34,4,0.0,139.89
+2200,DEMO-002200,2022-04-10,South,Office Supplies,Storage,120.33,4,0.1,28.61
+2201,DEMO-002201,2022-04-24,East,Furniture,Chairs,72.7,1,0.2,-4.53
+2202,DEMO-002202,2022-04-07,Central,Technology,Monitors,226.68,3,0.2,4.56
+2203,DEMO-002203,2022-04-22,South,Furniture,Bookcases,443.49,3,0.0,97.92
+2204,DEMO-002204,2022-04-02,Central,Office Supplies,Storage,68.25,3,0.2,7.66
+2205,DEMO-002205,2022-04-07,East,Office Supplies,Paper,59.31,2,0.1,11.14
+2206,DEMO-002206,2022-04-21,East,Office Supplies,Binders,80.49,4,0.1,14.76
+2207,DEMO-002207,2022-04-04,South,Furniture,Tables,459.62,3,0.1,84.52
+2208,DEMO-002208,2022-04-20,East,Technology,Phones,482.78,5,0.1,78.71
+2209,DEMO-002209,2022-04-08,Central,Office Supplies,Binders,37.83,1,0.0,7.59
+2210,DEMO-002210,2022-04-01,West,Furniture,Chairs,245.35,3,0.0,76.7
+2211,DEMO-002211,2022-04-22,South,Furniture,Bookcases,204.56,3,0.2,26.9
+2212,DEMO-002212,2022-04-06,East,Office Supplies,Paper,62.83,3,0.2,5.43
+2213,DEMO-002213,2022-04-08,Central,Office Supplies,Binders,116.85,5,0.2,5.8
+2214,DEMO-002214,2022-04-28,West,Technology,Monitors,97.96,1,0.0,16.13
+2215,DEMO-002215,2022-04-26,South,Technology,Monitors,564.9,4,0.2,23.32
+2216,DEMO-002216,2022-04-20,South,Office Supplies,Storage,26.23,1,0.1,5.64
+2217,DEMO-002217,2022-04-18,Central,Furniture,Tables,153.71,1,0.1,28.95
+2218,DEMO-002218,2022-04-19,Central,Office Supplies,Paper,75.37,3,0.2,7.27
+2219,DEMO-002219,2022-04-04,West,Furniture,Chairs,104.94,1,0.1,12.54
+2220,DEMO-002220,2022-04-29,East,Office Supplies,Binders,70.3,3,0.2,8.11
+2221,DEMO-002221,2022-04-09,Central,Office Supplies,Paper,30.22,1,0.1,5.57
+2222,DEMO-002222,2022-04-02,West,Furniture,Chairs,322.97,4,0.0,61.89
+2223,DEMO-002223,2022-04-21,Central,Furniture,Tables,484.71,5,0.0,141.01
+2224,DEMO-002224,2022-04-22,South,Office Supplies,Storage,79.25,3,0.1,12.09
+2225,DEMO-002225,2022-04-05,West,Office Supplies,Paper,68.28,5,0.0,24.83
+2226,DEMO-002226,2022-04-03,West,Office Supplies,Binders,141.19,5,0.0,36.49
+2227,DEMO-002227,2022-04-05,East,Technology,Accessories,508.25,4,0.2,-7.03
+2228,DEMO-002228,2022-04-28,Central,Technology,Phones,343.06,4,0.3,-34.85
+2229,DEMO-002229,2022-04-28,West,Office Supplies,Binders,35.98,1,0.0,6.21
+2230,DEMO-002230,2022-04-28,South,Technology,Monitors,63.92,1,0.2,7.79
+2231,DEMO-002231,2022-04-30,East,Office Supplies,Storage,256.32,5,0.0,66.8
+2232,DEMO-002232,2022-04-11,Central,Furniture,Chairs,228.28,2,0.1,41.85
+2233,DEMO-002233,2022-04-20,Central,Technology,Phones,1615.87,5,0.1,309.63
+2234,DEMO-002234,2022-04-15,East,Office Supplies,Storage,165.7,4,0.0,38.8
+2235,DEMO-002235,2022-04-13,Central,Furniture,Tables,348.5,4,0.1,30.89
+2236,DEMO-002236,2022-04-20,Central,Office Supplies,Storage,93.25,3,0.1,10.46
+2237,DEMO-002237,2022-04-25,West,Office Supplies,Binders,108.17,5,0.1,29.9
+2238,DEMO-002238,2022-04-04,Central,Furniture,Tables,98.86,1,0.3,1.72
+2239,DEMO-002239,2022-04-20,West,Office Supplies,Binders,73.72,3,0.2,1.91
+2240,DEMO-002240,2022-04-04,West,Office Supplies,Binders,144.35,5,0.0,46.54
+2241,DEMO-002241,2022-04-30,East,Technology,Accessories,512.66,5,0.0,121.97
+2242,DEMO-002242,2022-04-24,Central,Office Supplies,Paper,67.32,2,0.2,2.41
+2243,DEMO-002243,2022-04-15,South,Furniture,Bookcases,366.67,3,0.2,19.06
+2244,DEMO-002244,2022-04-24,Central,Furniture,Chairs,397.68,5,0.1,100.17
+2245,DEMO-002245,2022-04-19,East,Technology,Monitors,490.42,5,0.1,76.23
+2246,DEMO-002246,2022-04-11,West,Technology,Phones,505.61,3,0.1,103.93
+2247,DEMO-002247,2022-04-30,Central,Office Supplies,Storage,24.36,1,0.1,3.23
+2248,DEMO-002248,2022-04-27,West,Technology,Monitors,231.67,3,0.0,94.22
+2249,DEMO-002249,2022-04-11,West,Office Supplies,Storage,122.64,3,0.0,13.83
+2250,DEMO-002250,2022-04-23,West,Furniture,Bookcases,411.2,4,0.1,14.7
+2251,DEMO-002251,2022-04-10,East,Technology,Accessories,451.22,4,0.1,63.04
+2252,DEMO-002252,2022-04-11,South,Office Supplies,Binders,85.62,4,0.1,14.4
+2253,DEMO-002253,2022-04-02,West,Furniture,Tables,108.19,2,0.2,6.87
+2254,DEMO-002254,2022-04-13,South,Furniture,Chairs,101.23,1,0.0,40.88
+2255,DEMO-002255,2022-04-22,West,Office Supplies,Storage,20.82,1,0.1,4.74
+2256,DEMO-002256,2022-04-09,Central,Technology,Phones,133.71,1,0.2,6.81
+2257,DEMO-002257,2022-04-23,West,Office Supplies,Storage,14.05,1,0.1,1.06
+2258,DEMO-002258,2022-04-26,West,Technology,Monitors,517.16,3,0.2,-3.61
+2259,DEMO-002259,2022-04-24,Central,Office Supplies,Binders,136.57,5,0.2,6.56
+2260,DEMO-002260,2022-04-19,West,Office Supplies,Binders,195.94,5,0.0,46.08
+2261,DEMO-002261,2022-04-11,West,Technology,Phones,496.61,4,0.1,60.2
+2262,DEMO-002262,2022-04-27,South,Furniture,Chairs,286.6,4,0.0,56.75
+2263,DEMO-002263,2022-04-18,Central,Office Supplies,Paper,125.67,3,0.0,27.19
+2264,DEMO-002264,2022-04-23,South,Technology,Accessories,256.22,2,0.2,32.16
+2265,DEMO-002265,2022-04-18,South,Technology,Monitors,380.35,3,0.2,7.73
+2266,DEMO-002266,2022-04-16,East,Technology,Accessories,479.51,5,0.0,158.13
+2267,DEMO-002267,2022-04-29,East,Technology,Accessories,227.49,1,0.0,43.74
+2268,DEMO-002268,2022-04-23,West,Technology,Phones,101.96,1,0.1,10.41
+2269,DEMO-002269,2022-04-10,Central,Technology,Phones,289.07,2,0.0,52.53
+2270,DEMO-002270,2022-04-05,West,Furniture,Bookcases,265.7,3,0.0,73.41
+2271,DEMO-002271,2022-04-07,East,Furniture,Bookcases,357.61,3,0.2,30.83
+2272,DEMO-002272,2022-04-15,Central,Office Supplies,Binders,124.38,4,0.0,35.49
+2273,DEMO-002273,2022-04-09,Central,Furniture,Chairs,111.22,1,0.2,8.38
+2274,DEMO-002274,2022-04-30,South,Technology,Monitors,520.56,5,0.0,172.22
+2275,DEMO-002275,2022-04-19,East,Office Supplies,Paper,40.0,1,0.0,9.57
+2276,DEMO-002276,2022-04-12,East,Furniture,Bookcases,555.66,5,0.0,160.66
+2277,DEMO-002277,2022-04-11,West,Technology,Monitors,564.18,4,0.0,233.18
+2278,DEMO-002278,2022-05-25,West,Furniture,Tables,339.5,4,0.0,69.67
+2279,DEMO-002279,2022-05-13,East,Office Supplies,Paper,87.25,2,0.0,27.49
+2280,DEMO-002280,2022-05-13,Central,Technology,Accessories,359.71,4,0.0,123.48
+2281,DEMO-002281,2022-05-02,West,Office Supplies,Binders,27.19,1,0.1,3.76
+2282,DEMO-002282,2022-05-21,East,Office Supplies,Paper,29.37,1,0.0,7.23
+2283,DEMO-002283,2022-05-04,West,Technology,Accessories,729.71,5,0.0,144.7
+2284,DEMO-002284,2022-05-12,East,Office Supplies,Binders,25.77,1,0.0,7.2
+2285,DEMO-002285,2022-05-03,West,Furniture,Tables,87.24,1,0.0,25.71
+2286,DEMO-002286,2022-05-25,Central,Technology,Monitors,267.5,4,0.3,-36.56
+2287,DEMO-002287,2022-05-07,East,Office Supplies,Storage,21.78,1,0.1,2.05
+2288,DEMO-002288,2022-05-23,Central,Furniture,Bookcases,274.44,3,0.2,27.17
+2289,DEMO-002289,2022-05-01,Central,Office Supplies,Paper,116.36,2,0.1,21.93
+2290,DEMO-002290,2022-05-24,West,Technology,Phones,276.45,2,0.2,-4.96
+2291,DEMO-002291,2022-05-18,West,Office Supplies,Paper,78.58,2,0.0,16.21
+2292,DEMO-002292,2022-05-30,West,Technology,Accessories,365.88,2,0.0,107.81
+2293,DEMO-002293,2022-05-10,West,Office Supplies,Paper,130.58,4,0.0,35.63
+2294,DEMO-002294,2022-05-27,West,Technology,Monitors,534.9,5,0.2,7.36
+2295,DEMO-002295,2022-05-12,Central,Office Supplies,Binders,70.66,2,0.1,16.42
+2296,DEMO-002296,2022-05-07,East,Furniture,Bookcases,429.1,5,0.2,-26.06
+2297,DEMO-002297,2022-05-02,West,Technology,Monitors,482.37,5,0.0,166.51
+2298,DEMO-002298,2022-05-03,East,Office Supplies,Binders,97.7,3,0.0,34.18
+2299,DEMO-002299,2022-05-04,South,Office Supplies,Storage,182.61,3,0.1,48.74
+2300,DEMO-002300,2022-05-04,Central,Office Supplies,Storage,112.44,5,0.0,35.19
+2301,DEMO-002301,2022-05-30,West,Technology,Phones,569.1,4,0.2,29.89
+2302,DEMO-002302,2022-05-06,West,Office Supplies,Binders,212.23,5,0.1,33.99
+2303,DEMO-002303,2022-05-31,East,Office Supplies,Storage,59.19,4,0.0,20.23
+2304,DEMO-002304,2022-05-26,Central,Technology,Phones,256.16,2,0.0,65.31
+2305,DEMO-002305,2022-05-06,East,Technology,Phones,638.13,4,0.0,193.25
+2306,DEMO-002306,2022-05-26,Central,Technology,Monitors,544.12,4,0.0,144.93
+2307,DEMO-002307,2022-05-28,Central,Furniture,Bookcases,197.79,3,0.1,52.98
+2308,DEMO-002308,2022-05-12,South,Furniture,Tables,331.27,4,0.3,-39.06
+2309,DEMO-002309,2022-05-04,East,Furniture,Bookcases,471.1,5,0.0,135.19
+2310,DEMO-002310,2022-05-16,West,Office Supplies,Binders,121.2,3,0.1,21.89
+2311,DEMO-002311,2022-05-20,West,Technology,Accessories,664.06,4,0.0,186.18
+2312,DEMO-002312,2022-05-08,East,Furniture,Tables,306.47,4,0.2,32.49
+2313,DEMO-002313,2022-05-13,South,Furniture,Chairs,185.28,3,0.0,41.57
+2314,DEMO-002314,2022-05-02,West,Office Supplies,Storage,56.26,3,0.3,0.89
+2315,DEMO-002315,2022-05-25,East,Office Supplies,Paper,68.57,2,0.0,18.64
+2316,DEMO-002316,2022-05-12,West,Office Supplies,Paper,24.57,1,0.1,2.35
+2317,DEMO-002317,2022-05-16,Central,Furniture,Chairs,382.49,4,0.0,105.64
+2318,DEMO-002318,2022-05-09,West,Office Supplies,Storage,139.76,5,0.0,26.39
+2319,DEMO-002319,2022-05-13,East,Office Supplies,Storage,195.7,4,0.1,44.68
+2320,DEMO-002320,2022-05-06,Central,Furniture,Chairs,426.22,5,0.0,104.09
+2321,DEMO-002321,2022-05-16,West,Technology,Monitors,654.79,4,0.2,20.5
+2322,DEMO-002322,2022-05-20,West,Technology,Accessories,911.33,5,0.2,13.94
+2323,DEMO-002323,2022-05-26,Central,Office Supplies,Binders,56.41,2,0.2,-3.17
+2324,DEMO-002324,2022-05-15,Central,Furniture,Tables,291.15,3,0.0,81.47
+2325,DEMO-002325,2022-05-11,East,Furniture,Tables,394.64,4,0.1,68.62
+2326,DEMO-002326,2022-05-05,West,Office Supplies,Paper,131.09,5,0.2,4.38
+2327,DEMO-002327,2022-05-12,West,Technology,Monitors,149.65,1,0.2,22.0
+2328,DEMO-002328,2022-05-25,West,Technology,Monitors,495.99,5,0.0,148.76
+2329,DEMO-002329,2022-05-26,South,Office Supplies,Storage,45.45,2,0.1,7.12
+2330,DEMO-002330,2022-05-05,South,Furniture,Chairs,231.46,4,0.0,79.32
+2331,DEMO-002331,2022-05-15,West,Furniture,Chairs,429.86,2,0.2,20.47
+2332,DEMO-002332,2022-05-04,West,Technology,Phones,193.96,2,0.0,42.48
+2333,DEMO-002333,2022-05-05,Central,Furniture,Chairs,383.5,4,0.1,39.96
+2334,DEMO-002334,2022-05-26,South,Office Supplies,Storage,188.77,5,0.0,43.89
+2335,DEMO-002335,2022-05-30,West,Furniture,Tables,468.49,5,0.0,139.18
+2336,DEMO-002336,2022-05-16,West,Office Supplies,Storage,42.4,1,0.2,6.67
+2337,DEMO-002337,2022-05-22,West,Furniture,Chairs,691.96,5,0.0,173.23
+2338,DEMO-002338,2022-05-13,West,Office Supplies,Paper,78.45,3,0.2,2.08
+2339,DEMO-002339,2022-05-15,East,Office Supplies,Binders,43.96,2,0.1,5.3
+2340,DEMO-002340,2022-05-03,West,Technology,Monitors,170.54,2,0.1,21.61
+2341,DEMO-002341,2022-05-31,West,Office Supplies,Storage,57.84,2,0.0,19.0
+2342,DEMO-002342,2022-05-01,South,Office Supplies,Paper,61.53,3,0.1,9.6
+2343,DEMO-002343,2022-05-24,Central,Furniture,Chairs,297.03,5,0.1,33.49
+2344,DEMO-002344,2022-05-30,West,Technology,Accessories,500.63,3,0.0,99.38
+2345,DEMO-002345,2022-05-25,West,Furniture,Bookcases,155.02,3,0.2,14.46
+2346,DEMO-002346,2022-05-21,West,Technology,Accessories,1131.69,5,0.0,441.86
+2347,DEMO-002347,2022-05-27,Central,Office Supplies,Paper,137.91,4,0.2,11.97
+2348,DEMO-002348,2022-05-02,West,Office Supplies,Paper,66.85,3,0.2,6.4
+2349,DEMO-002349,2022-05-04,East,Office Supplies,Storage,66.93,1,0.0,20.4
+2350,DEMO-002350,2022-05-04,South,Office Supplies,Paper,87.9,4,0.1,19.9
+2351,DEMO-002351,2022-05-11,Central,Furniture,Tables,470.38,3,0.0,146.0
+2352,DEMO-002352,2022-05-09,South,Office Supplies,Paper,45.43,2,0.3,-1.84
+2353,DEMO-002353,2022-05-23,East,Furniture,Tables,425.39,4,0.1,18.05
+2354,DEMO-002354,2022-05-30,East,Furniture,Chairs,126.62,1,0.1,41.9
+2355,DEMO-002355,2022-05-31,West,Furniture,Bookcases,152.21,3,0.2,6.35
+2356,DEMO-002356,2022-05-01,West,Technology,Accessories,240.67,2,0.1,37.46
+2357,DEMO-002357,2022-05-23,Central,Furniture,Chairs,444.37,4,0.2,45.18
+2358,DEMO-002358,2022-05-11,West,Technology,Monitors,275.13,3,0.1,65.1
+2359,DEMO-002359,2022-05-15,West,Office Supplies,Paper,120.62,4,0.0,46.38
+2360,DEMO-002360,2022-05-09,East,Office Supplies,Binders,76.21,2,0.0,21.25
+2361,DEMO-002361,2022-05-16,West,Office Supplies,Storage,64.93,4,0.0,21.58
+2362,DEMO-002362,2022-05-02,East,Office Supplies,Storage,42.86,2,0.2,1.95
+2363,DEMO-002363,2022-05-19,West,Furniture,Chairs,118.15,1,0.0,29.15
+2364,DEMO-002364,2022-05-10,East,Technology,Monitors,222.82,1,0.2,19.05
+2365,DEMO-002365,2022-05-10,West,Furniture,Chairs,445.59,3,0.0,143.51
+2366,DEMO-002366,2022-05-28,Central,Technology,Phones,324.62,2,0.1,55.24
+2367,DEMO-002367,2022-05-22,East,Furniture,Bookcases,376.66,4,0.1,23.71
+2368,DEMO-002368,2022-05-13,East,Office Supplies,Paper,62.7,3,0.3,-3.46
+2369,DEMO-002369,2022-05-28,South,Office Supplies,Paper,23.66,1,0.0,8.59
+2370,DEMO-002370,2022-05-09,East,Furniture,Bookcases,210.45,3,0.1,19.76
+2371,DEMO-002371,2022-05-23,Central,Furniture,Tables,434.08,4,0.0,118.83
+2372,DEMO-002372,2022-05-16,East,Office Supplies,Storage,86.83,2,0.0,27.47
+2373,DEMO-002373,2022-05-03,West,Office Supplies,Storage,151.96,4,0.0,45.69
+2374,DEMO-002374,2022-05-16,South,Technology,Accessories,348.07,3,0.0,76.55
+2375,DEMO-002375,2022-05-21,West,Technology,Monitors,180.69,2,0.1,37.06
+2376,DEMO-002376,2022-05-22,East,Office Supplies,Binders,68.42,5,0.1,6.25
+2377,DEMO-002377,2022-05-16,West,Office Supplies,Binders,12.71,1,0.2,0.02
+2378,DEMO-002378,2022-05-17,Central,Office Supplies,Binders,172.53,5,0.0,48.46
+2379,DEMO-002379,2022-05-07,South,Furniture,Tables,455.49,4,0.1,90.0
+2380,DEMO-002380,2022-05-03,East,Technology,Phones,358.65,5,0.0,87.84
+2381,DEMO-002381,2022-05-01,Central,Technology,Accessories,143.32,1,0.0,38.27
+2382,DEMO-002382,2022-05-15,West,Technology,Accessories,221.1,2,0.1,28.19
+2383,DEMO-002383,2022-05-31,East,Office Supplies,Binders,85.07,4,0.0,19.64
+2384,DEMO-002384,2022-05-08,East,Technology,Phones,378.79,5,0.1,41.36
+2385,DEMO-002385,2022-05-27,West,Technology,Phones,769.65,3,0.0,215.33
+2386,DEMO-002386,2022-05-10,West,Furniture,Bookcases,547.12,5,0.2,14.96
+2387,DEMO-002387,2022-05-18,Central,Furniture,Tables,229.97,3,0.1,39.92
+2388,DEMO-002388,2022-05-24,West,Office Supplies,Binders,145.15,4,0.2,16.43
+2389,DEMO-002389,2022-05-15,East,Technology,Phones,79.52,1,0.0,22.38
+2390,DEMO-002390,2022-05-25,West,Technology,Monitors,217.57,2,0.1,19.52
+2391,DEMO-002391,2022-05-07,Central,Office Supplies,Storage,104.98,2,0.0,14.49
+2392,DEMO-002392,2022-05-30,Central,Office Supplies,Storage,56.16,2,0.1,7.97
+2393,DEMO-002393,2022-05-07,West,Office Supplies,Paper,53.13,4,0.3,-0.4
+2394,DEMO-002394,2022-05-17,West,Office Supplies,Storage,83.56,2,0.0,18.57
+2395,DEMO-002395,2022-05-01,West,Office Supplies,Storage,159.3,4,0.1,30.04
+2396,DEMO-002396,2022-05-30,West,Furniture,Bookcases,530.88,5,0.0,126.99
+2397,DEMO-002397,2022-05-29,West,Furniture,Bookcases,276.58,3,0.2,9.93
+2398,DEMO-002398,2022-05-04,West,Technology,Monitors,136.27,1,0.2,2.49
+2399,DEMO-002399,2022-05-08,Central,Office Supplies,Storage,45.51,1,0.1,4.0
+2400,DEMO-002400,2022-05-14,South,Technology,Phones,986.49,4,0.1,111.0
+2401,DEMO-002401,2022-05-05,West,Office Supplies,Paper,231.38,3,0.1,31.74
+2402,DEMO-002402,2022-05-08,Central,Office Supplies,Storage,76.96,2,0.0,16.25
+2403,DEMO-002403,2022-05-29,South,Technology,Phones,346.02,3,0.0,81.09
+2404,DEMO-002404,2022-05-04,East,Office Supplies,Storage,130.75,3,0.1,18.94
+2405,DEMO-002405,2022-05-09,Central,Technology,Accessories,110.82,1,0.0,34.86
+2406,DEMO-002406,2022-05-25,East,Furniture,Tables,104.38,1,0.1,21.39
+2407,DEMO-002407,2022-05-09,West,Furniture,Tables,86.33,1,0.1,10.43
+2408,DEMO-002408,2022-05-12,East,Technology,Monitors,411.75,3,0.0,145.03
+2409,DEMO-002409,2022-05-15,East,Office Supplies,Binders,222.83,5,0.0,75.82
+2410,DEMO-002410,2022-05-31,South,Furniture,Tables,187.53,2,0.1,27.59
+2411,DEMO-002411,2022-05-23,East,Technology,Accessories,267.43,2,0.1,19.97
+2412,DEMO-002412,2022-05-28,Central,Office Supplies,Binders,45.81,2,0.2,2.3
+2413,DEMO-002413,2022-05-21,Central,Furniture,Chairs,531.4,4,0.0,195.43
+2414,DEMO-002414,2022-05-23,East,Office Supplies,Binders,108.1,5,0.2,6.8
+2415,DEMO-002415,2022-05-31,West,Furniture,Bookcases,250.41,4,0.1,62.58
+2416,DEMO-002416,2022-05-13,Central,Technology,Phones,360.02,2,0.0,97.07
+2417,DEMO-002417,2022-05-30,West,Technology,Phones,392.76,4,0.0,76.77
+2418,DEMO-002418,2022-05-25,Central,Furniture,Bookcases,233.31,3,0.0,47.32
+2419,DEMO-002419,2022-05-29,West,Office Supplies,Paper,43.99,1,0.2,4.08
+2420,DEMO-002420,2022-05-03,Central,Technology,Accessories,369.69,2,0.2,43.67
+2421,DEMO-002421,2022-05-18,West,Office Supplies,Binders,164.79,5,0.0,33.78
+2422,DEMO-002422,2022-05-24,South,Office Supplies,Binders,98.61,5,0.0,20.34
+2423,DEMO-002423,2022-05-13,East,Office Supplies,Paper,77.41,3,0.3,0.63
+2424,DEMO-002424,2022-05-29,West,Technology,Accessories,69.35,1,0.0,25.58
+2425,DEMO-002425,2022-05-30,Central,Office Supplies,Storage,75.91,4,0.2,1.74
+2426,DEMO-002426,2022-05-09,West,Technology,Monitors,810.53,5,0.2,80.88
+2427,DEMO-002427,2022-05-31,South,Furniture,Bookcases,842.39,5,0.0,231.38
+2428,DEMO-002428,2022-05-26,Central,Office Supplies,Binders,53.12,1,0.0,10.44
+2429,DEMO-002429,2022-05-15,East,Furniture,Tables,140.82,2,0.2,-0.8
+2430,DEMO-002430,2022-05-12,East,Furniture,Chairs,368.11,2,0.0,106.33
+2431,DEMO-002431,2022-05-28,West,Office Supplies,Paper,278.34,5,0.0,46.39
+2432,DEMO-002432,2022-05-23,South,Furniture,Chairs,437.6,3,0.0,102.65
+2433,DEMO-002433,2022-05-18,South,Office Supplies,Storage,101.65,4,0.0,27.77
+2434,DEMO-002434,2022-05-10,West,Office Supplies,Binders,58.84,2,0.0,18.74
+2435,DEMO-002435,2022-06-23,Central,Furniture,Bookcases,306.93,3,0.1,25.29
+2436,DEMO-002436,2022-06-09,West,Furniture,Chairs,581.08,5,0.0,132.19
+2437,DEMO-002437,2022-06-05,West,Technology,Accessories,271.93,2,0.0,89.44
+2438,DEMO-002438,2022-06-23,West,Furniture,Tables,57.78,1,0.1,13.7
+2439,DEMO-002439,2022-06-16,East,Office Supplies,Binders,96.63,3,0.0,22.96
+2440,DEMO-002440,2022-06-14,Central,Office Supplies,Paper,160.55,5,0.1,11.78
+2441,DEMO-002441,2022-06-10,South,Furniture,Bookcases,820.09,5,0.0,251.3
+2442,DEMO-002442,2022-06-22,West,Furniture,Chairs,682.78,5,0.1,159.88
+2443,DEMO-002443,2022-06-20,West,Office Supplies,Binders,27.53,1,0.1,6.55
+2444,DEMO-002444,2022-06-14,East,Office Supplies,Storage,203.99,3,0.1,24.29
+2445,DEMO-002445,2022-06-25,West,Furniture,Bookcases,723.93,5,0.2,49.57
+2446,DEMO-002446,2022-06-22,East,Technology,Monitors,627.07,4,0.0,184.18
+2447,DEMO-002447,2022-06-10,West,Office Supplies,Storage,66.55,4,0.3,0.67
+2448,DEMO-002448,2022-06-30,Central,Office Supplies,Storage,175.09,3,0.2,7.18
+2449,DEMO-002449,2022-06-17,East,Office Supplies,Binders,244.8,5,0.0,67.19
+2450,DEMO-002450,2022-06-16,West,Technology,Monitors,424.85,4,0.0,84.05
+2451,DEMO-002451,2022-06-05,West,Furniture,Chairs,368.15,4,0.1,33.07
+2452,DEMO-002452,2022-06-14,Central,Office Supplies,Storage,89.63,2,0.3,-5.7
+2453,DEMO-002453,2022-06-24,South,Office Supplies,Binders,147.38,4,0.2,5.57
+2454,DEMO-002454,2022-06-11,East,Technology,Phones,533.77,4,0.2,50.74
+2455,DEMO-002455,2022-06-04,West,Furniture,Tables,73.64,1,0.0,29.18
+2456,DEMO-002456,2022-06-11,East,Furniture,Bookcases,853.15,5,0.0,192.22
+2457,DEMO-002457,2022-06-21,Central,Office Supplies,Paper,112.55,5,0.2,2.47
+2458,DEMO-002458,2022-06-08,Central,Furniture,Chairs,281.62,4,0.3,-12.28
+2459,DEMO-002459,2022-06-27,South,Technology,Phones,267.24,2,0.0,93.97
+2460,DEMO-002460,2022-06-11,East,Technology,Monitors,132.09,1,0.1,24.76
+2461,DEMO-002461,2022-06-13,Central,Office Supplies,Storage,169.38,5,0.2,12.08
+2462,DEMO-002462,2022-06-07,West,Technology,Monitors,87.03,1,0.3,-8.34
+2463,DEMO-002463,2022-06-27,West,Office Supplies,Binders,26.17,1,0.0,8.7
+2464,DEMO-002464,2022-06-14,West,Technology,Monitors,473.73,4,0.0,124.48
+2465,DEMO-002465,2022-06-10,West,Technology,Monitors,915.16,4,0.2,67.31
+2466,DEMO-002466,2022-06-06,East,Technology,Monitors,861.07,5,0.3,-133.42
+2467,DEMO-002467,2022-06-30,West,Furniture,Tables,272.71,2,0.0,96.75
+2468,DEMO-002468,2022-06-25,East,Technology,Accessories,136.71,1,0.0,36.22
+2469,DEMO-002469,2022-06-15,South,Furniture,Chairs,180.81,2,0.1,20.73
+2470,DEMO-002470,2022-06-08,Central,Office Supplies,Paper,99.08,3,0.2,12.24
+2471,DEMO-002471,2022-06-02,East,Furniture,Chairs,594.55,5,0.1,130.63
+2472,DEMO-002472,2022-06-23,South,Office Supplies,Paper,25.69,1,0.1,4.8
+2473,DEMO-002473,2022-06-19,West,Technology,Accessories,554.31,4,0.2,-4.39
+2474,DEMO-002474,2022-06-15,South,Office Supplies,Paper,139.18,3,0.1,21.77
+2475,DEMO-002475,2022-06-22,West,Furniture,Tables,236.19,2,0.1,63.99
+2476,DEMO-002476,2022-06-10,East,Office Supplies,Binders,64.92,2,0.1,3.32
+2477,DEMO-002477,2022-06-24,East,Furniture,Tables,119.91,1,0.1,20.46
+2478,DEMO-002478,2022-06-08,Central,Technology,Accessories,560.16,4,0.1,45.38
+2479,DEMO-002479,2022-06-29,East,Technology,Phones,967.9,5,0.2,68.22
+2480,DEMO-002480,2022-06-13,South,Furniture,Chairs,507.94,3,0.3,-79.86
+2481,DEMO-002481,2022-06-04,East,Furniture,Bookcases,527.6,5,0.1,45.6
+2482,DEMO-002482,2022-06-17,West,Technology,Phones,414.21,3,0.0,145.34
+2483,DEMO-002483,2022-06-21,West,Office Supplies,Storage,127.29,3,0.0,37.79
+2484,DEMO-002484,2022-06-25,West,Office Supplies,Binders,75.2,2,0.0,15.45
+2485,DEMO-002485,2022-06-03,West,Office Supplies,Storage,52.08,2,0.1,10.34
+2486,DEMO-002486,2022-06-03,South,Office Supplies,Storage,27.85,1,0.1,4.45
+2487,DEMO-002487,2022-06-12,West,Office Supplies,Binders,83.75,4,0.0,25.67
+2488,DEMO-002488,2022-06-21,East,Office Supplies,Paper,121.56,4,0.1,13.84
+2489,DEMO-002489,2022-06-23,East,Technology,Monitors,276.16,2,0.0,65.69
+2490,DEMO-002490,2022-06-07,West,Office Supplies,Binders,105.66,2,0.0,37.36
+2491,DEMO-002491,2022-06-28,East,Technology,Accessories,529.56,5,0.2,-47.67
+2492,DEMO-002492,2022-06-23,South,Office Supplies,Storage,35.62,2,0.2,-1.07
+2493,DEMO-002493,2022-06-07,South,Office Supplies,Binders,78.83,3,0.0,23.66
+2494,DEMO-002494,2022-06-05,West,Technology,Accessories,102.66,1,0.1,15.36
+2495,DEMO-002495,2022-06-27,West,Furniture,Chairs,175.3,2,0.1,32.53
+2496,DEMO-002496,2022-06-27,East,Furniture,Bookcases,85.63,2,0.1,12.69
+2497,DEMO-002497,2022-06-11,Central,Technology,Phones,113.46,1,0.1,13.28
+2498,DEMO-002498,2022-06-01,South,Technology,Monitors,112.26,1,0.1,17.57
+2499,DEMO-002499,2022-06-17,Central,Technology,Accessories,556.05,4,0.0,147.09
+2500,DEMO-002500,2022-06-14,West,Office Supplies,Paper,79.44,2,0.0,21.24
+2501,DEMO-002501,2022-06-30,East,Technology,Phones,259.16,2,0.0,71.05
+2502,DEMO-002502,2022-06-05,Central,Office Supplies,Binders,96.51,3,0.0,20.83
+2503,DEMO-002503,2022-06-01,South,Technology,Monitors,1094.93,5,0.0,252.65
+2504,DEMO-002504,2022-06-15,East,Office Supplies,Paper,102.52,4,0.2,-7.85
+2505,DEMO-002505,2022-06-10,South,Furniture,Chairs,117.86,2,0.0,35.01
+2506,DEMO-002506,2022-06-25,South,Furniture,Tables,293.98,5,0.1,39.5
+2507,DEMO-002507,2022-06-28,West,Technology,Accessories,483.42,4,0.1,78.98
+2508,DEMO-002508,2022-06-20,South,Technology,Accessories,764.23,4,0.1,88.16
+2509,DEMO-002509,2022-06-16,West,Office Supplies,Storage,107.5,4,0.1,24.11
+2510,DEMO-002510,2022-06-04,East,Furniture,Chairs,228.13,2,0.0,51.51
+2511,DEMO-002511,2022-06-30,South,Office Supplies,Binders,39.31,1,0.1,4.77
+2512,DEMO-002512,2022-06-28,East,Furniture,Tables,607.63,4,0.0,131.91
+2513,DEMO-002513,2022-06-15,Central,Technology,Phones,132.47,1,0.0,39.27
+2514,DEMO-002514,2022-06-03,West,Technology,Monitors,876.12,5,0.1,153.83
+2515,DEMO-002515,2022-06-19,South,Technology,Accessories,210.29,2,0.2,14.02
+2516,DEMO-002516,2022-06-30,Central,Office Supplies,Paper,159.36,4,0.0,44.92
+2517,DEMO-002517,2022-06-24,Central,Furniture,Chairs,490.89,5,0.1,120.14
+2518,DEMO-002518,2022-06-25,Central,Technology,Accessories,611.83,4,0.2,70.07
+2519,DEMO-002519,2022-06-14,South,Office Supplies,Binders,100.06,4,0.3,-8.03
+2520,DEMO-002520,2022-06-20,West,Technology,Accessories,583.82,4,0.0,200.69
+2521,DEMO-002521,2022-06-09,Central,Office Supplies,Binders,68.65,2,0.2,2.27
+2522,DEMO-002522,2022-06-09,East,Office Supplies,Storage,235.4,5,0.0,35.08
+2523,DEMO-002523,2022-06-17,West,Furniture,Bookcases,105.16,2,0.2,-7.18
+2524,DEMO-002524,2022-06-20,East,Technology,Accessories,104.59,1,0.2,12.0
+2525,DEMO-002525,2022-06-02,West,Technology,Phones,266.02,3,0.0,51.27
+2526,DEMO-002526,2022-06-25,East,Furniture,Chairs,589.32,5,0.2,14.15
+2527,DEMO-002527,2022-06-13,East,Office Supplies,Storage,31.89,2,0.0,5.34
+2528,DEMO-002528,2022-06-10,South,Technology,Monitors,532.07,3,0.1,123.84
+2529,DEMO-002529,2022-06-22,West,Technology,Phones,250.22,4,0.3,-41.57
+2530,DEMO-002530,2022-06-01,East,Furniture,Chairs,244.89,4,0.2,17.34
+2531,DEMO-002531,2022-06-18,East,Office Supplies,Binders,156.15,4,0.0,42.55
+2532,DEMO-002532,2022-06-22,Central,Office Supplies,Paper,129.35,3,0.0,44.26
+2533,DEMO-002533,2022-06-11,West,Furniture,Chairs,308.75,3,0.0,113.27
+2534,DEMO-002534,2022-06-01,Central,Office Supplies,Paper,308.67,4,0.1,37.04
+2535,DEMO-002535,2022-06-12,East,Office Supplies,Storage,166.15,4,0.0,47.38
+2536,DEMO-002536,2022-06-26,East,Furniture,Tables,144.44,2,0.1,34.21
+2537,DEMO-002537,2022-06-09,West,Furniture,Bookcases,610.07,4,0.0,154.59
+2538,DEMO-002538,2022-06-11,South,Technology,Phones,124.0,1,0.0,27.82
+2539,DEMO-002539,2022-06-07,Central,Office Supplies,Storage,138.22,5,0.1,25.67
+2540,DEMO-002540,2022-06-01,Central,Office Supplies,Binders,58.42,2,0.1,6.93
+2541,DEMO-002541,2022-06-25,West,Furniture,Bookcases,102.84,1,0.0,29.27
+2542,DEMO-002542,2022-06-25,East,Office Supplies,Binders,123.37,3,0.0,42.75
+2543,DEMO-002543,2022-06-28,East,Technology,Phones,339.67,4,0.1,30.25
+2544,DEMO-002544,2022-06-09,South,Office Supplies,Paper,163.72,4,0.2,28.34
+2545,DEMO-002545,2022-06-04,West,Office Supplies,Paper,107.39,3,0.0,23.01
+2546,DEMO-002546,2022-06-16,South,Furniture,Chairs,620.18,4,0.1,35.81
+2547,DEMO-002547,2022-06-08,Central,Technology,Monitors,315.51,3,0.3,-5.9
+2548,DEMO-002548,2022-06-25,East,Office Supplies,Binders,34.37,1,0.0,9.57
+2549,DEMO-002549,2022-06-26,West,Technology,Accessories,301.3,2,0.1,35.72
+2550,DEMO-002550,2022-06-22,West,Technology,Monitors,746.58,4,0.0,231.65
+2551,DEMO-002551,2022-06-02,West,Office Supplies,Storage,78.73,3,0.0,20.09
+2552,DEMO-002552,2022-06-04,East,Furniture,Bookcases,258.65,5,0.1,34.76
+2553,DEMO-002553,2022-06-30,East,Technology,Accessories,446.69,4,0.1,44.14
+2554,DEMO-002554,2022-06-05,East,Furniture,Tables,286.35,3,0.1,45.28
+2555,DEMO-002555,2022-06-17,East,Furniture,Chairs,503.26,4,0.0,155.84
+2556,DEMO-002556,2022-06-27,South,Furniture,Tables,483.8,3,0.2,34.46
+2557,DEMO-002557,2022-06-30,Central,Technology,Accessories,209.09,2,0.2,27.83
+2558,DEMO-002558,2022-06-20,Central,Office Supplies,Storage,167.96,4,0.2,-0.51
+2559,DEMO-002559,2022-06-17,East,Furniture,Chairs,400.1,5,0.1,36.2
+2560,DEMO-002560,2022-06-19,East,Office Supplies,Binders,98.84,3,0.1,13.64
+2561,DEMO-002561,2022-06-23,East,Office Supplies,Storage,195.04,5,0.2,15.95
+2562,DEMO-002562,2022-06-21,South,Furniture,Bookcases,511.52,4,0.0,190.04
+2563,DEMO-002563,2022-06-28,South,Office Supplies,Binders,30.09,1,0.1,4.18
+2564,DEMO-002564,2022-06-19,East,Furniture,Tables,176.63,2,0.2,2.1
+2565,DEMO-002565,2022-06-13,East,Technology,Accessories,362.4,2,0.0,50.32
+2566,DEMO-002566,2022-06-18,East,Technology,Accessories,360.74,4,0.1,18.76
+2567,DEMO-002567,2022-06-26,East,Technology,Phones,515.84,3,0.1,36.03
+2568,DEMO-002568,2022-06-19,West,Office Supplies,Storage,66.29,2,0.0,15.12
+2569,DEMO-002569,2022-06-01,South,Office Supplies,Storage,239.46,5,0.1,34.88
+2570,DEMO-002570,2022-06-20,West,Office Supplies,Storage,92.47,3,0.0,26.16
+2571,DEMO-002571,2022-06-10,East,Office Supplies,Binders,21.59,1,0.2,1.0
+2572,DEMO-002572,2022-06-26,West,Office Supplies,Storage,94.9,3,0.1,17.53
+2573,DEMO-002573,2022-06-28,East,Office Supplies,Binders,58.95,2,0.0,15.56
+2574,DEMO-002574,2022-06-04,West,Furniture,Bookcases,192.84,2,0.0,59.32
+2575,DEMO-002575,2022-06-24,East,Furniture,Chairs,341.8,4,0.2,-22.06
+2576,DEMO-002576,2022-06-25,West,Office Supplies,Storage,38.79,2,0.2,-0.1
+2577,DEMO-002577,2022-06-21,South,Technology,Phones,199.52,2,0.1,29.56
+2578,DEMO-002578,2022-06-29,Central,Technology,Monitors,240.22,3,0.1,34.93
+2579,DEMO-002579,2022-06-10,West,Technology,Phones,789.39,4,0.0,345.77
+2580,DEMO-002580,2022-06-21,East,Furniture,Chairs,148.58,3,0.2,1.22
+2581,DEMO-002581,2022-06-12,West,Technology,Phones,596.43,2,0.0,172.31
+2582,DEMO-002582,2022-06-14,South,Office Supplies,Storage,187.18,5,0.0,54.96
+2583,DEMO-002583,2022-06-20,South,Furniture,Chairs,108.44,1,0.0,40.54
+2584,DEMO-002584,2022-06-14,East,Technology,Monitors,339.44,3,0.2,-2.85
+2585,DEMO-002585,2022-06-09,West,Furniture,Tables,124.3,1,0.0,30.85
+2586,DEMO-002586,2022-06-30,Central,Office Supplies,Storage,114.98,5,0.3,-9.68
+2587,DEMO-002587,2022-06-18,West,Office Supplies,Storage,32.51,1,0.0,10.67
+2588,DEMO-002588,2022-06-26,Central,Technology,Accessories,446.67,5,0.0,99.71
+2589,DEMO-002589,2022-06-02,West,Office Supplies,Binders,129.28,5,0.2,5.41
+2590,DEMO-002590,2022-06-25,West,Office Supplies,Paper,57.34,2,0.3,-4.53
+2591,DEMO-002591,2022-06-23,West,Furniture,Bookcases,328.62,3,0.2,4.83
+2592,DEMO-002592,2022-06-18,West,Office Supplies,Storage,140.81,4,0.1,24.82
+2593,DEMO-002593,2022-07-01,West,Technology,Monitors,406.72,4,0.3,-44.44
+2594,DEMO-002594,2022-07-24,West,Furniture,Bookcases,133.69,2,0.2,12.83
+2595,DEMO-002595,2022-07-31,West,Furniture,Tables,171.48,1,0.1,19.58
+2596,DEMO-002596,2022-07-13,East,Office Supplies,Binders,52.37,2,0.0,12.92
+2597,DEMO-002597,2022-07-03,West,Furniture,Chairs,283.08,5,0.2,22.25
+2598,DEMO-002598,2022-07-30,West,Furniture,Tables,68.29,1,0.1,13.3
+2599,DEMO-002599,2022-07-02,East,Office Supplies,Binders,61.57,2,0.0,20.56
+2600,DEMO-002600,2022-07-24,South,Furniture,Tables,432.37,4,0.1,10.05
+2601,DEMO-002601,2022-07-02,Central,Furniture,Tables,144.6,1,0.2,9.79
+2602,DEMO-002602,2022-07-24,East,Office Supplies,Paper,128.08,5,0.0,31.63
+2603,DEMO-002603,2022-07-14,East,Office Supplies,Paper,184.04,5,0.0,29.63
+2604,DEMO-002604,2022-07-02,Central,Furniture,Tables,222.68,3,0.1,16.26
+2605,DEMO-002605,2022-07-05,South,Technology,Monitors,140.06,1,0.1,28.14
+2606,DEMO-002606,2022-07-26,East,Furniture,Chairs,279.31,3,0.2,29.07
+2607,DEMO-002607,2022-07-12,South,Furniture,Chairs,469.27,5,0.1,65.65
+2608,DEMO-002608,2022-07-06,East,Furniture,Chairs,263.0,2,0.3,-12.93
+2609,DEMO-002609,2022-07-02,West,Technology,Monitors,461.72,3,0.0,96.73
+2610,DEMO-002610,2022-07-14,Central,Technology,Phones,399.55,4,0.2,16.02
+2611,DEMO-002611,2022-07-04,East,Furniture,Bookcases,386.85,3,0.1,72.44
+2612,DEMO-002612,2022-07-24,West,Office Supplies,Storage,36.25,1,0.0,7.08
+2613,DEMO-002613,2022-07-24,South,Furniture,Chairs,736.6,4,0.2,-34.28
+2614,DEMO-002614,2022-07-14,South,Furniture,Tables,409.47,5,0.1,93.49
+2615,DEMO-002615,2022-07-22,West,Office Supplies,Storage,61.16,2,0.2,5.1
+2616,DEMO-002616,2022-07-09,Central,Technology,Monitors,201.56,3,0.1,38.16
+2617,DEMO-002617,2022-07-07,South,Technology,Monitors,624.93,4,0.0,147.42
+2618,DEMO-002618,2022-07-09,South,Furniture,Chairs,464.48,5,0.2,50.89
+2619,DEMO-002619,2022-07-26,East,Furniture,Bookcases,606.36,5,0.0,137.52
+2620,DEMO-002620,2022-07-12,South,Office Supplies,Storage,61.98,1,0.0,22.48
+2621,DEMO-002621,2022-07-01,West,Technology,Accessories,192.35,2,0.3,-1.21
+2622,DEMO-002622,2022-07-25,South,Technology,Monitors,568.88,4,0.1,127.61
+2623,DEMO-002623,2022-07-18,Central,Office Supplies,Binders,43.03,1,0.0,10.86
+2624,DEMO-002624,2022-07-09,Central,Technology,Monitors,194.04,2,0.0,61.68
+2625,DEMO-002625,2022-07-27,Central,Office Supplies,Storage,37.73,1,0.1,2.49
+2626,DEMO-002626,2022-07-11,East,Technology,Phones,747.93,5,0.3,-56.22
+2627,DEMO-002627,2022-07-19,Central,Technology,Monitors,225.43,2,0.0,71.88
+2628,DEMO-002628,2022-07-29,West,Technology,Accessories,63.69,1,0.2,3.71
+2629,DEMO-002629,2022-07-23,West,Furniture,Tables,530.85,5,0.2,34.5
+2630,DEMO-002630,2022-07-07,East,Office Supplies,Storage,144.99,3,0.1,12.11
+2631,DEMO-002631,2022-07-02,West,Technology,Monitors,771.78,4,0.0,207.48
+2632,DEMO-002632,2022-07-17,West,Technology,Monitors,97.83,1,0.2,9.65
+2633,DEMO-002633,2022-07-04,South,Office Supplies,Binders,177.22,4,0.1,13.52
+2634,DEMO-002634,2022-07-08,West,Furniture,Tables,323.95,2,0.1,56.65
+2635,DEMO-002635,2022-07-23,Central,Technology,Monitors,159.53,1,0.0,58.38
+2636,DEMO-002636,2022-07-07,South,Office Supplies,Binders,90.82,4,0.1,25.67
+2637,DEMO-002637,2022-07-06,East,Technology,Phones,270.69,4,0.1,67.6
+2638,DEMO-002638,2022-07-01,Central,Technology,Accessories,158.17,1,0.0,42.37
+2639,DEMO-002639,2022-07-15,East,Technology,Monitors,415.13,4,0.0,101.29
+2640,DEMO-002640,2022-07-02,East,Furniture,Tables,118.79,1,0.2,4.56
+2641,DEMO-002641,2022-07-31,South,Furniture,Bookcases,142.46,3,0.1,25.24
+2642,DEMO-002642,2022-07-07,West,Office Supplies,Binders,48.6,1,0.0,15.24
+2643,DEMO-002643,2022-07-20,East,Furniture,Bookcases,115.18,1,0.0,31.05
+2644,DEMO-002644,2022-07-10,South,Office Supplies,Binders,95.95,5,0.3,-13.68
+2645,DEMO-002645,2022-07-10,Central,Furniture,Bookcases,81.77,1,0.2,1.9
+2646,DEMO-002646,2022-07-31,West,Technology,Monitors,330.04,4,0.0,58.32
+2647,DEMO-002647,2022-07-09,West,Furniture,Bookcases,250.92,3,0.2,22.73
+2648,DEMO-002648,2022-07-07,East,Technology,Phones,358.44,3,0.2,10.43
+2649,DEMO-002649,2022-07-28,South,Office Supplies,Binders,218.87,4,0.0,61.32
+2650,DEMO-002650,2022-07-09,East,Furniture,Chairs,386.76,5,0.1,65.26
+2651,DEMO-002651,2022-07-25,West,Furniture,Tables,294.75,3,0.1,74.91
+2652,DEMO-002652,2022-07-30,Central,Office Supplies,Binders,164.58,3,0.0,39.13
+2653,DEMO-002653,2022-07-10,Central,Furniture,Tables,400.56,5,0.0,105.63
+2654,DEMO-002654,2022-07-16,East,Office Supplies,Binders,217.92,5,0.0,68.25
+2655,DEMO-002655,2022-07-11,Central,Office Supplies,Paper,125.32,3,0.2,0.18
+2656,DEMO-002656,2022-07-23,West,Furniture,Bookcases,58.05,1,0.1,13.79
+2657,DEMO-002657,2022-07-21,East,Technology,Accessories,304.87,3,0.0,89.73
+2658,DEMO-002658,2022-07-04,South,Office Supplies,Paper,75.1,3,0.2,11.1
+2659,DEMO-002659,2022-07-29,West,Furniture,Chairs,237.31,4,0.0,45.94
+2660,DEMO-002660,2022-07-01,Central,Office Supplies,Storage,96.81,3,0.0,29.56
+2661,DEMO-002661,2022-07-30,West,Office Supplies,Binders,39.18,1,0.1,6.53
+2662,DEMO-002662,2022-07-29,West,Office Supplies,Paper,27.34,1,0.1,7.02
+2663,DEMO-002663,2022-07-30,West,Furniture,Bookcases,138.47,1,0.0,44.74
+2664,DEMO-002664,2022-07-05,East,Technology,Monitors,411.29,3,0.2,64.01
+2665,DEMO-002665,2022-07-10,Central,Office Supplies,Storage,72.87,5,0.0,23.17
+2666,DEMO-002666,2022-07-01,East,Technology,Accessories,80.54,1,0.2,2.43
+2667,DEMO-002667,2022-07-12,South,Office Supplies,Binders,46.07,3,0.1,8.19
+2668,DEMO-002668,2022-07-20,South,Furniture,Chairs,362.38,4,0.1,100.54
+2669,DEMO-002669,2022-07-24,Central,Furniture,Bookcases,523.77,5,0.0,225.34
+2670,DEMO-002670,2022-07-20,Central,Office Supplies,Binders,69.58,1,0.1,13.62
+2671,DEMO-002671,2022-07-12,West,Furniture,Chairs,388.3,4,0.2,21.07
+2672,DEMO-002672,2022-07-23,East,Office Supplies,Paper,76.12,3,0.1,13.59
+2673,DEMO-002673,2022-07-27,East,Furniture,Chairs,813.8,5,0.2,86.87
+2674,DEMO-002674,2022-07-18,South,Furniture,Tables,553.98,5,0.0,142.8
+2675,DEMO-002675,2022-07-20,West,Office Supplies,Storage,20.58,1,0.2,2.36
+2676,DEMO-002676,2022-07-18,Central,Furniture,Tables,368.94,4,0.0,128.23
+2677,DEMO-002677,2022-07-08,East,Office Supplies,Storage,80.38,3,0.2,1.16
+2678,DEMO-002678,2022-07-06,Central,Office Supplies,Binders,35.25,1,0.0,9.59
+2679,DEMO-002679,2022-07-26,Central,Furniture,Tables,159.86,3,0.2,9.42
+2680,DEMO-002680,2022-07-05,East,Technology,Phones,218.87,2,0.0,50.27
+2681,DEMO-002681,2022-07-21,West,Technology,Accessories,127.28,1,0.0,40.26
+2682,DEMO-002682,2022-07-01,South,Office Supplies,Paper,98.51,4,0.1,12.84
+2683,DEMO-002683,2022-07-29,South,Technology,Phones,570.63,4,0.0,182.56
+2684,DEMO-002684,2022-07-25,West,Technology,Accessories,452.99,4,0.1,97.16
+2685,DEMO-002685,2022-07-01,West,Technology,Phones,502.09,3,0.0,152.77
+2686,DEMO-002686,2022-07-27,West,Office Supplies,Binders,252.98,5,0.0,76.17
+2687,DEMO-002687,2022-07-27,Central,Technology,Phones,107.25,1,0.1,24.66
+2688,DEMO-002688,2022-07-15,South,Furniture,Chairs,202.48,4,0.1,25.22
+2689,DEMO-002689,2022-07-20,West,Furniture,Tables,250.64,3,0.2,2.52
+2690,DEMO-002690,2022-07-08,West,Technology,Accessories,309.22,2,0.1,38.95
+2691,DEMO-002691,2022-07-12,South,Furniture,Bookcases,256.15,5,0.0,64.15
+2692,DEMO-002692,2022-07-23,Central,Office Supplies,Storage,30.76,1,0.0,6.84
+2693,DEMO-002693,2022-07-20,Central,Technology,Monitors,773.41,5,0.0,295.29
+2694,DEMO-002694,2022-07-28,West,Office Supplies,Paper,34.14,1,0.1,5.38
+2695,DEMO-002695,2022-07-29,South,Furniture,Tables,73.65,1,0.1,8.35
+2696,DEMO-002696,2022-07-03,West,Office Supplies,Storage,115.99,3,0.2,-9.19
+2697,DEMO-002697,2022-07-19,East,Technology,Phones,479.31,2,0.0,163.05
+2698,DEMO-002698,2022-07-07,Central,Furniture,Chairs,317.61,4,0.0,83.79
+2699,DEMO-002699,2022-07-17,Central,Technology,Accessories,372.12,3,0.0,163.53
+2700,DEMO-002700,2022-07-20,South,Technology,Phones,650.25,4,0.1,93.85
+2701,DEMO-002701,2022-07-07,East,Office Supplies,Binders,148.31,4,0.0,45.4
+2702,DEMO-002702,2022-07-18,West,Office Supplies,Paper,189.26,5,0.1,46.35
+2703,DEMO-002703,2022-07-21,Central,Office Supplies,Binders,122.52,3,0.2,11.1
+2704,DEMO-002704,2022-07-17,Central,Technology,Phones,526.08,3,0.0,123.13
+2705,DEMO-002705,2022-07-26,South,Technology,Phones,893.36,5,0.1,91.13
+2706,DEMO-002706,2022-07-12,East,Furniture,Tables,445.82,5,0.1,81.53
+2707,DEMO-002707,2022-07-01,West,Furniture,Tables,314.28,4,0.0,122.25
+2708,DEMO-002708,2022-07-25,East,Furniture,Tables,130.31,1,0.0,16.73
+2709,DEMO-002709,2022-07-20,West,Office Supplies,Storage,70.55,3,0.1,15.47
+2710,DEMO-002710,2022-07-20,South,Technology,Phones,138.64,1,0.2,8.4
+2711,DEMO-002711,2022-07-11,East,Technology,Monitors,217.05,2,0.2,-0.82
+2712,DEMO-002712,2022-07-08,East,Office Supplies,Storage,171.45,5,0.0,48.41
+2713,DEMO-002713,2022-07-30,South,Technology,Accessories,115.17,1,0.0,27.94
+2714,DEMO-002714,2022-07-14,East,Office Supplies,Paper,205.08,4,0.1,41.09
+2715,DEMO-002715,2022-07-09,West,Technology,Phones,217.37,2,0.0,70.61
+2716,DEMO-002716,2022-07-16,West,Office Supplies,Storage,124.97,4,0.0,31.77
+2717,DEMO-002717,2022-07-25,South,Furniture,Bookcases,793.68,5,0.0,215.32
+2718,DEMO-002718,2022-07-12,East,Office Supplies,Storage,62.2,2,0.0,19.72
+2719,DEMO-002719,2022-07-22,Central,Technology,Accessories,656.15,4,0.0,133.53
+2720,DEMO-002720,2022-07-15,South,Office Supplies,Storage,52.74,3,0.0,17.45
+2721,DEMO-002721,2022-07-18,Central,Furniture,Bookcases,368.86,3,0.0,138.6
+2722,DEMO-002722,2022-07-28,South,Technology,Accessories,192.74,2,0.0,53.9
+2723,DEMO-002723,2022-07-31,East,Office Supplies,Paper,29.34,1,0.1,4.8
+2724,DEMO-002724,2022-07-16,West,Technology,Monitors,535.73,3,0.1,74.27
+2725,DEMO-002725,2022-07-15,Central,Technology,Monitors,662.92,4,0.0,229.15
+2726,DEMO-002726,2022-07-20,East,Technology,Phones,81.83,1,0.0,15.06
+2727,DEMO-002727,2022-07-22,West,Office Supplies,Paper,74.57,4,0.0,21.32
+2728,DEMO-002728,2022-07-29,West,Technology,Monitors,594.91,4,0.1,138.43
+2729,DEMO-002729,2022-07-06,Central,Office Supplies,Paper,170.58,5,0.2,0.17
+2730,DEMO-002730,2022-07-29,West,Furniture,Chairs,903.5,4,0.0,229.18
+2731,DEMO-002731,2022-07-17,East,Technology,Phones,90.84,1,0.0,23.12
+2732,DEMO-002732,2022-07-05,South,Technology,Monitors,450.91,4,0.0,101.38
+2733,DEMO-002733,2022-07-26,West,Office Supplies,Storage,148.84,5,0.0,38.41
+2734,DEMO-002734,2022-07-06,East,Office Supplies,Binders,78.73,3,0.2,3.47
+2735,DEMO-002735,2022-07-02,Central,Office Supplies,Binders,247.49,5,0.2,10.56
+2736,DEMO-002736,2022-07-16,East,Technology,Monitors,320.58,5,0.0,52.32
+2737,DEMO-002737,2022-07-07,West,Office Supplies,Storage,104.82,5,0.1,21.04
+2738,DEMO-002738,2022-07-24,South,Office Supplies,Binders,105.93,4,0.0,22.07
+2739,DEMO-002739,2022-07-20,South,Furniture,Bookcases,280.49,3,0.0,84.27
+2740,DEMO-002740,2022-07-01,East,Furniture,Bookcases,87.87,1,0.0,33.25
+2741,DEMO-002741,2022-07-31,East,Technology,Phones,179.59,2,0.2,7.4
+2742,DEMO-002742,2022-07-08,East,Office Supplies,Paper,20.87,1,0.1,3.78
+2743,DEMO-002743,2022-07-31,Central,Technology,Phones,563.43,5,0.0,180.01
+2744,DEMO-002744,2022-07-10,South,Technology,Monitors,199.42,2,0.0,44.9
+2745,DEMO-002745,2022-07-12,West,Office Supplies,Storage,184.69,5,0.2,20.55
+2746,DEMO-002746,2022-07-18,West,Office Supplies,Storage,82.94,3,0.2,2.13
+2747,DEMO-002747,2022-07-27,East,Furniture,Bookcases,431.65,2,0.1,69.61
+2748,DEMO-002748,2022-07-05,Central,Furniture,Chairs,492.54,5,0.0,183.76
+2749,DEMO-002749,2022-07-24,South,Technology,Accessories,212.92,1,0.2,32.13
+2750,DEMO-002750,2022-07-14,Central,Office Supplies,Storage,106.2,2,0.0,31.43
+2751,DEMO-002751,2022-07-13,South,Technology,Phones,207.68,1,0.0,48.27
+2752,DEMO-002752,2022-07-28,Central,Technology,Accessories,322.97,2,0.2,5.08
+2753,DEMO-002753,2022-08-24,South,Office Supplies,Binders,174.69,3,0.0,54.89
+2754,DEMO-002754,2022-08-29,South,Furniture,Chairs,576.44,5,0.0,178.91
+2755,DEMO-002755,2022-08-12,Central,Office Supplies,Binders,84.35,3,0.0,28.28
+2756,DEMO-002756,2022-08-04,South,Furniture,Chairs,445.01,3,0.1,76.62
+2757,DEMO-002757,2022-08-18,South,Furniture,Tables,158.05,1,0.0,53.18
+2758,DEMO-002758,2022-08-01,Central,Office Supplies,Storage,129.67,5,0.2,17.76
+2759,DEMO-002759,2022-08-21,Central,Furniture,Bookcases,295.95,3,0.2,31.56
+2760,DEMO-002760,2022-08-15,East,Technology,Monitors,276.81,3,0.2,-9.24
+2761,DEMO-002761,2022-08-03,West,Office Supplies,Storage,206.53,5,0.1,25.05
+2762,DEMO-002762,2022-08-28,West,Furniture,Bookcases,139.43,2,0.0,39.55
+2763,DEMO-002763,2022-08-03,Central,Technology,Monitors,293.55,2,0.0,57.32
+2764,DEMO-002764,2022-08-12,Central,Technology,Accessories,112.99,1,0.1,18.53
+2765,DEMO-002765,2022-08-17,West,Office Supplies,Paper,62.05,1,0.0,22.47
+2766,DEMO-002766,2022-08-11,South,Office Supplies,Storage,140.31,5,0.0,44.82
+2767,DEMO-002767,2022-08-01,West,Technology,Monitors,280.8,4,0.1,47.36
+2768,DEMO-002768,2022-08-10,East,Technology,Phones,501.27,3,0.0,152.15
+2769,DEMO-002769,2022-08-12,East,Furniture,Chairs,181.95,1,0.0,54.61
+2770,DEMO-002770,2022-08-10,South,Technology,Phones,254.02,3,0.1,46.84
+2771,DEMO-002771,2022-08-10,West,Office Supplies,Paper,41.2,2,0.2,6.73
+2772,DEMO-002772,2022-08-02,Central,Furniture,Bookcases,930.75,4,0.0,217.21
+2773,DEMO-002773,2022-08-16,Central,Office Supplies,Binders,149.47,5,0.0,51.95
+2774,DEMO-002774,2022-08-01,Central,Furniture,Bookcases,220.52,4,0.3,-28.22
+2775,DEMO-002775,2022-08-14,Central,Office Supplies,Binders,138.21,4,0.2,6.03
+2776,DEMO-002776,2022-08-26,West,Technology,Phones,402.77,4,0.2,24.34
+2777,DEMO-002777,2022-08-02,East,Office Supplies,Paper,251.01,4,0.0,80.95
+2778,DEMO-002778,2022-08-04,South,Office Supplies,Binders,191.17,5,0.0,50.24
+2779,DEMO-002779,2022-08-18,East,Furniture,Tables,60.61,1,0.2,6.0
+2780,DEMO-002780,2022-08-01,West,Furniture,Chairs,315.42,4,0.0,100.72
+2781,DEMO-002781,2022-08-15,West,Furniture,Chairs,82.45,1,0.2,-5.34
+2782,DEMO-002782,2022-08-06,South,Office Supplies,Storage,136.52,2,0.0,30.0
+2783,DEMO-002783,2022-08-25,Central,Furniture,Tables,641.81,5,0.1,112.25
+2784,DEMO-002784,2022-08-03,West,Office Supplies,Binders,170.05,4,0.0,65.59
+2785,DEMO-002785,2022-08-16,Central,Office Supplies,Binders,89.99,4,0.1,16.31
+2786,DEMO-002786,2022-08-15,West,Technology,Accessories,696.07,5,0.0,173.35
+2787,DEMO-002787,2022-08-22,East,Office Supplies,Paper,97.81,2,0.0,23.54
+2788,DEMO-002788,2022-08-16,South,Technology,Phones,584.28,3,0.1,121.56
+2789,DEMO-002789,2022-08-24,Central,Office Supplies,Storage,94.39,4,0.1,21.47
+2790,DEMO-002790,2022-08-22,East,Furniture,Tables,170.64,2,0.0,51.07
+2791,DEMO-002791,2022-08-16,East,Furniture,Tables,382.33,2,0.0,129.66
+2792,DEMO-002792,2022-08-30,West,Technology,Phones,246.08,2,0.0,92.57
+2793,DEMO-002793,2022-08-08,East,Office Supplies,Storage,11.89,1,0.2,-0.76
+2794,DEMO-002794,2022-08-30,East,Office Supplies,Storage,137.09,5,0.0,43.59
+2795,DEMO-002795,2022-08-25,West,Office Supplies,Binders,36.86,1,0.0,13.37
+2796,DEMO-002796,2022-08-13,Central,Furniture,Bookcases,626.36,5,0.0,194.4
+2797,DEMO-002797,2022-08-24,East,Furniture,Bookcases,124.68,1,0.1,12.42
+2798,DEMO-002798,2022-08-19,West,Office Supplies,Binders,102.21,4,0.2,-7.52
+2799,DEMO-002799,2022-08-30,Central,Technology,Phones,743.93,3,0.0,158.54
+2800,DEMO-002800,2022-08-09,East,Office Supplies,Storage,151.76,3,0.1,30.29
+2801,DEMO-002801,2022-08-13,Central,Technology,Phones,177.52,2,0.1,32.53
+2802,DEMO-002802,2022-08-23,West,Office Supplies,Storage,88.06,2,0.0,26.95
+2803,DEMO-002803,2022-08-31,Central,Technology,Accessories,451.09,3,0.0,137.15
+2804,DEMO-002804,2022-08-19,West,Furniture,Chairs,268.64,2,0.1,32.64
+2805,DEMO-002805,2022-08-05,West,Technology,Accessories,756.93,5,0.1,180.0
+2806,DEMO-002806,2022-08-14,West,Office Supplies,Storage,126.14,4,0.0,28.74
+2807,DEMO-002807,2022-08-03,East,Office Supplies,Binders,213.7,5,0.0,66.09
+2808,DEMO-002808,2022-08-30,Central,Furniture,Tables,836.36,4,0.0,157.23
+2809,DEMO-002809,2022-08-08,West,Furniture,Chairs,250.43,2,0.2,19.29
+2810,DEMO-002810,2022-08-14,East,Office Supplies,Binders,104.97,4,0.1,28.59
+2811,DEMO-002811,2022-08-09,West,Furniture,Tables,389.41,4,0.0,153.56
+2812,DEMO-002812,2022-08-31,Central,Technology,Accessories,651.92,4,0.0,182.54
+2813,DEMO-002813,2022-08-10,West,Office Supplies,Binders,166.95,4,0.0,39.81
+2814,DEMO-002814,2022-08-04,East,Office Supplies,Storage,88.26,2,0.2,4.62
+2815,DEMO-002815,2022-08-31,East,Office Supplies,Paper,133.57,3,0.1,29.31
+2816,DEMO-002816,2022-08-07,West,Office Supplies,Binders,28.02,1,0.0,5.4
+2817,DEMO-002817,2022-08-14,West,Technology,Accessories,508.98,5,0.0,165.52
+2818,DEMO-002818,2022-08-29,East,Furniture,Tables,171.37,3,0.1,28.77
+2819,DEMO-002819,2022-08-18,South,Office Supplies,Binders,54.65,2,0.2,3.14
+2820,DEMO-002820,2022-08-25,West,Technology,Accessories,377.48,3,0.1,99.08
+2821,DEMO-002821,2022-08-08,South,Technology,Monitors,509.17,3,0.2,25.55
+2822,DEMO-002822,2022-08-18,West,Office Supplies,Binders,12.09,1,0.1,1.88
+2823,DEMO-002823,2022-08-20,East,Technology,Accessories,912.31,4,0.2,-40.56
+2824,DEMO-002824,2022-08-09,East,Furniture,Chairs,439.51,5,0.2,9.56
+2825,DEMO-002825,2022-08-10,East,Office Supplies,Paper,28.82,1,0.1,3.71
+2826,DEMO-002826,2022-08-04,Central,Office Supplies,Binders,35.85,1,0.1,5.66
+2827,DEMO-002827,2022-08-17,West,Technology,Monitors,679.71,5,0.1,155.46
+2828,DEMO-002828,2022-08-23,East,Office Supplies,Paper,46.97,2,0.3,-2.63
+2829,DEMO-002829,2022-08-11,East,Furniture,Chairs,731.39,5,0.0,195.95
+2830,DEMO-002830,2022-08-01,West,Office Supplies,Paper,66.01,2,0.3,-0.4
+2831,DEMO-002831,2022-08-01,South,Technology,Monitors,173.21,1,0.0,54.87
+2832,DEMO-002832,2022-08-24,Central,Office Supplies,Paper,162.77,4,0.1,23.68
+2833,DEMO-002833,2022-08-16,West,Office Supplies,Binders,82.37,2,0.1,17.62
+2834,DEMO-002834,2022-08-26,Central,Office Supplies,Paper,223.61,4,0.1,23.47
+2835,DEMO-002835,2022-08-26,Central,Technology,Monitors,567.94,4,0.0,198.93
+2836,DEMO-002836,2022-08-26,Central,Furniture,Tables,216.07,2,0.1,62.35
+2837,DEMO-002837,2022-08-19,East,Office Supplies,Paper,107.23,3,0.1,28.43
+2838,DEMO-002838,2022-08-24,East,Furniture,Bookcases,428.95,2,0.0,123.62
+2839,DEMO-002839,2022-08-11,West,Furniture,Tables,118.11,1,0.0,28.48
+2840,DEMO-002840,2022-08-02,East,Furniture,Chairs,391.34,3,0.0,84.35
+2841,DEMO-002841,2022-08-09,West,Technology,Accessories,655.95,5,0.0,180.08
+2842,DEMO-002842,2022-08-23,West,Office Supplies,Binders,44.17,3,0.3,-5.13
+2843,DEMO-002843,2022-08-11,Central,Technology,Monitors,498.84,5,0.1,77.16
+2844,DEMO-002844,2022-08-06,East,Office Supplies,Binders,27.49,1,0.2,-1.01
+2845,DEMO-002845,2022-08-28,East,Technology,Accessories,347.61,3,0.0,63.73
+2846,DEMO-002846,2022-08-02,Central,Office Supplies,Paper,24.41,1,0.2,1.31
+2847,DEMO-002847,2022-08-22,Central,Technology,Monitors,615.85,5,0.0,197.91
+2848,DEMO-002848,2022-08-11,Central,Technology,Phones,113.23,1,0.2,2.14
+2849,DEMO-002849,2022-08-22,Central,Office Supplies,Paper,181.45,5,0.0,34.0
+2850,DEMO-002850,2022-08-17,West,Technology,Monitors,533.82,2,0.1,68.18
+2851,DEMO-002851,2022-08-02,Central,Technology,Phones,323.44,3,0.0,109.75
+2852,DEMO-002852,2022-08-09,South,Office Supplies,Binders,55.09,1,0.1,9.2
+2853,DEMO-002853,2022-08-31,Central,Furniture,Tables,692.43,5,0.1,82.35
+2854,DEMO-002854,2022-08-08,East,Office Supplies,Paper,91.14,4,0.0,25.7
+2855,DEMO-002855,2022-08-19,West,Furniture,Tables,140.28,2,0.1,28.82
+2856,DEMO-002856,2022-08-12,West,Office Supplies,Storage,112.61,4,0.0,33.2
+2857,DEMO-002857,2022-08-13,South,Furniture,Tables,93.3,1,0.0,31.93
+2858,DEMO-002858,2022-08-14,Central,Technology,Monitors,346.87,3,0.0,124.73
+2859,DEMO-002859,2022-08-12,South,Technology,Accessories,178.2,1,0.0,59.35
+2860,DEMO-002860,2022-08-03,Central,Office Supplies,Storage,73.72,2,0.1,5.88
+2861,DEMO-002861,2022-08-26,East,Office Supplies,Paper,192.69,5,0.0,57.9
+2862,DEMO-002862,2022-08-22,West,Furniture,Bookcases,312.21,2,0.0,88.87
+2863,DEMO-002863,2022-08-18,West,Technology,Phones,586.95,5,0.0,152.08
+2864,DEMO-002864,2022-08-11,West,Technology,Accessories,474.23,5,0.2,9.67
+2865,DEMO-002865,2022-08-04,West,Office Supplies,Paper,106.17,3,0.0,19.76
+2866,DEMO-002866,2022-08-10,West,Office Supplies,Binders,30.54,1,0.0,9.88
+2867,DEMO-002867,2022-08-29,South,Office Supplies,Paper,216.49,5,0.1,51.59
+2868,DEMO-002868,2022-08-05,East,Technology,Accessories,685.72,5,0.0,226.48
+2869,DEMO-002869,2022-08-13,East,Office Supplies,Binders,25.37,1,0.0,7.96
+2870,DEMO-002870,2022-08-27,West,Office Supplies,Storage,72.77,3,0.1,11.81
+2871,DEMO-002871,2022-08-30,South,Furniture,Bookcases,409.99,5,0.0,83.54
+2872,DEMO-002872,2022-08-05,West,Furniture,Tables,244.46,2,0.0,72.8
+2873,DEMO-002873,2022-08-09,Central,Furniture,Bookcases,501.0,5,0.1,76.37
+2874,DEMO-002874,2022-08-29,West,Technology,Monitors,303.25,3,0.1,24.06
+2875,DEMO-002875,2022-08-22,Central,Furniture,Tables,437.69,4,0.2,67.65
+2876,DEMO-002876,2022-08-22,East,Technology,Accessories,146.39,1,0.0,35.47
+2877,DEMO-002877,2022-08-11,Central,Technology,Phones,89.33,1,0.1,13.04
+2878,DEMO-002878,2022-08-13,East,Office Supplies,Paper,116.42,5,0.0,28.58
+2879,DEMO-002879,2022-08-30,East,Office Supplies,Paper,235.6,5,0.3,-25.68
+2880,DEMO-002880,2022-08-25,Central,Office Supplies,Binders,94.34,4,0.1,8.18
+2881,DEMO-002881,2022-08-09,West,Office Supplies,Paper,198.22,4,0.0,73.16
+2882,DEMO-002882,2022-08-22,West,Furniture,Bookcases,543.05,4,0.0,165.98
+2883,DEMO-002883,2022-08-07,West,Office Supplies,Storage,136.94,3,0.0,44.55
+2884,DEMO-002884,2022-08-11,East,Technology,Phones,128.67,1,0.1,11.17
+2885,DEMO-002885,2022-08-17,East,Office Supplies,Binders,79.99,3,0.0,23.94
+2886,DEMO-002886,2022-08-04,Central,Office Supplies,Paper,53.13,2,0.2,6.64
+2887,DEMO-002887,2022-08-31,South,Office Supplies,Paper,98.34,3,0.1,13.61
+2888,DEMO-002888,2022-08-02,East,Office Supplies,Storage,138.64,4,0.0,36.98
+2889,DEMO-002889,2022-08-08,West,Technology,Accessories,639.99,5,0.2,16.02
+2890,DEMO-002890,2022-08-14,Central,Furniture,Tables,293.27,5,0.2,17.06
+2891,DEMO-002891,2022-08-05,West,Furniture,Tables,50.3,1,0.2,1.97
+2892,DEMO-002892,2022-08-19,South,Technology,Accessories,128.29,1,0.2,12.07
+2893,DEMO-002893,2022-08-11,West,Office Supplies,Paper,54.39,2,0.3,-2.42
+2894,DEMO-002894,2022-08-26,East,Technology,Phones,911.31,5,0.1,160.81
+2895,DEMO-002895,2022-08-03,Central,Office Supplies,Paper,51.83,2,0.2,2.78
+2896,DEMO-002896,2022-08-22,East,Furniture,Bookcases,426.31,3,0.0,99.8
+2897,DEMO-002897,2022-08-25,Central,Furniture,Tables,238.32,3,0.3,-11.61
+2898,DEMO-002898,2022-08-05,West,Technology,Accessories,299.12,4,0.0,75.64
+2899,DEMO-002899,2022-08-15,West,Furniture,Tables,423.44,5,0.0,125.06
+2900,DEMO-002900,2022-08-26,West,Furniture,Tables,265.88,2,0.1,26.39
+2901,DEMO-002901,2022-08-31,East,Furniture,Bookcases,140.83,3,0.1,27.21
+2902,DEMO-002902,2022-08-15,South,Technology,Accessories,698.71,4,0.1,118.93
+2903,DEMO-002903,2022-08-27,South,Office Supplies,Storage,59.34,2,0.1,8.13
+2904,DEMO-002904,2022-08-03,West,Office Supplies,Binders,292.13,5,0.1,43.03
+2905,DEMO-002905,2022-08-08,West,Technology,Accessories,461.45,4,0.0,176.08
+2906,DEMO-002906,2022-08-16,East,Office Supplies,Storage,85.27,3,0.2,7.05
+2907,DEMO-002907,2022-08-11,West,Furniture,Tables,506.17,5,0.1,60.7
+2908,DEMO-002908,2022-08-08,South,Office Supplies,Storage,119.88,4,0.0,29.99
+2909,DEMO-002909,2022-08-07,Central,Technology,Accessories,179.84,2,0.2,12.99
+2910,DEMO-002910,2022-08-05,East,Technology,Phones,466.66,4,0.1,74.63
+2911,DEMO-002911,2022-08-01,East,Technology,Phones,235.92,2,0.0,52.09
+2912,DEMO-002912,2022-08-12,East,Office Supplies,Storage,85.87,2,0.1,14.51
+2913,DEMO-002913,2022-08-24,South,Technology,Monitors,275.99,3,0.2,-15.44
+2914,DEMO-002914,2022-08-23,West,Technology,Phones,724.52,3,0.0,169.95
+2915,DEMO-002915,2022-09-15,West,Office Supplies,Paper,73.0,2,0.2,-5.83
+2916,DEMO-002916,2022-09-26,West,Technology,Accessories,564.24,5,0.1,55.44
+2917,DEMO-002917,2022-09-03,West,Technology,Accessories,507.05,3,0.1,90.85
+2918,DEMO-002918,2022-09-20,East,Technology,Phones,227.25,1,0.0,52.96
+2919,DEMO-002919,2022-09-17,East,Office Supplies,Paper,160.32,2,0.0,43.53
+2920,DEMO-002920,2022-09-21,West,Furniture,Tables,191.91,2,0.0,44.33
+2921,DEMO-002921,2022-09-11,West,Furniture,Chairs,601.28,5,0.0,127.72
+2922,DEMO-002922,2022-09-21,West,Furniture,Chairs,251.0,3,0.0,88.25
+2923,DEMO-002923,2022-09-25,East,Furniture,Bookcases,584.22,4,0.2,31.33
+2924,DEMO-002924,2022-09-08,Central,Office Supplies,Storage,82.45,2,0.2,3.49
+2925,DEMO-002925,2022-09-20,Central,Office Supplies,Storage,117.09,2,0.0,39.65
+2926,DEMO-002926,2022-09-27,Central,Office Supplies,Paper,151.6,5,0.1,7.32
+2927,DEMO-002927,2022-09-04,East,Technology,Phones,919.96,4,0.0,279.19
+2928,DEMO-002928,2022-09-24,South,Technology,Accessories,285.01,2,0.1,35.26
+2929,DEMO-002929,2022-09-20,South,Furniture,Chairs,493.8,4,0.0,95.81
+2930,DEMO-002930,2022-09-15,East,Furniture,Tables,185.17,2,0.2,14.99
+2931,DEMO-002931,2022-09-04,Central,Office Supplies,Binders,75.58,3,0.2,3.9
+2932,DEMO-002932,2022-09-05,South,Technology,Monitors,301.41,4,0.1,84.8
+2933,DEMO-002933,2022-09-06,Central,Technology,Accessories,257.6,2,0.1,31.77
+2934,DEMO-002934,2022-09-29,Central,Technology,Phones,219.5,3,0.2,30.44
+2935,DEMO-002935,2022-09-10,East,Technology,Phones,712.84,5,0.2,-33.31
+2936,DEMO-002936,2022-09-11,West,Furniture,Chairs,771.51,5,0.1,166.53
+2937,DEMO-002937,2022-09-27,West,Technology,Accessories,1056.62,4,0.0,288.35
+2938,DEMO-002938,2022-09-02,South,Office Supplies,Binders,25.89,1,0.1,4.73
+2939,DEMO-002939,2022-09-09,Central,Office Supplies,Binders,207.51,5,0.1,47.75
+2940,DEMO-002940,2022-09-22,West,Technology,Phones,631.23,5,0.0,178.97
+2941,DEMO-002941,2022-09-20,East,Technology,Accessories,240.66,2,0.0,64.73
+2942,DEMO-002942,2022-09-17,West,Technology,Monitors,819.2,5,0.1,191.66
+2943,DEMO-002943,2022-09-20,South,Office Supplies,Storage,88.81,3,0.1,20.89
+2944,DEMO-002944,2022-09-06,Central,Furniture,Chairs,399.17,3,0.0,105.47
+2945,DEMO-002945,2022-09-01,East,Technology,Accessories,420.1,3,0.1,50.18
+2946,DEMO-002946,2022-09-15,South,Office Supplies,Paper,80.95,2,0.0,23.49
+2947,DEMO-002947,2022-09-04,South,Technology,Phones,142.93,1,0.0,41.3
+2948,DEMO-002948,2022-09-22,East,Office Supplies,Binders,118.72,3,0.2,0.89
+2949,DEMO-002949,2022-09-30,South,Technology,Phones,311.26,2,0.0,108.47
+2950,DEMO-002950,2022-09-19,Central,Office Supplies,Paper,154.85,3,0.0,42.64
+2951,DEMO-002951,2022-09-03,West,Technology,Accessories,193.56,2,0.0,43.24
+2952,DEMO-002952,2022-09-28,South,Furniture,Tables,79.73,1,0.0,32.94
+2953,DEMO-002953,2022-09-13,Central,Office Supplies,Paper,120.86,4,0.0,34.55
+2954,DEMO-002954,2022-09-23,South,Office Supplies,Storage,121.96,3,0.1,16.42
+2955,DEMO-002955,2022-09-23,South,Office Supplies,Paper,126.88,3,0.2,10.9
+2956,DEMO-002956,2022-09-22,West,Furniture,Bookcases,311.13,5,0.0,84.23
+2957,DEMO-002957,2022-09-04,West,Furniture,Bookcases,614.05,4,0.1,142.59
+2958,DEMO-002958,2022-09-26,West,Furniture,Tables,654.44,5,0.0,184.5
+2959,DEMO-002959,2022-09-23,Central,Technology,Accessories,479.48,5,0.2,2.35
+2960,DEMO-002960,2022-09-20,East,Office Supplies,Binders,104.25,4,0.2,11.97
+2961,DEMO-002961,2022-09-21,East,Office Supplies,Paper,28.54,1,0.2,2.01
+2962,DEMO-002962,2022-09-04,West,Technology,Phones,545.92,3,0.1,103.34
+2963,DEMO-002963,2022-09-02,Central,Technology,Phones,147.29,1,0.2,8.73
+2964,DEMO-002964,2022-09-17,Central,Technology,Monitors,70.13,1,0.2,6.24
+2965,DEMO-002965,2022-09-13,Central,Office Supplies,Binders,307.75,5,0.0,87.83
+2966,DEMO-002966,2022-09-09,Central,Technology,Phones,609.5,5,0.0,113.51
+2967,DEMO-002967,2022-09-23,Central,Office Supplies,Binders,155.11,5,0.1,30.49
+2968,DEMO-002968,2022-09-11,East,Office Supplies,Binders,82.47,2,0.2,4.88
+2969,DEMO-002969,2022-09-28,South,Office Supplies,Binders,237.17,4,0.1,28.06
+2970,DEMO-002970,2022-09-17,West,Technology,Phones,599.2,5,0.0,173.14
+2971,DEMO-002971,2022-09-26,West,Office Supplies,Paper,198.5,5,0.2,0.32
+2972,DEMO-002972,2022-09-12,East,Office Supplies,Paper,64.47,3,0.2,5.57
+2973,DEMO-002973,2022-09-13,West,Office Supplies,Paper,200.08,3,0.0,30.46
+2974,DEMO-002974,2022-09-10,South,Office Supplies,Paper,42.98,1,0.0,10.18
+2975,DEMO-002975,2022-09-25,West,Furniture,Chairs,542.76,5,0.1,188.07
+2976,DEMO-002976,2022-09-30,Central,Furniture,Tables,209.45,3,0.2,25.69
+2977,DEMO-002977,2022-09-30,Central,Office Supplies,Binders,40.75,1,0.2,-0.52
+2978,DEMO-002978,2022-09-15,West,Office Supplies,Paper,108.8,4,0.0,36.03
+2979,DEMO-002979,2022-09-02,South,Office Supplies,Paper,74.12,1,0.1,6.24
+2980,DEMO-002980,2022-09-07,Central,Technology,Accessories,450.91,5,0.1,45.47
+2981,DEMO-002981,2022-09-21,East,Office Supplies,Storage,80.68,2,0.0,24.43
+2982,DEMO-002982,2022-09-29,East,Furniture,Bookcases,447.93,3,0.0,157.19
+2983,DEMO-002983,2022-09-11,Central,Furniture,Tables,409.58,4,0.1,62.89
+2984,DEMO-002984,2022-09-29,East,Office Supplies,Storage,26.38,1,0.2,1.7
+2985,DEMO-002985,2022-09-04,West,Technology,Monitors,209.58,1,0.1,24.28
+2986,DEMO-002986,2022-09-16,South,Technology,Phones,624.7,3,0.1,158.14
+2987,DEMO-002987,2022-09-29,West,Technology,Accessories,104.26,1,0.0,28.27
+2988,DEMO-002988,2022-09-02,Central,Furniture,Bookcases,186.85,2,0.2,-9.22
+2989,DEMO-002989,2022-09-24,West,Technology,Phones,594.24,5,0.0,242.5
+2990,DEMO-002990,2022-09-18,Central,Office Supplies,Storage,24.95,2,0.2,2.03
+2991,DEMO-002991,2022-09-19,Central,Furniture,Bookcases,208.4,2,0.0,67.19
+2992,DEMO-002992,2022-09-05,West,Technology,Phones,637.18,3,0.0,150.35
+2993,DEMO-002993,2022-09-10,West,Office Supplies,Storage,94.52,2,0.0,16.34
+2994,DEMO-002994,2022-09-15,West,Technology,Accessories,197.27,2,0.0,68.54
+2995,DEMO-002995,2022-09-20,East,Furniture,Bookcases,231.81,3,0.3,6.57
+2996,DEMO-002996,2022-09-15,West,Office Supplies,Paper,63.79,1,0.0,18.54
+2997,DEMO-002997,2022-09-20,South,Technology,Phones,290.94,2,0.1,14.13
+2998,DEMO-002998,2022-09-02,West,Furniture,Bookcases,124.07,1,0.1,35.89
+2999,DEMO-002999,2022-09-10,Central,Office Supplies,Binders,138.25,5,0.1,24.09
+3000,DEMO-003000,2022-09-12,Central,Office Supplies,Storage,67.62,2,0.1,6.7
+3001,DEMO-003001,2022-09-06,West,Furniture,Tables,108.76,1,0.1,13.97
+3002,DEMO-003002,2022-09-09,West,Technology,Accessories,707.14,5,0.1,76.17
+3003,DEMO-003003,2022-09-29,Central,Furniture,Chairs,298.12,2,0.0,85.16
+3004,DEMO-003004,2022-09-10,East,Furniture,Tables,336.97,4,0.2,-10.06
+3005,DEMO-003005,2022-09-19,West,Furniture,Bookcases,154.91,2,0.2,-7.89
+3006,DEMO-003006,2022-09-19,Central,Technology,Phones,379.41,2,0.0,108.48
+3007,DEMO-003007,2022-09-26,East,Furniture,Bookcases,529.14,3,0.0,113.87
+3008,DEMO-003008,2022-09-28,East,Office Supplies,Paper,137.69,4,0.1,23.82
+3009,DEMO-003009,2022-09-24,West,Office Supplies,Storage,64.46,1,0.0,13.61
+3010,DEMO-003010,2022-09-12,Central,Furniture,Bookcases,723.52,5,0.1,145.3
+3011,DEMO-003011,2022-09-09,East,Office Supplies,Paper,36.1,2,0.0,12.99
+3012,DEMO-003012,2022-09-28,West,Office Supplies,Paper,95.5,3,0.3,-0.85
+3013,DEMO-003013,2022-09-11,Central,Technology,Accessories,680.3,2,0.0,196.18
+3014,DEMO-003014,2022-09-19,West,Office Supplies,Paper,130.5,3,0.0,40.01
+3015,DEMO-003015,2022-09-24,Central,Technology,Monitors,572.37,4,0.3,-26.16
+3016,DEMO-003016,2022-09-07,Central,Furniture,Tables,470.31,4,0.0,124.41
+3017,DEMO-003017,2022-09-06,East,Furniture,Bookcases,572.98,4,0.0,232.75
+3018,DEMO-003018,2022-09-04,East,Office Supplies,Storage,112.88,2,0.0,35.68
+3019,DEMO-003019,2022-09-13,Central,Technology,Monitors,432.26,3,0.2,9.09
+3020,DEMO-003020,2022-09-01,East,Office Supplies,Binders,107.94,2,0.0,28.56
+3021,DEMO-003021,2022-09-29,Central,Furniture,Tables,147.33,1,0.0,34.88
+3022,DEMO-003022,2022-09-09,South,Office Supplies,Paper,21.62,1,0.0,7.82
+3023,DEMO-003023,2022-09-01,East,Office Supplies,Storage,148.7,4,0.1,29.3
+3024,DEMO-003024,2022-09-06,West,Office Supplies,Storage,42.5,1,0.1,4.08
+3025,DEMO-003025,2022-09-28,West,Technology,Accessories,398.22,4,0.1,106.26
+3026,DEMO-003026,2022-09-04,West,Office Supplies,Storage,150.65,4,0.1,50.22
+3027,DEMO-003027,2022-09-14,Central,Furniture,Chairs,437.62,4,0.0,123.54
+3028,DEMO-003028,2022-09-06,South,Office Supplies,Storage,160.21,3,0.0,41.06
+3029,DEMO-003029,2022-09-09,East,Office Supplies,Paper,79.16,1,0.0,22.89
+3030,DEMO-003030,2022-09-25,Central,Technology,Monitors,484.21,3,0.2,59.74
+3031,DEMO-003031,2022-09-05,East,Technology,Phones,136.49,2,0.3,-15.07
+3032,DEMO-003032,2022-09-20,East,Office Supplies,Storage,43.93,2,0.1,6.67
+3033,DEMO-003033,2022-09-22,South,Technology,Accessories,1216.17,5,0.0,437.94
+3034,DEMO-003034,2022-09-02,South,Furniture,Bookcases,217.46,2,0.1,56.83
+3035,DEMO-003035,2022-09-09,South,Technology,Monitors,679.95,5,0.0,251.28
+3036,DEMO-003036,2022-09-08,East,Office Supplies,Binders,155.0,2,0.0,40.13
+3037,DEMO-003037,2022-09-07,Central,Furniture,Tables,434.14,4,0.0,130.34
+3038,DEMO-003038,2022-09-10,East,Furniture,Tables,437.56,5,0.1,74.79
+3039,DEMO-003039,2022-09-05,East,Office Supplies,Storage,348.01,5,0.1,15.4
+3040,DEMO-003040,2022-09-09,East,Furniture,Bookcases,466.05,4,0.0,97.32
+3041,DEMO-003041,2022-09-15,West,Technology,Accessories,1000.4,5,0.1,269.72
+3042,DEMO-003042,2022-09-08,West,Technology,Accessories,914.23,4,0.2,-8.84
+3043,DEMO-003043,2022-09-25,West,Office Supplies,Binders,17.97,1,0.2,-0.73
+3044,DEMO-003044,2022-09-19,East,Furniture,Bookcases,301.72,2,0.1,47.04
+3045,DEMO-003045,2022-09-30,South,Office Supplies,Paper,112.97,3,0.0,40.14
+3046,DEMO-003046,2022-09-11,East,Furniture,Bookcases,152.24,1,0.0,35.0
+3047,DEMO-003047,2022-09-02,West,Technology,Phones,103.44,1,0.1,11.05
+3048,DEMO-003048,2022-09-18,South,Office Supplies,Binders,42.41,2,0.1,0.41
+3049,DEMO-003049,2022-09-02,South,Furniture,Tables,320.85,2,0.0,74.69
+3050,DEMO-003050,2022-09-07,South,Office Supplies,Paper,148.33,5,0.1,23.24
+3051,DEMO-003051,2022-09-15,Central,Furniture,Chairs,525.53,5,0.2,23.64
+3052,DEMO-003052,2022-09-10,East,Office Supplies,Paper,191.84,4,0.1,21.54
+3053,DEMO-003053,2022-09-23,East,Office Supplies,Binders,126.47,3,0.1,22.64
+3054,DEMO-003054,2022-09-17,East,Technology,Accessories,119.72,1,0.0,40.1
+3055,DEMO-003055,2022-09-28,South,Office Supplies,Paper,83.46,3,0.2,4.45
+3056,DEMO-003056,2022-09-08,South,Furniture,Bookcases,117.31,1,0.1,19.66
+3057,DEMO-003057,2022-09-22,East,Office Supplies,Paper,60.9,1,0.0,21.6
+3058,DEMO-003058,2022-09-14,West,Furniture,Tables,920.99,5,0.0,298.15
+3059,DEMO-003059,2022-09-10,South,Office Supplies,Paper,165.26,2,0.0,35.4
+3060,DEMO-003060,2022-09-09,West,Office Supplies,Binders,152.18,4,0.0,42.53
+3061,DEMO-003061,2022-09-05,West,Office Supplies,Binders,85.99,3,0.0,22.88
+3062,DEMO-003062,2022-09-29,South,Furniture,Chairs,827.54,4,0.0,261.3
+3063,DEMO-003063,2022-09-07,South,Furniture,Bookcases,89.2,1,0.1,12.33
+3064,DEMO-003064,2022-09-02,West,Office Supplies,Storage,69.68,2,0.2,4.42
+3065,DEMO-003065,2022-09-20,South,Office Supplies,Paper,33.07,1,0.0,12.0
+3066,DEMO-003066,2022-09-14,East,Office Supplies,Binders,73.95,4,0.0,16.61
+3067,DEMO-003067,2022-09-11,West,Office Supplies,Paper,82.31,2,0.1,15.83
+3068,DEMO-003068,2022-09-07,Central,Office Supplies,Storage,34.52,1,0.3,-1.2
+3069,DEMO-003069,2022-09-01,West,Technology,Monitors,397.63,2,0.2,-1.43
+3070,DEMO-003070,2022-09-26,West,Furniture,Chairs,63.11,1,0.0,19.92
+3071,DEMO-003071,2022-09-30,West,Office Supplies,Paper,78.69,2,0.2,6.05
+3072,DEMO-003072,2022-09-01,Central,Office Supplies,Binders,89.01,5,0.2,-3.04
+3073,DEMO-003073,2022-09-11,East,Office Supplies,Paper,60.6,2,0.0,13.62
+3074,DEMO-003074,2022-09-29,South,Technology,Phones,423.94,3,0.1,110.13
+3075,DEMO-003075,2022-09-19,West,Technology,Accessories,262.32,1,0.0,76.98
+3076,DEMO-003076,2022-09-07,West,Office Supplies,Storage,27.13,1,0.0,9.46
+3077,DEMO-003077,2022-09-26,East,Furniture,Tables,73.82,1,0.1,8.75
+3078,DEMO-003078,2022-09-02,Central,Technology,Monitors,246.79,4,0.2,13.64
+3079,DEMO-003079,2022-10-13,South,Office Supplies,Storage,207.04,4,0.2,6.72
+3080,DEMO-003080,2022-10-02,South,Technology,Phones,339.64,2,0.0,95.4
+3081,DEMO-003081,2022-10-28,Central,Furniture,Tables,108.84,1,0.1,11.93
+3082,DEMO-003082,2022-10-17,Central,Technology,Monitors,782.14,4,0.2,1.31
+3083,DEMO-003083,2022-10-09,West,Office Supplies,Binders,34.97,1,0.1,5.17
+3084,DEMO-003084,2022-10-15,Central,Furniture,Chairs,1050.02,5,0.1,83.99
+3085,DEMO-003085,2022-10-02,Central,Office Supplies,Paper,56.39,3,0.1,8.04
+3086,DEMO-003086,2022-10-10,East,Office Supplies,Paper,106.61,3,0.0,38.01
+3087,DEMO-003087,2022-10-31,Central,Office Supplies,Paper,343.02,5,0.1,50.42
+3088,DEMO-003088,2022-10-29,Central,Furniture,Bookcases,528.52,4,0.2,-10.14
+3089,DEMO-003089,2022-10-06,Central,Office Supplies,Binders,190.76,5,0.0,51.61
+3090,DEMO-003090,2022-10-25,South,Office Supplies,Storage,77.73,3,0.2,0.78
+3091,DEMO-003091,2022-10-31,West,Office Supplies,Storage,84.59,4,0.1,20.52
+3092,DEMO-003092,2022-10-17,South,Office Supplies,Binders,26.32,1,0.2,0.43
+3093,DEMO-003093,2022-10-20,Central,Office Supplies,Storage,44.48,1,0.0,14.37
+3094,DEMO-003094,2022-10-10,East,Office Supplies,Binders,39.67,1,0.0,15.24
+3095,DEMO-003095,2022-10-09,Central,Technology,Accessories,92.44,1,0.2,-3.17
+3096,DEMO-003096,2022-10-30,South,Office Supplies,Paper,36.52,1,0.0,7.74
+3097,DEMO-003097,2022-10-05,East,Office Supplies,Binders,115.6,4,0.0,29.42
+3098,DEMO-003098,2022-10-04,East,Furniture,Chairs,217.05,3,0.2,2.39
+3099,DEMO-003099,2022-10-31,Central,Furniture,Tables,996.38,4,0.0,319.48
+3100,DEMO-003100,2022-10-20,East,Office Supplies,Storage,57.28,2,0.0,18.92
+3101,DEMO-003101,2022-10-16,West,Furniture,Bookcases,493.91,5,0.3,-58.06
+3102,DEMO-003102,2022-10-23,East,Office Supplies,Storage,128.41,3,0.1,29.2
+3103,DEMO-003103,2022-10-17,South,Furniture,Bookcases,62.82,1,0.0,17.76
+3104,DEMO-003104,2022-10-19,East,Office Supplies,Storage,171.39,4,0.1,25.23
+3105,DEMO-003105,2022-10-17,South,Office Supplies,Storage,88.69,3,0.2,-4.2
+3106,DEMO-003106,2022-10-03,Central,Office Supplies,Binders,246.81,5,0.0,68.97
+3107,DEMO-003107,2022-10-19,West,Technology,Monitors,398.75,3,0.0,96.22
+3108,DEMO-003108,2022-10-08,Central,Office Supplies,Binders,145.96,4,0.2,19.43
+3109,DEMO-003109,2022-10-29,South,Furniture,Chairs,207.29,1,0.2,-13.51
+3110,DEMO-003110,2022-10-06,West,Furniture,Chairs,536.97,5,0.3,-73.27
+3111,DEMO-003111,2022-10-10,West,Technology,Accessories,989.87,5,0.0,193.63
+3112,DEMO-003112,2022-10-13,West,Office Supplies,Paper,73.01,2,0.1,8.23
+3113,DEMO-003113,2022-10-26,East,Office Supplies,Storage,79.79,2,0.2,0.29
+3114,DEMO-003114,2022-10-05,Central,Office Supplies,Binders,439.83,5,0.2,-8.58
+3115,DEMO-003115,2022-10-11,South,Furniture,Bookcases,193.77,2,0.1,35.97
+3116,DEMO-003116,2022-10-31,Central,Office Supplies,Paper,200.36,4,0.0,78.21
+3117,DEMO-003117,2022-10-08,Central,Furniture,Chairs,346.36,2,0.0,76.29
+3118,DEMO-003118,2022-10-01,Central,Technology,Monitors,606.51,5,0.0,180.42
+3119,DEMO-003119,2022-10-18,West,Office Supplies,Paper,213.83,5,0.2,1.44
+3120,DEMO-003120,2022-10-08,East,Office Supplies,Binders,109.94,3,0.2,-0.37
+3121,DEMO-003121,2022-10-22,South,Technology,Accessories,164.1,1,0.0,42.52
+3122,DEMO-003122,2022-10-24,East,Office Supplies,Binders,45.68,1,0.0,12.58
+3123,DEMO-003123,2022-10-04,Central,Technology,Phones,584.3,3,0.0,156.68
+3124,DEMO-003124,2022-10-26,South,Technology,Phones,217.49,2,0.1,20.21
+3125,DEMO-003125,2022-10-03,West,Office Supplies,Storage,131.47,5,0.2,-6.46
+3126,DEMO-003126,2022-10-13,East,Office Supplies,Storage,246.33,3,0.0,83.45
+3127,DEMO-003127,2022-10-16,West,Office Supplies,Storage,23.2,1,0.1,3.14
+3128,DEMO-003128,2022-10-30,Central,Office Supplies,Storage,244.96,5,0.1,50.88
+3129,DEMO-003129,2022-10-19,West,Technology,Accessories,467.44,5,0.2,68.19
+3130,DEMO-003130,2022-10-19,East,Furniture,Tables,351.62,2,0.0,97.23
+3131,DEMO-003131,2022-10-03,South,Office Supplies,Binders,156.63,4,0.0,33.15
+3132,DEMO-003132,2022-10-25,West,Office Supplies,Paper,129.86,3,0.1,26.56
+3133,DEMO-003133,2022-10-28,South,Technology,Accessories,247.01,1,0.0,71.28
+3134,DEMO-003134,2022-10-30,West,Furniture,Bookcases,326.56,3,0.3,-43.0
+3135,DEMO-003135,2022-10-06,West,Technology,Monitors,259.39,2,0.1,71.41
+3136,DEMO-003136,2022-10-19,East,Office Supplies,Paper,37.87,1,0.0,13.57
+3137,DEMO-003137,2022-10-13,East,Technology,Accessories,434.19,3,0.1,87.13
+3138,DEMO-003138,2022-10-25,East,Office Supplies,Paper,274.18,4,0.0,69.48
+3139,DEMO-003139,2022-10-07,East,Office Supplies,Binders,193.04,5,0.0,55.24
+3140,DEMO-003140,2022-10-02,West,Office Supplies,Binders,85.67,2,0.1,19.51
+3141,DEMO-003141,2022-10-30,South,Office Supplies,Binders,60.39,3,0.3,-4.31
+3142,DEMO-003142,2022-10-30,East,Office Supplies,Binders,46.31,2,0.1,2.17
+3143,DEMO-003143,2022-10-24,Central,Technology,Accessories,232.93,1,0.0,75.1
+3144,DEMO-003144,2022-10-05,West,Technology,Accessories,243.93,1,0.0,64.55
+3145,DEMO-003145,2022-10-03,West,Technology,Monitors,208.56,1,0.0,95.55
+3146,DEMO-003146,2022-10-18,South,Technology,Accessories,1199.35,4,0.2,83.45
+3147,DEMO-003147,2022-10-09,East,Office Supplies,Binders,231.1,5,0.0,89.3
+3148,DEMO-003148,2022-10-03,East,Furniture,Tables,308.67,5,0.2,-31.48
+3149,DEMO-003149,2022-10-28,West,Furniture,Tables,505.91,2,0.0,155.71
+3150,DEMO-003150,2022-10-19,East,Technology,Monitors,192.55,2,0.1,37.94
+3151,DEMO-003151,2022-10-21,West,Furniture,Bookcases,818.77,5,0.1,176.99
+3152,DEMO-003152,2022-10-09,East,Office Supplies,Binders,113.04,4,0.1,16.45
+3153,DEMO-003153,2022-10-09,East,Office Supplies,Paper,154.66,5,0.1,27.81
+3154,DEMO-003154,2022-10-17,Central,Office Supplies,Paper,166.54,3,0.0,17.12
+3155,DEMO-003155,2022-10-29,South,Office Supplies,Storage,98.24,3,0.1,21.56
+3156,DEMO-003156,2022-10-11,Central,Technology,Phones,1048.73,4,0.1,202.15
+3157,DEMO-003157,2022-10-08,South,Office Supplies,Storage,208.44,5,0.0,75.5
+3158,DEMO-003158,2022-10-17,South,Furniture,Chairs,367.44,3,0.1,63.47
+3159,DEMO-003159,2022-10-22,East,Technology,Monitors,418.6,3,0.1,56.75
+3160,DEMO-003160,2022-10-11,East,Office Supplies,Paper,35.61,1,0.1,2.82
+3161,DEMO-003161,2022-10-06,West,Furniture,Tables,899.67,5,0.1,157.97
+3162,DEMO-003162,2022-10-29,South,Office Supplies,Binders,77.58,3,0.3,-15.56
+3163,DEMO-003163,2022-10-18,Central,Office Supplies,Binders,127.33,4,0.0,32.34
+3164,DEMO-003164,2022-10-22,East,Technology,Monitors,518.43,3,0.2,-10.74
+3165,DEMO-003165,2022-10-11,Central,Office Supplies,Paper,22.9,1,0.0,5.24
+3166,DEMO-003166,2022-10-13,East,Office Supplies,Paper,58.42,1,0.0,12.0
+3167,DEMO-003167,2022-10-08,Central,Furniture,Tables,542.11,5,0.2,26.76
+3168,DEMO-003168,2022-10-10,East,Office Supplies,Storage,206.44,3,0.1,39.25
+3169,DEMO-003169,2022-10-30,West,Furniture,Tables,669.31,5,0.0,183.01
+3170,DEMO-003170,2022-10-20,South,Furniture,Tables,287.42,2,0.1,52.72
+3171,DEMO-003171,2022-10-23,East,Furniture,Tables,114.84,1,0.0,32.13
+3172,DEMO-003172,2022-10-26,West,Office Supplies,Storage,240.68,3,0.0,76.33
+3173,DEMO-003173,2022-10-29,West,Furniture,Bookcases,540.75,5,0.2,31.9
+3174,DEMO-003174,2022-10-25,Central,Technology,Accessories,653.09,4,0.1,50.02
+3175,DEMO-003175,2022-10-19,East,Technology,Phones,558.31,3,0.0,96.96
+3176,DEMO-003176,2022-10-28,Central,Technology,Accessories,201.93,2,0.2,28.97
+3177,DEMO-003177,2022-10-30,Central,Furniture,Chairs,295.51,3,0.0,50.62
+3178,DEMO-003178,2022-10-31,Central,Furniture,Bookcases,283.37,4,0.1,57.89
+3179,DEMO-003179,2022-10-21,West,Office Supplies,Storage,180.84,5,0.0,36.38
+3180,DEMO-003180,2022-10-21,Central,Office Supplies,Storage,102.69,3,0.2,-9.65
+3181,DEMO-003181,2022-10-16,Central,Technology,Accessories,403.65,3,0.0,72.39
+3182,DEMO-003182,2022-10-04,South,Technology,Accessories,788.87,3,0.0,198.23
+3183,DEMO-003183,2022-10-22,Central,Office Supplies,Paper,63.07,3,0.2,3.77
+3184,DEMO-003184,2022-10-13,West,Office Supplies,Paper,122.17,3,0.1,30.16
+3185,DEMO-003185,2022-10-30,West,Furniture,Tables,244.27,2,0.2,10.65
+3186,DEMO-003186,2022-10-07,East,Furniture,Bookcases,148.13,2,0.0,51.3
+3187,DEMO-003187,2022-10-21,Central,Furniture,Bookcases,117.33,1,0.0,39.44
+3188,DEMO-003188,2022-10-11,West,Office Supplies,Paper,105.54,4,0.0,39.66
+3189,DEMO-003189,2022-10-30,East,Technology,Monitors,765.7,5,0.2,74.11
+3190,DEMO-003190,2022-10-11,West,Office Supplies,Storage,72.8,3,0.1,2.78
+3191,DEMO-003191,2022-10-07,Central,Technology,Accessories,533.96,2,0.0,202.69
+3192,DEMO-003192,2022-10-20,East,Technology,Accessories,790.88,5,0.0,219.64
+3193,DEMO-003193,2022-10-22,West,Office Supplies,Binders,60.66,2,0.0,13.07
+3194,DEMO-003194,2022-10-23,Central,Furniture,Chairs,539.08,4,0.1,80.63
+3195,DEMO-003195,2022-10-20,East,Office Supplies,Binders,36.48,1,0.0,7.61
+3196,DEMO-003196,2022-10-20,East,Technology,Phones,95.98,1,0.2,-1.48
+3197,DEMO-003197,2022-10-17,East,Furniture,Tables,456.73,4,0.2,27.57
+3198,DEMO-003198,2022-10-31,Central,Furniture,Tables,614.2,5,0.1,148.61
+3199,DEMO-003199,2022-10-08,East,Office Supplies,Storage,162.31,4,0.2,4.31
+3200,DEMO-003200,2022-10-31,West,Furniture,Bookcases,270.02,5,0.2,-5.88
+3201,DEMO-003201,2022-10-08,West,Office Supplies,Binders,59.2,1,0.1,9.23
+3202,DEMO-003202,2022-10-04,West,Technology,Accessories,878.82,4,0.1,77.39
+3203,DEMO-003203,2022-10-24,East,Furniture,Chairs,90.79,1,0.2,11.94
+3204,DEMO-003204,2022-10-03,South,Office Supplies,Binders,216.55,4,0.1,39.59
+3205,DEMO-003205,2022-10-01,South,Office Supplies,Storage,298.57,5,0.1,54.86
+3206,DEMO-003206,2022-10-04,West,Technology,Monitors,796.34,5,0.0,212.76
+3207,DEMO-003207,2022-10-15,Central,Technology,Phones,551.35,4,0.2,33.46
+3208,DEMO-003208,2022-10-25,East,Office Supplies,Paper,263.47,5,0.2,26.01
+3209,DEMO-003209,2022-10-03,West,Office Supplies,Paper,154.62,3,0.2,-0.1
+3210,DEMO-003210,2022-10-10,West,Office Supplies,Storage,50.33,3,0.0,16.87
+3211,DEMO-003211,2022-10-02,West,Office Supplies,Paper,292.89,5,0.0,88.17
+3212,DEMO-003212,2022-10-25,Central,Technology,Accessories,208.85,2,0.1,27.76
+3213,DEMO-003213,2022-10-11,West,Office Supplies,Storage,97.57,4,0.0,27.27
+3214,DEMO-003214,2022-10-13,East,Technology,Phones,663.66,4,0.2,30.32
+3215,DEMO-003215,2022-10-23,Central,Technology,Phones,347.15,3,0.0,109.33
+3216,DEMO-003216,2022-10-02,Central,Technology,Phones,660.74,2,0.0,167.21
+3217,DEMO-003217,2022-10-28,Central,Furniture,Tables,1064.49,5,0.0,218.3
+3218,DEMO-003218,2022-10-06,Central,Furniture,Tables,675.04,5,0.0,187.11
+3219,DEMO-003219,2022-10-16,West,Office Supplies,Binders,224.98,5,0.0,38.71
+3220,DEMO-003220,2022-10-13,Central,Technology,Phones,583.53,5,0.1,136.94
+3221,DEMO-003221,2022-10-22,Central,Technology,Monitors,758.07,3,0.0,205.95
+3222,DEMO-003222,2022-10-23,South,Technology,Monitors,853.28,4,0.1,67.82
+3223,DEMO-003223,2022-10-28,East,Office Supplies,Storage,128.32,4,0.0,46.66
+3224,DEMO-003224,2022-10-30,Central,Furniture,Chairs,469.57,4,0.0,114.27
+3225,DEMO-003225,2022-10-14,East,Technology,Phones,801.0,4,0.1,55.61
+3226,DEMO-003226,2022-10-01,West,Office Supplies,Paper,74.07,2,0.0,18.76
+3227,DEMO-003227,2022-10-12,South,Office Supplies,Binders,117.64,4,0.1,15.94
+3228,DEMO-003228,2022-10-19,East,Technology,Monitors,356.5,3,0.2,1.73
+3229,DEMO-003229,2022-10-23,South,Furniture,Tables,516.51,5,0.0,130.65
+3230,DEMO-003230,2022-10-03,Central,Furniture,Tables,719.4,4,0.0,208.2
+3231,DEMO-003231,2022-10-09,East,Office Supplies,Paper,181.09,5,0.0,45.76
+3232,DEMO-003232,2022-10-08,South,Office Supplies,Paper,86.45,2,0.0,28.52
+3233,DEMO-003233,2022-10-07,West,Furniture,Chairs,466.7,3,0.0,130.0
+3234,DEMO-003234,2022-10-06,East,Office Supplies,Binders,141.63,5,0.2,11.31
+3235,DEMO-003235,2022-10-13,West,Office Supplies,Binders,22.9,1,0.2,1.2
+3236,DEMO-003236,2022-10-11,West,Technology,Monitors,162.55,2,0.2,16.96
+3237,DEMO-003237,2022-10-26,Central,Office Supplies,Storage,126.09,4,0.0,21.47
+3238,DEMO-003238,2022-10-19,West,Office Supplies,Binders,61.54,2,0.1,9.73
+3239,DEMO-003239,2022-10-16,Central,Technology,Accessories,498.74,5,0.1,67.47
+3240,DEMO-003240,2022-10-07,West,Office Supplies,Storage,85.49,2,0.0,23.82
+3241,DEMO-003241,2022-10-10,Central,Furniture,Tables,379.34,4,0.2,-4.49
+3242,DEMO-003242,2022-10-26,West,Office Supplies,Paper,40.24,1,0.0,11.93
+3243,DEMO-003243,2022-10-17,West,Technology,Accessories,109.14,1,0.0,26.38
+3244,DEMO-003244,2022-11-15,East,Technology,Accessories,233.51,1,0.0,73.05
+3245,DEMO-003245,2022-11-26,East,Furniture,Tables,255.78,2,0.1,46.77
+3246,DEMO-003246,2022-11-07,West,Office Supplies,Binders,114.72,4,0.1,23.01
+3247,DEMO-003247,2022-11-06,East,Furniture,Bookcases,83.21,1,0.3,-9.58
+3248,DEMO-003248,2022-11-06,East,Furniture,Tables,233.82,2,0.1,26.65
+3249,DEMO-003249,2022-11-11,West,Office Supplies,Storage,112.65,2,0.0,24.56
+3250,DEMO-003250,2022-11-03,East,Office Supplies,Paper,131.22,3,0.0,29.81
+3251,DEMO-003251,2022-11-05,East,Technology,Phones,808.44,5,0.0,227.8
+3252,DEMO-003252,2022-11-17,East,Furniture,Bookcases,204.85,3,0.2,7.26
+3253,DEMO-003253,2022-11-11,West,Office Supplies,Binders,160.93,4,0.0,34.27
+3254,DEMO-003254,2022-11-17,West,Technology,Phones,151.22,2,0.3,-19.63
+3255,DEMO-003255,2022-11-22,South,Furniture,Chairs,932.01,5,0.0,256.42
+3256,DEMO-003256,2022-11-22,West,Office Supplies,Storage,76.77,3,0.0,20.8
+3257,DEMO-003257,2022-11-25,South,Office Supplies,Binders,94.0,3,0.1,11.31
+3258,DEMO-003258,2022-11-16,Central,Office Supplies,Storage,259.58,5,0.0,83.83
+3259,DEMO-003259,2022-11-09,South,Office Supplies,Paper,161.81,5,0.1,18.19
+3260,DEMO-003260,2022-11-27,South,Furniture,Chairs,835.14,5,0.1,175.86
+3261,DEMO-003261,2022-11-28,Central,Office Supplies,Binders,257.15,3,0.0,106.96
+3262,DEMO-003262,2022-11-01,Central,Furniture,Tables,665.99,4,0.2,-12.25
+3263,DEMO-003263,2022-11-11,West,Furniture,Bookcases,617.55,5,0.1,94.86
+3264,DEMO-003264,2022-11-13,East,Technology,Monitors,314.58,2,0.3,-13.66
+3265,DEMO-003265,2022-11-30,Central,Furniture,Bookcases,550.77,3,0.1,100.73
+3266,DEMO-003266,2022-11-19,South,Office Supplies,Binders,225.09,4,0.0,50.46
+3267,DEMO-003267,2022-11-14,Central,Office Supplies,Storage,260.62,5,0.0,79.08
+3268,DEMO-003268,2022-11-06,West,Technology,Phones,467.03,3,0.0,130.72
+3269,DEMO-003269,2022-11-12,West,Technology,Monitors,534.7,3,0.1,78.49
+3270,DEMO-003270,2022-11-13,East,Office Supplies,Paper,261.31,5,0.1,45.56
+3271,DEMO-003271,2022-11-03,Central,Technology,Phones,728.85,5,0.1,144.39
+3272,DEMO-003272,2022-11-18,South,Office Supplies,Binders,261.71,5,0.0,92.72
+3273,DEMO-003273,2022-11-05,East,Furniture,Chairs,753.51,5,0.3,-128.48
+3274,DEMO-003274,2022-11-12,West,Furniture,Bookcases,263.0,4,0.2,9.86
+3275,DEMO-003275,2022-11-22,West,Technology,Phones,150.13,1,0.1,21.05
+3276,DEMO-003276,2022-11-19,South,Furniture,Bookcases,127.16,1,0.2,4.68
+3277,DEMO-003277,2022-11-08,West,Technology,Monitors,777.91,3,0.2,6.75
+3278,DEMO-003278,2022-11-03,Central,Furniture,Bookcases,257.93,4,0.2,-0.52
+3279,DEMO-003279,2022-11-22,West,Furniture,Bookcases,296.13,4,0.2,27.6
+3280,DEMO-003280,2022-11-08,Central,Office Supplies,Binders,115.54,3,0.1,7.94
+3281,DEMO-003281,2022-11-24,West,Office Supplies,Binders,39.64,1,0.1,6.62
+3282,DEMO-003282,2022-11-22,East,Office Supplies,Paper,168.25,3,0.1,20.1
+3283,DEMO-003283,2022-11-17,West,Technology,Phones,959.04,5,0.2,117.59
+3284,DEMO-003284,2022-11-16,East,Office Supplies,Binders,216.68,4,0.0,52.34
+3285,DEMO-003285,2022-11-17,Central,Technology,Phones,193.22,1,0.0,56.46
+3286,DEMO-003286,2022-11-27,South,Technology,Monitors,145.25,1,0.0,44.85
+3287,DEMO-003287,2022-11-23,Central,Office Supplies,Paper,71.26,2,0.2,9.19
+3288,DEMO-003288,2022-11-20,South,Office Supplies,Binders,257.64,4,0.0,69.9
+3289,DEMO-003289,2022-11-14,East,Office Supplies,Storage,43.9,2,0.1,7.74
+3290,DEMO-003290,2022-11-02,East,Technology,Accessories,215.57,2,0.0,63.43
+3291,DEMO-003291,2022-11-02,West,Furniture,Chairs,255.95,1,0.0,82.53
+3292,DEMO-003292,2022-11-22,East,Furniture,Tables,550.72,5,0.3,-61.88
+3293,DEMO-003293,2022-11-16,Central,Furniture,Chairs,149.42,1,0.1,28.49
+3294,DEMO-003294,2022-11-19,East,Office Supplies,Paper,202.44,5,0.1,29.65
+3295,DEMO-003295,2022-11-29,South,Technology,Phones,469.77,3,0.2,13.96
+3296,DEMO-003296,2022-11-19,East,Office Supplies,Paper,242.54,3,0.0,52.23
+3297,DEMO-003297,2022-11-11,South,Technology,Phones,90.23,1,0.0,19.64
+3298,DEMO-003298,2022-11-12,East,Technology,Monitors,712.34,4,0.0,147.35
+3299,DEMO-003299,2022-11-23,East,Office Supplies,Binders,131.89,3,0.1,31.64
+3300,DEMO-003300,2022-11-14,South,Technology,Accessories,335.81,3,0.2,36.77
+3301,DEMO-003301,2022-11-14,East,Technology,Phones,146.74,1,0.0,33.73
+3302,DEMO-003302,2022-11-15,West,Furniture,Tables,184.45,2,0.1,32.16
+3303,DEMO-003303,2022-11-29,West,Furniture,Bookcases,694.45,5,0.2,50.98
+3304,DEMO-003304,2022-11-04,East,Furniture,Bookcases,651.13,4,0.0,118.68
+3305,DEMO-003305,2022-11-21,West,Furniture,Tables,140.39,1,0.1,24.53
+3306,DEMO-003306,2022-11-14,West,Technology,Monitors,1600.15,5,0.0,528.97
+3307,DEMO-003307,2022-11-27,West,Technology,Accessories,1760.79,5,0.2,37.36
+3308,DEMO-003308,2022-11-04,West,Furniture,Bookcases,662.77,5,0.1,58.32
+3309,DEMO-003309,2022-11-21,East,Office Supplies,Paper,148.71,3,0.1,27.53
+3310,DEMO-003310,2022-11-15,Central,Furniture,Tables,395.96,2,0.0,60.92
+3311,DEMO-003311,2022-11-10,West,Technology,Phones,1096.73,5,0.2,-136.91
+3312,DEMO-003312,2022-11-15,West,Office Supplies,Binders,141.27,2,0.2,-2.2
+3313,DEMO-003313,2022-11-06,Central,Office Supplies,Binders,229.92,5,0.1,22.24
+3314,DEMO-003314,2022-11-22,South,Technology,Monitors,814.36,3,0.0,197.04
+3315,DEMO-003315,2022-11-15,East,Furniture,Chairs,518.67,4,0.1,105.21
+3316,DEMO-003316,2022-11-06,Central,Office Supplies,Paper,33.12,1,0.2,-0.52
+3317,DEMO-003317,2022-11-04,East,Technology,Monitors,760.1,4,0.1,143.83
+3318,DEMO-003318,2022-11-13,East,Office Supplies,Binders,129.02,2,0.0,22.87
+3319,DEMO-003319,2022-11-03,West,Office Supplies,Paper,193.15,5,0.1,22.45
+3320,DEMO-003320,2022-11-27,South,Furniture,Bookcases,434.97,3,0.1,117.24
+3321,DEMO-003321,2022-11-01,West,Office Supplies,Paper,127.29,3,0.1,23.9
+3322,DEMO-003322,2022-11-24,South,Technology,Accessories,926.49,5,0.1,79.39
+3323,DEMO-003323,2022-11-25,East,Office Supplies,Binders,31.6,1,0.1,4.61
+3324,DEMO-003324,2022-11-11,East,Office Supplies,Binders,37.89,1,0.2,2.14
+3325,DEMO-003325,2022-11-12,Central,Technology,Accessories,773.82,2,0.0,190.83
+3326,DEMO-003326,2022-11-07,East,Technology,Monitors,1584.96,5,0.0,443.1
+3327,DEMO-003327,2022-11-22,East,Office Supplies,Paper,151.05,3,0.1,22.55
+3328,DEMO-003328,2022-11-07,Central,Office Supplies,Storage,180.37,5,0.1,33.26
+3329,DEMO-003329,2022-11-15,East,Technology,Monitors,629.6,4,0.3,-19.93
+3330,DEMO-003330,2022-11-10,Central,Furniture,Bookcases,578.88,3,0.1,86.99
+3331,DEMO-003331,2022-11-20,West,Furniture,Bookcases,1113.6,4,0.0,298.78
+3332,DEMO-003332,2022-11-24,Central,Furniture,Tables,414.22,3,0.1,91.84
+3333,DEMO-003333,2022-11-08,West,Office Supplies,Binders,29.3,1,0.3,-4.27
+3334,DEMO-003334,2022-11-06,East,Furniture,Chairs,427.67,3,0.0,163.02
+3335,DEMO-003335,2022-11-04,East,Furniture,Chairs,717.42,5,0.1,66.53
+3336,DEMO-003336,2022-11-18,East,Office Supplies,Binders,121.2,2,0.3,-7.22
+3337,DEMO-003337,2022-11-11,Central,Office Supplies,Paper,191.9,4,0.0,31.99
+3338,DEMO-003338,2022-11-05,South,Office Supplies,Paper,139.75,2,0.0,53.49
+3339,DEMO-003339,2022-11-20,South,Furniture,Chairs,376.39,3,0.3,2.07
+3340,DEMO-003340,2022-11-05,West,Office Supplies,Binders,185.01,5,0.2,-0.49
+3341,DEMO-003341,2022-11-13,East,Office Supplies,Paper,290.5,5,0.0,93.47
+3342,DEMO-003342,2022-11-23,Central,Furniture,Bookcases,376.55,5,0.1,28.73
+3343,DEMO-003343,2022-11-17,Central,Office Supplies,Storage,101.63,2,0.0,21.49
+3344,DEMO-003344,2022-11-25,South,Furniture,Tables,565.12,5,0.1,52.08
+3345,DEMO-003345,2022-11-25,Central,Furniture,Tables,443.14,5,0.2,18.29
+3346,DEMO-003346,2022-11-07,Central,Office Supplies,Paper,74.23,2,0.1,2.97
+3347,DEMO-003347,2022-11-04,Central,Furniture,Chairs,899.84,4,0.1,151.33
+3348,DEMO-003348,2022-11-16,West,Technology,Phones,260.9,2,0.0,72.36
+3349,DEMO-003349,2022-11-06,West,Office Supplies,Binders,196.47,5,0.1,24.47
+3350,DEMO-003350,2022-11-12,East,Office Supplies,Paper,142.12,3,0.1,34.37
+3351,DEMO-003351,2022-11-28,West,Office Supplies,Binders,50.39,1,0.0,12.63
+3352,DEMO-003352,2022-11-16,East,Technology,Accessories,587.27,4,0.0,102.02
+3353,DEMO-003353,2022-11-25,East,Technology,Phones,1067.08,4,0.0,360.49
+3354,DEMO-003354,2022-11-18,West,Technology,Phones,187.72,1,0.1,5.28
+3355,DEMO-003355,2022-11-30,West,Office Supplies,Binders,61.08,2,0.0,15.22
+3356,DEMO-003356,2022-11-06,West,Technology,Accessories,534.36,3,0.0,121.36
+3357,DEMO-003357,2022-11-10,West,Office Supplies,Paper,236.75,4,0.0,63.02
+3358,DEMO-003358,2022-11-30,East,Technology,Phones,343.77,3,0.2,27.71
+3359,DEMO-003359,2022-11-03,West,Furniture,Chairs,728.57,3,0.0,232.95
+3360,DEMO-003360,2022-11-12,West,Office Supplies,Storage,393.59,3,0.0,107.23
+3361,DEMO-003361,2022-11-30,East,Technology,Phones,334.01,2,0.0,111.07
+3362,DEMO-003362,2022-11-15,Central,Office Supplies,Binders,30.0,1,0.2,-0.68
+3363,DEMO-003363,2022-11-27,Central,Furniture,Bookcases,466.08,2,0.1,113.61
+3364,DEMO-003364,2022-11-02,East,Furniture,Bookcases,325.9,2,0.2,8.18
+3365,DEMO-003365,2022-11-23,West,Technology,Monitors,230.58,2,0.2,11.83
+3366,DEMO-003366,2022-11-13,South,Technology,Accessories,1449.3,5,0.1,244.9
+3367,DEMO-003367,2022-11-16,East,Office Supplies,Storage,79.93,2,0.0,21.88
+3368,DEMO-003368,2022-11-08,West,Technology,Monitors,467.06,3,0.1,35.68
+3369,DEMO-003369,2022-11-28,West,Technology,Phones,404.28,2,0.2,-0.86
+3370,DEMO-003370,2022-11-11,Central,Office Supplies,Storage,200.0,4,0.0,71.17
+3371,DEMO-003371,2022-11-20,Central,Technology,Accessories,650.53,5,0.2,64.31
+3372,DEMO-003372,2022-11-23,West,Office Supplies,Binders,64.14,2,0.1,7.48
+3373,DEMO-003373,2022-11-06,Central,Office Supplies,Storage,557.29,5,0.1,84.41
+3374,DEMO-003374,2022-11-04,East,Technology,Accessories,146.32,1,0.0,42.89
+3375,DEMO-003375,2022-11-14,South,Office Supplies,Binders,160.79,3,0.2,2.64
+3376,DEMO-003376,2022-11-26,South,Furniture,Bookcases,231.28,2,0.0,91.93
+3377,DEMO-003377,2022-11-13,West,Office Supplies,Storage,129.85,3,0.0,34.0
+3378,DEMO-003378,2022-11-10,Central,Furniture,Tables,942.17,5,0.1,217.38
+3379,DEMO-003379,2022-11-16,South,Office Supplies,Binders,135.56,3,0.1,37.79
+3380,DEMO-003380,2022-11-03,East,Furniture,Chairs,278.96,1,0.0,86.47
+3381,DEMO-003381,2022-11-19,South,Technology,Phones,908.55,3,0.0,323.93
+3382,DEMO-003382,2022-11-10,West,Office Supplies,Storage,70.91,1,0.1,15.14
+3383,DEMO-003383,2022-11-08,West,Office Supplies,Binders,82.21,2,0.2,4.91
+3384,DEMO-003384,2022-11-09,South,Office Supplies,Storage,90.69,2,0.2,11.79
+3385,DEMO-003385,2022-11-01,West,Furniture,Bookcases,141.9,1,0.1,12.76
+3386,DEMO-003386,2022-11-10,Central,Furniture,Chairs,107.73,1,0.1,27.99
+3387,DEMO-003387,2022-11-12,East,Office Supplies,Storage,127.25,4,0.2,1.9
+3388,DEMO-003388,2022-11-06,Central,Furniture,Chairs,822.75,5,0.1,74.79
+3389,DEMO-003389,2022-11-28,Central,Furniture,Chairs,819.48,5,0.0,131.98
+3390,DEMO-003390,2022-11-07,Central,Office Supplies,Paper,59.2,2,0.0,16.6
+3391,DEMO-003391,2022-11-21,South,Technology,Phones,318.72,1,0.0,85.74
+3392,DEMO-003392,2022-11-04,West,Technology,Monitors,801.3,4,0.2,8.26
+3393,DEMO-003393,2022-11-24,West,Office Supplies,Storage,85.55,2,0.2,2.87
+3394,DEMO-003394,2022-11-12,Central,Office Supplies,Paper,37.79,1,0.0,11.91
+3395,DEMO-003395,2022-11-27,Central,Furniture,Tables,137.42,1,0.0,44.68
+3396,DEMO-003396,2022-11-23,West,Office Supplies,Storage,109.82,5,0.0,24.35
+3397,DEMO-003397,2022-11-18,East,Technology,Phones,835.52,4,0.0,199.61
+3398,DEMO-003398,2022-11-07,Central,Furniture,Tables,489.63,4,0.2,4.14
+3399,DEMO-003399,2022-11-28,East,Office Supplies,Binders,297.78,4,0.1,51.69
+3400,DEMO-003400,2022-11-19,Central,Office Supplies,Storage,114.12,2,0.0,45.36
+3401,DEMO-003401,2022-11-30,East,Office Supplies,Storage,127.32,4,0.2,7.72
+3402,DEMO-003402,2022-11-13,West,Technology,Monitors,931.94,3,0.0,278.3
+3403,DEMO-003403,2022-11-07,West,Furniture,Bookcases,459.42,5,0.0,117.52
+3404,DEMO-003404,2022-11-16,Central,Office Supplies,Storage,186.58,3,0.1,40.2
+3405,DEMO-003405,2022-11-17,Central,Furniture,Chairs,89.03,1,0.2,8.15
+3406,DEMO-003406,2022-11-15,East,Furniture,Chairs,119.01,1,0.2,1.94
+3407,DEMO-003407,2022-11-30,East,Office Supplies,Storage,38.94,1,0.0,10.22
+3408,DEMO-003408,2022-11-29,West,Office Supplies,Binders,243.98,5,0.1,47.98
+3409,DEMO-003409,2022-11-26,Central,Office Supplies,Paper,249.27,3,0.0,85.27
+3410,DEMO-003410,2022-11-09,Central,Office Supplies,Paper,130.54,4,0.2,-14.32
+3411,DEMO-003411,2022-12-22,South,Office Supplies,Binders,97.56,3,0.1,10.14
+3412,DEMO-003412,2022-12-11,East,Technology,Accessories,249.11,2,0.0,46.74
+3413,DEMO-003413,2022-12-08,West,Office Supplies,Storage,47.33,1,0.2,4.23
+3414,DEMO-003414,2022-12-05,South,Office Supplies,Storage,157.92,4,0.1,26.83
+3415,DEMO-003415,2022-12-23,South,Technology,Monitors,1240.14,4,0.0,396.41
+3416,DEMO-003416,2022-12-25,South,Furniture,Tables,895.84,5,0.1,194.13
+3417,DEMO-003417,2022-12-18,West,Technology,Accessories,1018.05,5,0.0,240.78
+3418,DEMO-003418,2022-12-13,West,Office Supplies,Paper,58.07,1,0.2,-2.37
+3419,DEMO-003419,2022-12-14,East,Furniture,Bookcases,257.24,3,0.1,52.73
+3420,DEMO-003420,2022-12-26,Central,Furniture,Tables,531.32,3,0.0,111.48
+3421,DEMO-003421,2022-12-23,West,Office Supplies,Storage,220.67,5,0.1,49.4
+3422,DEMO-003422,2022-12-13,Central,Office Supplies,Binders,44.09,1,0.2,-0.99
+3423,DEMO-003423,2022-12-20,West,Technology,Phones,750.93,3,0.2,-80.13
+3424,DEMO-003424,2022-12-06,Central,Office Supplies,Paper,234.54,5,0.0,78.23
+3425,DEMO-003425,2022-12-29,East,Furniture,Chairs,198.55,3,0.2,7.65
+3426,DEMO-003426,2022-12-13,Central,Office Supplies,Storage,45.92,1,0.2,3.35
+3427,DEMO-003427,2022-12-02,East,Furniture,Tables,228.54,2,0.0,72.75
+3428,DEMO-003428,2022-12-27,South,Office Supplies,Paper,122.37,2,0.0,30.24
+3429,DEMO-003429,2022-12-05,South,Furniture,Bookcases,381.17,4,0.0,106.12
+3430,DEMO-003430,2022-12-04,West,Office Supplies,Binders,49.48,1,0.0,7.56
+3431,DEMO-003431,2022-12-02,Central,Office Supplies,Storage,137.17,3,0.2,10.67
+3432,DEMO-003432,2022-12-17,West,Furniture,Bookcases,287.99,2,0.0,88.31
+3433,DEMO-003433,2022-12-20,West,Office Supplies,Storage,240.78,3,0.1,35.28
+3434,DEMO-003434,2022-12-20,South,Technology,Accessories,331.5,4,0.2,30.77
+3435,DEMO-003435,2022-12-22,West,Technology,Accessories,994.32,4,0.2,37.43
+3436,DEMO-003436,2022-12-24,Central,Office Supplies,Storage,359.26,5,0.0,66.55
+3437,DEMO-003437,2022-12-18,East,Technology,Monitors,234.22,2,0.0,64.2
+3438,DEMO-003438,2022-12-23,East,Office Supplies,Storage,249.12,5,0.2,25.02
+3439,DEMO-003439,2022-12-15,East,Office Supplies,Storage,152.42,3,0.0,26.86
+3440,DEMO-003440,2022-12-31,East,Furniture,Chairs,992.71,5,0.1,152.63
+3441,DEMO-003441,2022-12-04,Central,Office Supplies,Storage,222.17,3,0.0,59.21
+3442,DEMO-003442,2022-12-25,Central,Furniture,Bookcases,287.53,2,0.0,74.93
+3443,DEMO-003443,2022-12-19,Central,Office Supplies,Binders,43.12,2,0.2,0.82
+3444,DEMO-003444,2022-12-02,Central,Furniture,Chairs,104.54,1,0.2,3.88
+3445,DEMO-003445,2022-12-16,Central,Technology,Monitors,1054.1,4,0.0,292.64
+3446,DEMO-003446,2022-12-24,East,Office Supplies,Storage,220.45,4,0.1,35.86
+3447,DEMO-003447,2022-12-09,Central,Furniture,Chairs,356.13,3,0.0,76.27
+3448,DEMO-003448,2022-12-11,East,Furniture,Tables,712.14,3,0.2,39.35
+3449,DEMO-003449,2022-12-22,Central,Furniture,Chairs,550.45,5,0.0,161.32
+3450,DEMO-003450,2022-12-26,West,Technology,Monitors,362.71,3,0.1,33.35
+3451,DEMO-003451,2022-12-23,West,Technology,Phones,175.77,1,0.1,35.78
+3452,DEMO-003452,2022-12-21,South,Technology,Phones,327.43,2,0.2,10.65
+3453,DEMO-003453,2022-12-20,Central,Furniture,Bookcases,412.54,3,0.0,118.71
+3454,DEMO-003454,2022-12-14,Central,Furniture,Chairs,568.5,4,0.2,64.56
+3455,DEMO-003455,2022-12-22,East,Technology,Accessories,250.8,1,0.1,40.75
+3456,DEMO-003456,2022-12-01,West,Furniture,Chairs,1496.6,5,0.0,310.82
+3457,DEMO-003457,2022-12-30,West,Technology,Monitors,1197.01,5,0.0,323.75
+3458,DEMO-003458,2022-12-12,East,Technology,Phones,103.81,1,0.2,2.88
+3459,DEMO-003459,2022-12-09,East,Office Supplies,Storage,113.66,3,0.3,-9.96
+3460,DEMO-003460,2022-12-10,West,Office Supplies,Paper,162.73,3,0.1,16.1
+3461,DEMO-003461,2022-12-13,Central,Furniture,Tables,438.3,2,0.1,47.57
+3462,DEMO-003462,2022-12-02,Central,Technology,Accessories,549.95,4,0.2,36.16
+3463,DEMO-003463,2022-12-27,East,Technology,Accessories,370.18,2,0.0,115.76
+3464,DEMO-003464,2022-12-14,West,Technology,Phones,1184.49,4,0.1,264.15
+3465,DEMO-003465,2022-12-18,East,Technology,Accessories,185.05,1,0.1,17.06
+3466,DEMO-003466,2022-12-22,West,Office Supplies,Storage,36.59,1,0.1,5.11
+3467,DEMO-003467,2022-12-13,Central,Technology,Monitors,823.24,3,0.0,218.78
+3468,DEMO-003468,2022-12-20,East,Furniture,Chairs,119.99,1,0.1,20.76
+3469,DEMO-003469,2022-12-14,West,Furniture,Tables,252.97,2,0.1,63.66
+3470,DEMO-003470,2022-12-21,Central,Technology,Accessories,816.15,4,0.1,56.23
+3471,DEMO-003471,2022-12-16,East,Office Supplies,Paper,23.99,1,0.1,4.55
+3472,DEMO-003472,2022-12-24,South,Furniture,Chairs,94.27,1,0.0,30.75
+3473,DEMO-003473,2022-12-18,East,Office Supplies,Storage,155.77,3,0.0,42.28
+3474,DEMO-003474,2022-12-29,East,Technology,Phones,184.28,1,0.2,10.16
+3475,DEMO-003475,2022-12-25,East,Technology,Phones,297.85,2,0.0,76.62
+3476,DEMO-003476,2022-12-18,East,Furniture,Chairs,325.15,2,0.0,100.88
+3477,DEMO-003477,2022-12-16,East,Office Supplies,Paper,173.43,5,0.2,-15.0
+3478,DEMO-003478,2022-12-15,Central,Office Supplies,Binders,176.87,3,0.1,46.82
+3479,DEMO-003479,2022-12-02,West,Furniture,Bookcases,562.34,3,0.0,229.8
+3480,DEMO-003480,2022-12-01,Central,Furniture,Chairs,482.53,5,0.3,-51.71
+3481,DEMO-003481,2022-12-29,Central,Technology,Accessories,270.86,2,0.1,47.6
+3482,DEMO-003482,2022-12-08,West,Technology,Monitors,1217.64,4,0.0,275.48
+3483,DEMO-003483,2022-12-12,West,Technology,Phones,608.27,2,0.1,82.48
+3484,DEMO-003484,2022-12-28,East,Office Supplies,Paper,82.03,2,0.0,23.63
+3485,DEMO-003485,2022-12-30,Central,Office Supplies,Binders,159.72,4,0.2,0.2
+3486,DEMO-003486,2022-12-10,Central,Technology,Accessories,148.98,1,0.1,21.27
+3487,DEMO-003487,2022-12-06,East,Office Supplies,Binders,104.33,3,0.0,31.86
+3488,DEMO-003488,2022-12-16,Central,Furniture,Bookcases,659.13,5,0.3,-26.24
+3489,DEMO-003489,2022-12-17,West,Furniture,Tables,483.17,3,0.0,112.2
+3490,DEMO-003490,2022-12-24,Central,Office Supplies,Storage,192.35,5,0.1,26.7
+3491,DEMO-003491,2022-12-30,East,Technology,Phones,426.7,3,0.0,116.87
+3492,DEMO-003492,2022-12-11,South,Office Supplies,Paper,213.92,4,0.2,-9.55
+3493,DEMO-003493,2022-12-11,West,Technology,Accessories,584.31,3,0.1,85.86
+3494,DEMO-003494,2022-12-29,South,Technology,Monitors,97.5,1,0.2,9.7
+3495,DEMO-003495,2022-12-30,West,Furniture,Tables,1281.96,5,0.0,439.29
+3496,DEMO-003496,2022-12-17,West,Furniture,Tables,492.25,4,0.0,120.73
+3497,DEMO-003497,2022-12-16,East,Technology,Accessories,192.02,1,0.1,43.46
+3498,DEMO-003498,2022-12-04,West,Furniture,Tables,282.51,2,0.1,72.75
+3499,DEMO-003499,2022-12-20,West,Office Supplies,Paper,223.9,3,0.1,42.17
+3500,DEMO-003500,2022-12-12,East,Technology,Phones,390.47,2,0.0,76.2
+3501,DEMO-003501,2022-12-08,West,Office Supplies,Paper,56.41,1,0.0,16.69
+3502,DEMO-003502,2022-12-17,Central,Office Supplies,Paper,160.27,4,0.0,52.05
+3503,DEMO-003503,2022-12-20,East,Technology,Monitors,204.63,1,0.2,11.45
+3504,DEMO-003504,2022-12-03,East,Technology,Accessories,418.19,3,0.1,66.18
+3505,DEMO-003505,2022-12-10,West,Furniture,Tables,541.23,3,0.1,74.41
+3506,DEMO-003506,2022-12-26,East,Office Supplies,Binders,279.41,4,0.2,12.88
+3507,DEMO-003507,2022-12-03,East,Technology,Monitors,520.9,4,0.0,161.54
+3508,DEMO-003508,2022-12-05,West,Technology,Accessories,497.94,3,0.0,138.53
+3509,DEMO-003509,2022-12-13,East,Furniture,Bookcases,421.78,3,0.0,125.52
+3510,DEMO-003510,2022-12-07,South,Office Supplies,Paper,112.73,3,0.0,35.41
+3511,DEMO-003511,2022-12-01,South,Office Supplies,Paper,213.12,4,0.1,35.04
+3512,DEMO-003512,2022-12-11,West,Technology,Phones,199.41,1,0.1,22.11
+3513,DEMO-003513,2022-12-03,West,Office Supplies,Paper,159.6,2,0.0,32.13
+3514,DEMO-003514,2022-12-09,South,Furniture,Bookcases,224.95,2,0.0,55.91
+3515,DEMO-003515,2022-12-27,Central,Technology,Accessories,782.38,4,0.2,52.08
+3516,DEMO-003516,2022-12-16,Central,Furniture,Bookcases,545.29,5,0.0,138.62
+3517,DEMO-003517,2022-12-19,West,Office Supplies,Paper,149.18,3,0.1,6.38
+3518,DEMO-003518,2022-12-20,West,Office Supplies,Paper,144.16,5,0.0,47.32
+3519,DEMO-003519,2022-12-19,West,Furniture,Chairs,758.81,3,0.0,206.01
+3520,DEMO-003520,2022-12-16,East,Furniture,Chairs,350.02,3,0.0,120.2
+3521,DEMO-003521,2022-12-15,South,Furniture,Tables,97.87,2,0.2,18.64
+3522,DEMO-003522,2022-12-19,South,Technology,Monitors,291.07,2,0.1,46.22
+3523,DEMO-003523,2022-12-16,South,Technology,Phones,459.01,3,0.2,-24.89
+3524,DEMO-003524,2022-12-02,East,Furniture,Tables,365.9,2,0.1,77.5
+3525,DEMO-003525,2022-12-13,East,Technology,Monitors,86.1,1,0.3,-4.37
+3526,DEMO-003526,2022-12-12,West,Technology,Accessories,797.61,3,0.0,210.35
+3527,DEMO-003527,2022-12-19,East,Office Supplies,Storage,140.95,4,0.2,1.86
+3528,DEMO-003528,2022-12-05,West,Technology,Accessories,757.91,3,0.2,41.27
+3529,DEMO-003529,2022-12-10,Central,Technology,Monitors,181.06,1,0.1,31.82
+3530,DEMO-003530,2022-12-03,East,Furniture,Chairs,657.22,3,0.0,167.32
+3531,DEMO-003531,2022-12-25,East,Office Supplies,Storage,123.03,2,0.0,34.47
+3532,DEMO-003532,2022-12-30,East,Furniture,Chairs,77.41,1,0.0,31.55
+3533,DEMO-003533,2022-12-16,Central,Furniture,Tables,334.88,2,0.0,82.33
+3534,DEMO-003534,2022-12-22,Central,Office Supplies,Storage,206.62,3,0.1,40.16
+3535,DEMO-003535,2022-12-24,West,Furniture,Bookcases,265.85,1,0.1,54.02
+3536,DEMO-003536,2022-12-12,Central,Furniture,Tables,372.14,3,0.2,-4.69
+3537,DEMO-003537,2022-12-26,West,Office Supplies,Storage,148.11,3,0.2,18.64
+3538,DEMO-003538,2022-12-09,East,Furniture,Chairs,147.42,1,0.0,46.3
+3539,DEMO-003539,2022-12-24,Central,Technology,Monitors,388.47,2,0.0,108.8
+3540,DEMO-003540,2022-12-24,East,Technology,Monitors,344.06,2,0.1,51.61
+3541,DEMO-003541,2022-12-05,West,Technology,Accessories,342.0,5,0.2,30.58
+3542,DEMO-003542,2022-12-09,South,Office Supplies,Paper,182.95,3,0.0,48.07
+3543,DEMO-003543,2022-12-03,East,Furniture,Bookcases,653.52,3,0.0,142.19
+3544,DEMO-003544,2022-12-15,Central,Furniture,Chairs,419.52,3,0.1,54.12
+3545,DEMO-003545,2022-12-04,South,Technology,Accessories,594.5,3,0.2,-37.55
+3546,DEMO-003546,2022-12-10,Central,Technology,Accessories,160.62,1,0.0,50.11
+3547,DEMO-003547,2022-12-14,South,Office Supplies,Binders,141.69,2,0.0,35.77
+3548,DEMO-003548,2022-12-09,West,Furniture,Bookcases,739.7,4,0.0,180.53
+3549,DEMO-003549,2022-12-03,West,Office Supplies,Storage,287.22,5,0.0,74.83
+3550,DEMO-003550,2022-12-20,Central,Office Supplies,Storage,135.25,3,0.2,-9.27
+3551,DEMO-003551,2022-12-23,Central,Furniture,Bookcases,343.6,5,0.2,-33.24
+3552,DEMO-003552,2022-12-01,West,Office Supplies,Storage,106.29,3,0.1,25.68
+3553,DEMO-003553,2022-12-04,East,Office Supplies,Binders,295.92,5,0.0,76.79
+3554,DEMO-003554,2022-12-02,East,Furniture,Tables,559.08,5,0.1,131.08
+3555,DEMO-003555,2022-12-01,South,Furniture,Bookcases,700.51,5,0.2,44.17
+3556,DEMO-003556,2022-12-26,South,Office Supplies,Paper,40.53,1,0.0,12.79
+3557,DEMO-003557,2022-12-20,Central,Office Supplies,Paper,62.22,1,0.0,16.35
+3558,DEMO-003558,2022-12-21,West,Technology,Phones,387.71,3,0.2,38.2
+3559,DEMO-003559,2022-12-17,Central,Technology,Phones,230.79,2,0.1,59.86
+3560,DEMO-003560,2022-12-05,West,Furniture,Bookcases,323.27,3,0.2,31.68
+3561,DEMO-003561,2022-12-02,South,Technology,Monitors,139.9,1,0.1,28.71
+3562,DEMO-003562,2022-12-18,East,Technology,Monitors,343.64,2,0.0,97.36
+3563,DEMO-003563,2022-12-06,West,Furniture,Chairs,510.11,3,0.0,101.04
+3564,DEMO-003564,2022-12-05,West,Office Supplies,Paper,100.87,3,0.2,1.64
+3565,DEMO-003565,2022-12-23,West,Technology,Monitors,996.47,5,0.0,310.44
+3566,DEMO-003566,2022-12-23,West,Office Supplies,Storage,95.17,2,0.0,26.91
+3567,DEMO-003567,2022-12-05,South,Furniture,Bookcases,313.15,2,0.1,66.19
+3568,DEMO-003568,2022-12-20,Central,Furniture,Chairs,765.79,5,0.1,122.67
+3569,DEMO-003569,2022-12-17,West,Office Supplies,Binders,270.31,4,0.2,21.01
+3570,DEMO-003570,2022-12-02,East,Office Supplies,Storage,79.88,1,0.0,17.17
+3571,DEMO-003571,2022-12-31,East,Technology,Phones,290.06,3,0.2,5.26
+3572,DEMO-003572,2022-12-10,Central,Office Supplies,Storage,106.86,3,0.0,31.84
+3573,DEMO-003573,2022-12-24,Central,Technology,Monitors,594.3,3,0.2,29.62
+3574,DEMO-003574,2022-12-17,West,Furniture,Bookcases,651.65,5,0.0,180.16
+3575,DEMO-003575,2022-12-18,East,Technology,Monitors,1219.5,5,0.0,443.94
+3576,DEMO-003576,2022-12-20,Central,Technology,Accessories,107.81,1,0.2,3.04
+3577,DEMO-003577,2022-12-26,Central,Technology,Monitors,734.53,4,0.0,196.38
+3578,DEMO-003578,2022-12-01,Central,Furniture,Chairs,583.29,4,0.1,49.44
+3579,DEMO-003579,2022-12-21,West,Furniture,Chairs,78.83,1,0.0,23.9

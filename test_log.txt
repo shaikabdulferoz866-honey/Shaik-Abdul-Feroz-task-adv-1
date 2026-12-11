@@ -1,0 +1,13 @@
+test_chronological_evaluation (test_analysis.TestAnalysis.test_chronological_evaluation) ... ok
+test_duplicates (test_analysis.TestAnalysis.test_duplicates) ... ok
+test_invalid (test_analysis.TestAnalysis.test_invalid) ... ok
+test_mape (test_analysis.TestAnalysis.test_mape) ... ok
+test_mape_zero (test_analysis.TestAnalysis.test_mape_zero) ... ok
+test_missing_columns (test_analysis.TestAnalysis.test_missing_columns) ... ok
+test_seasonal_naive (test_analysis.TestAnalysis.test_seasonal_naive) ... ok
+test_short_series (test_analysis.TestAnalysis.test_short_series) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.218s
+
+OK

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/real/
+outputs/real/cleaned_sales.csv
+outputs/real/sales.sqlite

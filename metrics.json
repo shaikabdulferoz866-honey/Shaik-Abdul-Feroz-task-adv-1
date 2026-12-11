@@ -1,0 +1,37 @@
+{
+  "raw_rows": 8139,
+  "invalid_removed": 1,
+  "duplicates_removed": 2,
+  "clean_rows": 8136,
+  "iqr_high_sales_retained": 261,
+  "mode": "Synthetic demo",
+  "start": "2021-01-01",
+  "end": "2024-12-01",
+  "months": 48,
+  "sales": 2297193.75,
+  "profit": 430567.73,
+  "orders": 8136,
+  "units": 24514,
+  "margin_pct": 18.74320483415907,
+  "best_model": "Trend + seasonality",
+  "validation_mape": 6.576064931044051,
+  "test_mape": 3.9544983345207543,
+  "test_mae": 2902.661241830106,
+  "forecast_total": 159098.64312500012,
+  "forecast_months": [
+    {
+      "month": "2025-01",
+      "forecast": 50995.727708333376
+    },
+    {
+      "month": "2025-02",
+      "forecast": 49495.372708333365
+    },
+    {
+      "month": "2025-03",
+      "forecast": 58607.54270833336
+    }
+  ],
+  "top_region": "West",
+  "top_category": "Technology"
+}
